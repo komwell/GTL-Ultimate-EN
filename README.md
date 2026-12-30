@@ -2,13 +2,16 @@
 
 Automatic updates for the GTL-Ultimate-EN modpack (Minecraft 1.20.1, Forge 47.4.16, Java 21). [Français plus bas](#français).
 
-This repository only has the files that changed since v5.0. You need the full pack zip (v5.1 or newer) first: ask the person who gave you this link.
+**[Download the full pack (v5.1, 756 MB)](https://drive.google.com/file/d/1mrTYHbQBNhoSJgH82SZH5_knU-Vbva_A/view)**
+
+This repository only has the files that changed since v5.0, so you need the full pack first.
 
 ## Install (players)
 
 1. Install [Prism Launcher](https://prismlauncher.org/) and sign in with your Minecraft account.
-2. **Add Instance → Import**, choose the pack zip, then **OK**. Do not unzip it.
-3. Start the game. A small window looks for updates first, then the game opens.
+2. Download the full pack with the link above. Google Drive says that it cannot scan such a big file: choose **Download anyway**.
+3. In Prism, **Add Instance → Import**, choose the pack zip, then **OK**. Do not unzip it.
+4. Start the game. A small window looks for updates first, then the game opens.
 
 The pack can use up to 12 GB of memory. If your PC has 16 GB or less, lower it in **Edit → Settings → Memory**.
 
@@ -37,13 +40,16 @@ You can put it at the top of your start script. The server and the players must 
 
 ## Français
 
-Ce dépôt contient seulement les fichiers changés depuis la v5.0. Il faut d'abord le zip complet du pack (v5.1 ou plus récent) : demande-le à la personne qui t'a donné ce lien.
+**[Télécharger le pack complet (v5.1, 756 Mo)](https://drive.google.com/file/d/1mrTYHbQBNhoSJgH82SZH5_knU-Vbva_A/view)**
+
+Ce dépôt contient seulement les fichiers changés depuis la v5.0 : il faut donc d'abord le pack complet.
 
 ### Installer (joueurs)
 
 1. Installe [Prism Launcher](https://prismlauncher.org/) et connecte-toi avec ton compte Minecraft.
-2. **Ajouter une instance → Importer**, choisis le zip du pack, puis **OK**. Ne le décompresse pas.
-3. Lance le jeu. Une petite fenêtre cherche d'abord les mises à jour, puis le jeu s'ouvre.
+2. Télécharge le pack complet avec le lien ci-dessus. Google Drive dit qu'il ne peut pas analyser un fichier aussi gros : choisis **Télécharger quand même**.
+3. Dans Prism, **Ajouter une instance → Importer**, choisis le zip du pack, puis **OK**. Ne le décompresse pas.
+4. Lance le jeu. Une petite fenêtre cherche d'abord les mises à jour, puis le jeu s'ouvre.
 
 Le pack peut utiliser jusqu'à 12 Go de mémoire. Si ton PC a 16 Go ou moins, baisse cette valeur dans les réglages de l'instance.
 
