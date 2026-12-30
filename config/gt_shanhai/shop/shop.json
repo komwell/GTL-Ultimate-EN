@@ -1138,13 +1138,13 @@
       "goods": "gt_shanhai:super_disk_array",
       "count": 1,
       "category": "Infinity Cells/Free Zone",
-      "limit": 1,
+      "limit": 2,
       "cost": {
         "spark": "0",
         "coins": {},
         "items": []
       },
-      "nbt": "{RepairCost:0,display:{Name:'{\"text\":\"ME Hatch Disk Array\"}'},internalCurrentPower:20000.0d,shanhai_sda_runtime_uuid:1b,shanhai_sda_total:[B;3B],shanhai_sda_types:3,shanhai_sda_uuid:[I;553252784,-1412938635,-2070710636,974525638]}",
+      "nbt": "{RepairCost:0,display:{Name:'{\"text\":\"ME Hatch Disk Array\"}'},internalCurrentPower:20000.0d,shanhai_sda_runtime_uuid:1b,shanhai_sda_total:[B;4B],shanhai_sda_types:4,shanhai_sda_uuid:[I;553252784,-1412938635,-2070710636,974525638]}",
       "icons": [
         {
           "texture": "ae2:textures/block/controller_lights.png"

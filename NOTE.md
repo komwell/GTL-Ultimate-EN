@@ -1,4 +1,4 @@
-# GTL-Ultimate-EN v5.0 : à lire
+# GTL-Ultimate-EN v5.1 : à lire
 
 Il faut Java 21 : un Prism récent le choisit ou le télécharge tout seul. Commencez un nouveau monde : un ancien monde perd les blocs et objets des addons retirés.
 
@@ -18,6 +18,7 @@ Pour en réactiver une : remettre `true` dans `config/gt_shanhai/machine/multibl
 
 ### Machines corrigées
 Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fixes-1.3.0.jar`, licence MIT). Le mod Shanhai lui-même n'est pas modifié.
+- **Pattern Buffers** (v5.1) : les circuits écrits dans les patterns ne se perdent plus quand le monde ou la zone se recharge. Shanhai vidait les caches de chaque buffer à son chargement, et effaçait le circuit avec : la machine ne le recevait plus. Les patterns n'ont pas à être refaits.
 - **Spacetime Wave Matrix** : plus de production x15, et ses recettes consomment à nouveau leur EU. Avant, elles étaient gratuites en énergie.
 - **Eternal GregTech Workshop** : les 3 modules consomment à nouveau leur EU.
 - **Module Eye of Harmony du Workshop et Universe Simulation Core** : chaque parallel coûte le vrai prix de l'Eye of Harmony, soit 5 277 655 810 867 200 EU, 1 024 000 B d'hydrogène et 1 024 000 B d'hélium. L'écran de la machine rappelle ce coût. Dans un pattern, il faut mettre les deux gaz.
@@ -213,6 +214,11 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 - Les Prismatic Wings sont aussi données dans « First run », le départ de ceux qui jouent pour la première fois (v4.2). Avant, seule la quête « Back for more » les donnait.
 - La quête cachée « The Long Pilgrimage » ne donne plus de Compressed Astral Array (v4.2) : il suffisait de marcher 1 km.
 - « Setting Sail » donnait un module Primordial au hasard et une grosse avance dès le départ. Maintenant : 16 Ancient Gold Coins au lieu de 648, 64 First Light au lieu de 512, et plus de module ni de monnaies avancées au hasard. Le reste est inchangé.
+- Shanhai Wallet (v5.1) : la quête « Off we go », au tout début, en donne un. S'il est perdu, il se refait avec 4 planches et 1 lingot de cuivre.
+- Quêtes LV (v5.1) : Ender Pearl n'attend plus la quête du LV Lightning Processor, et Annealed Copper n'attend plus celle de l'Arc Furnace. Le texte d'Annealed Copper dit qu'il y a d'autres méthodes dans JEI.
+- Le ME Hatch Disk Array, gratuit dans la Free Zone du shop, contient aussi une Infinity Cell de ME Output Hatch (v5.1). On peut le prendre 2 fois au lieu d'une, pour ceux qui ont déjà l'ancien.
+- Lucky Draws jusqu'en LuV (v5.1) : les Extended Pattern Providers et Extended Interfaces, déjà gratuits à l'infini dans la Free Zone du shop, sont remplacés par des Extended Molecular Assemblers, et par 8 circuits LV universels dans les tirages du début.
+- La quête qui vend le Matter Deduction Module contre 16 Copper Credits passe de la colonne ULV à la colonne MV (v5.1). Elle demandait déjà la quête « MV Grid Energy Hatch » : seule sa place change. La quête du bronze, qui utilise ce module, la suit.
 - Les quêtes, les tooltips et le guide suivent tous ces changements.
 
 ### Nouvel outil : Basic Matter Manipulator (v5.0)
@@ -262,7 +268,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 
 ---
 
-# GTL-Ultimate-EN v5.0: read me
+# GTL-Ultimate-EN v5.1: read me
 
 Java 21 is required: a recent Prism picks or downloads it by itself. Start a new world: an old world loses the blocks and items of the removed addons.
 
@@ -282,6 +288,7 @@ To enable one again: set it back to `true` in `config/gt_shanhai/machine/multibl
 
 ### Fixed machines
 These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.3.0.jar`, MIT licence). The Shanhai mod itself is not modified.
+- **Pattern Buffers** (v5.1): the circuits written in the patterns are no longer lost when the world or the area reloads. Shanhai emptied the caches of every buffer when it loaded, and the circuit went with them: the machine did not get it any more. Patterns do not have to be made again.
 - **Spacetime Wave Matrix**: no more 15x output, and its recipes use their EU again. They cost no energy before.
 - **Eternal GregTech Workshop**: its 3 modules use their EU again.
 - **Workshop Eye of Harmony module and Universe Simulation Core**: every parallel costs the real price of the Eye of Harmony: 5,277,655,810,867,200 EU, 1,024,000 B of Hydrogen and 1,024,000 B of Helium. The machine screen reminds you of this cost. In a pattern, include both gases.
@@ -477,6 +484,11 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
 - The Prismatic Wings are also given in "First run", the start for new players (v4.2). Only the "Back for more" quest gave them before.
 - The hidden quest "The Long Pilgrimage" no longer gives a Compressed Astral Array (v4.2): walking 1 km was enough.
 - "Setting Sail" gave a random Primordial module and a big head start right away. Now: 16 Ancient Gold Coins instead of 648, 64 First Light instead of 512, and no more random module or random advanced currencies. The rest is unchanged.
+- Shanhai Wallet (v5.1): the quest "Off we go", at the very start, gives one. If it is lost, craft another one with 4 planks and 1 copper ingot.
+- LV quests (v5.1): Ender Pearl no longer waits for the LV Lightning Processor quest, and Annealed Copper no longer waits for the Arc Furnace quest. The text of Annealed Copper says that JEI has other methods.
+- The ME Hatch Disk Array, free in the Free Zone of the shop, also has an Infinity Cell of ME Output Hatches (v5.1). It can be taken twice instead of once, for players who already have the old one.
+- Lucky Draws up to LuV (v5.1): the Extended Pattern Providers and Extended Interfaces, already free without limit in the Free Zone of the shop, are replaced by Extended Molecular Assemblers, and by 8 LV Universal Circuits in the early draws.
+- The quest that sells the Matter Deduction Module for 16 Copper Credits moves from the ULV column to the MV column (v5.1). It already needed the "MV Grid Energy Hatch" quest: only its place changes. The bronze quest, which uses this module, moves with it.
 - The quests, tooltips and guide book follow all these changes.
 
 ### New tool: Basic Matter Manipulator (v5.0)

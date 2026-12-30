@@ -2,40 +2,44 @@ hash-format = "sha256"
 
 [[files]]
 file = "NOTE.md"
-hash = "7f8d8fb8d5884818501b1de342f29f21922639f8fc73ae20d11846c36d4aebfc"
+hash = "623b8a83effb441512c000bacb650ba0c1f8b6ece298e365127da82cc1387dcd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/60BA9706123A0538.snbt"
-hash = "afeaafd3f715b782f721bf95a05ea394a876d77defe60e6e4cf05b06d7d7f43c"
+hash = "c333e9836d3e5ab252534ff03227d3a0dfef95e817092400643b36594ecec875"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/788FB2D4EABACF18.snbt"
-hash = "c8c9da59751d8bb51d695641dc059c64f9a15f83f0e492dd9e736d22a1a1442d"
+hash = "ffe56d2d3d1ec9a4d8b4eafc45595213b872d3e03d93a83494ac68c6dc12d5a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dishanhai_ftb.snbt"
-hash = "b6d39188552dd69e2146ad8ab401f7cf69f333892d2967f6174fc29e68a1e875"
+hash = "4bf7f3ea14ccfd6a266827998874e42bf2dd215d0a65f587e2a70d5297886a47"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5663b9afadbde9f2.snbt"
-hash = "2de6d04f173bcc24e3e5be9c11c8127f4b5230d80fe89b3293f94bb873b63c44"
+hash = "11d6d69a727c1a6d8d8b1806bb992af92a958941ddbc5a2bf3ab098603e1aa96"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6307.snbt"
-hash = "351a8826e0cc85e05423f37507e3470156c33aa74b206661b22dfcc87effd6bf"
+hash = "e783bb8d26d78eed60451f94ecc9c0b06b7eec14ecd1f7be91b88b7ba1d8493c"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b630a.snbt"
-hash = "634de6e7abc0f93011c424d42edd1e5649595c9051cff415f07f31b99b0e31b9"
+hash = "183ab1d5e2df90ee7d708cd0b760a2b0fea70a5f06622a25376a2ca5f8914c35"
 
 [[files]]
 file = "config/gt_shanhai/shop/shop.json"
-hash = "6f54f49ee8b2928f8abe64fbf54f96f72ef13144313f2e82b1643f27b9690503"
+hash = "d904a3b4fc8e47eaeba210c59ee0d70b2455dc6ee238401684ab6398f88f6f5e"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/shanhai_wallet.json"
+hash = "27d6edc58ddac201f03ea4c6c6f6edd775add9a54cdaa4885c0366ef0687f7eb"
 
 [[files]]
 file = "kubejs/data/sda_uuid_store/20f9f7b0-abc8-4475-8493-76943a1614c6.json"
-hash = "fbfa68932614f13748f1b0561b61ae4eaac0d077c7ab267f5cfa3935fc35a367"
+hash = "f237481d1374c59b6c54d8fb83cd1d96d8de61628d262a5b1d9f8e467c0c692d"
 
 [[files]]
 file = "mods/gtl-ultimate-fixes-1.3.0.jar"
-hash = "74a7dd48030ba7591ab79610a5bf52ec639fd982fc83ef6aa701af06f38549b0"
+hash = "19e5497ce6c9b68ddf5e3d8c08060e848765a4aa25a5494066d1d9e0967b25cf"

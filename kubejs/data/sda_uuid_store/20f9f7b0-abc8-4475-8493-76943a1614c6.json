@@ -12,6 +12,10 @@
     {
       "key": "{\"#c\":\"ae2:i\",id:\"expatternprovider:infinity_cell\",tag:{record:{\"#c\":\"ae2:i\",id:\"gtceu:me_input_hatch\"}}}",
       "amount": "1"
+    },
+    {
+      "key": "{\"#c\":\"ae2:i\",id:\"expatternprovider:infinity_cell\",tag:{record:{\"#c\":\"ae2:i\",id:\"gtceu:me_output_hatch\"}}}",
+      "amount": "1"
     }
   ]
 }

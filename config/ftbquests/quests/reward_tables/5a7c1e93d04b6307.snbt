@@ -4,8 +4,8 @@
 	loot_size: 1
 	order_index: 46
 	rewards: [
-		{ count: 10, item: "expatternprovider:ex_interface", weight: 15.0f }
-		{ count: 10, item: "expatternprovider:ex_pattern_provider", weight: 15.0f }
+		{ count: 8, item: "kubejs:lv_universal_circuit", weight: 15.0f }
+		{ count: 2, item: "expatternprovider:ex_molecular_assembler", weight: 15.0f }
 		{ count: 16, item: "minecraft:ender_pearl", weight: 15.0f }
 		{ count: 8, item: "minecraft:nether_star", weight: 10.0f }
 		{ count: 4, item: "gtmthings:lv_wireless_energy_receive_cover", weight: 5.0f }

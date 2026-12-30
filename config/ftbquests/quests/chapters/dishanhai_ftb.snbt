@@ -1655,7 +1655,7 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["658D1CEC404603CF"]
+			dependencies: ["02F71D302693DA71"]
 			id: "5DAF4A6AC4D7AAD5"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1677,8 +1677,8 @@
 				}
 			]
 			title: "Matter Deduction: Bronze"
-			x: -6.0d
-			y: 9.0d
+			x: 2.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["1B93E587758C738F"]
@@ -2264,8 +2264,8 @@
 				type: "item"
 			}]
 			title: "Matter Deduction Module"
-			x: -6.0d
-			y: 8.0d
+			x: 2.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["3FF8EB0358A4E9C4"]
@@ -6136,6 +6136,7 @@
 		{
 			description: [
 				"&7Right-click while holding it to open. You can also put it in the “Wallet” accessory slot and bind a key in the controls to open it (default keys are [ , ])"
+				"&aLost it?&r Craft a new one with 4 planks and 1 copper ingot."
 				""
 				"&eTake a good look around the shop: it sells machines, items, tools, stage items/fluids and more "
 			]

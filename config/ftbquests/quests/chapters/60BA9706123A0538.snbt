@@ -551,7 +551,6 @@
 			dependencies: [
 				"075D368E91231337"
 				"51B9A72C19F84F0E"
-				"5C831396310E6546"
 			]
 			description: [
 				"§f1. Make ender pearl dust in an §bLV Lightning Processor§f."
@@ -2060,8 +2059,13 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["524AC325E68AEB3A"]
-			description: ["§fAnnealed copper can replace copper in many recipes, sometimes at better rates."]
+			dependencies: ["51B9A72C19F84F0E"]
+			description: [
+				"§fAnnealed copper can replace copper in many recipes, sometimes at better rates."
+				"§fThe Arc Furnace makes it from copper and oxygen."
+				"§7(This is not the only way: JEI shows other recipes, including Shanhai's.)"
+			]
+			hide_dependency_lines: true
 			id: "31B5C9A6F8FB0BA2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
