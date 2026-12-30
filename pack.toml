@@ -1,11 +1,11 @@
 name = "GTL-Ultimate-EN"
-version = "5.1"
+version = "5.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3c53d13cd01b023867bb5e66c170c3f0c993bd70a36d46f551af8da2bd4de455"
+hash = "4180fe596bfd2e8e1c2c310499256011740cbba9f72eec49d8ea6c940e951218"
 
 [versions]
 forge = "47.4.16"

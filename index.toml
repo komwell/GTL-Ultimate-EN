@@ -2,19 +2,55 @@ hash-format = "sha256"
 
 [[files]]
 file = "NOTE.md"
-hash = "623b8a83effb441512c000bacb650ba0c1f8b6ece298e365127da82cc1387dcd"
+hash = "135ab3f27b4b78b5bc643306ce011884c8e410ba5e68bd5def2b6c28ed314dc7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/06D08E7D80EB667F.snbt"
+hash = "3fc5a3f5f8502b179915e63b240e6fb4559259ac49444cfbcd29e077bb03b2d3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/101C3C3848E97273.snbt"
+hash = "1a21ac582f9fc0e1a3aab98d1f7039fe3afed7f94c60b7f2f2b5c7037a2a801a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/2366BEB7A81C122D.snbt"
+hash = "abacebf3b327c860767d8fce89505f94b7a31e3282a30a6a285d82425fddef92"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/396EC5E3BC3FE314.snbt"
+hash = "998d824f548b32f3ec92f8832b5f1025ed5420b9ae8423a8c65877d0d9b10d4c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/5786819A13D84D25.snbt"
+hash = "20062b253e25c987dcfd04959d9d822322183d4d94b7ed892967c63a2beb3181"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/5BC229BEA6EC2A7A.snbt"
+hash = "6412ed3ad752d39b0b514087bd946d41325c2c75fb975f1efec1adbd56d8d65a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/606A554994C6B31D.snbt"
+hash = "420726e178461e34fc293247ab2a93635945ea41656475696b1dd31f9b68f733"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/60BA9706123A0538.snbt"
-hash = "c333e9836d3e5ab252534ff03227d3a0dfef95e817092400643b36594ecec875"
+hash = "671a0e9e1ad2337594a570565baee98c18e95379be851f5cfa4f76ef71e0a4e3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/65B7D8575F62632F.snbt"
+hash = "37d9f0f6561b0729c66fe340281ad1ee1ba97dc6e82a5f6798a11a5547377819"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/788FB2D4EABACF18.snbt"
-hash = "ffe56d2d3d1ec9a4d8b4eafc45595213b872d3e03d93a83494ac68c6dc12d5a8"
+hash = "94609ec252b92fa1d79896dee2199acc266ed2fbf54f4760a6d587caaa296c7a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dishanhai_ftb.snbt"
-hash = "4bf7f3ea14ccfd6a266827998874e42bf2dd215d0a65f587e2a70d5297886a47"
+hash = "9ce32cc0afd6169e397b1a9cb6dd259186b6fb569f4aafda2b1ecc775e99c992"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ziyuan.snbt"
+hash = "0f5f9ecaae775c9c7103a452d8907e6dead6df8699532b1e31f854961110af78"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5663b9afadbde9f2.snbt"
@@ -22,24 +58,80 @@ hash = "11d6d69a727c1a6d8d8b1806bb992af92a958941ddbc5a2bf3ab098603e1aa96"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6307.snbt"
-hash = "e783bb8d26d78eed60451f94ecc9c0b06b7eec14ecd1f7be91b88b7ba1d8493c"
+hash = "ed17b552126c4031a31e63218271beb79182dec973874186d32644d5f56f0e5a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6308.snbt"
+hash = "f4d448f985a6efbb201fbab713b7f28db05c6f3b4f8549bf5a71c417ed1cb034"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b630a.snbt"
-hash = "183ab1d5e2df90ee7d708cd0b760a2b0fea70a5f06622a25376a2ca5f8914c35"
+hash = "a12e2a22d6a4c8a16587bcc6f0d1b092a671ca0a65b9faa94621fae01992a21d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b630b.snbt"
+hash = "679cc5d5abff0822f2bf28e938e9970651173ce73adc0e0809a5a75a27d0b03e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b630c.snbt"
+hash = "64ac4c51a75d6f5ff7d5e2f68d3cba9d508cbc5f81efe88c39c41a76f45df21e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b630d.snbt"
+hash = "70df68fc4318cac9fa767762f5a092c209b3b3cbe629621f2ae9bf95c15aa0c8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b630e.snbt"
+hash = "86c8e079abe1b7c05c2bbee0f08df54b6f61106734b4f5f0692cd3578d6b7c41"
 
 [[files]]
 file = "config/gt_shanhai/shop/shop.json"
-hash = "d904a3b4fc8e47eaeba210c59ee0d70b2455dc6ee238401684ab6398f88f6f5e"
+hash = "e70003d841d9358532c08b70e55a4128c40a5d7da4349c7b189521b014fc8eb4"
+
+[[files]]
+file = "kubejs/config/infinity_cells_shop.json"
+hash = "35e8a579ac91ff56097133b38ec340213ccd6269fd9431a912acc41712a76fa6"
 
 [[files]]
 file = "kubejs/data/gtl_ultimate/recipes/shanhai_wallet.json"
 hash = "27d6edc58ddac201f03ea4c6c6f6edd775add9a54cdaa4885c0366ef0687f7eb"
 
 [[files]]
+file = "kubejs/data/gtl_ultimate/recipes/tier_2_rocket.json"
+hash = "ee14ade9ec447ead7b1c77cacdb17cdffb22bf57bc079f034aa3bdb212586134"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/tier_3_rocket.json"
+hash = "c5e37f0eaf2e21a088b7f0882ea6c516658ce5e7b88d791f213f21d13755c19c"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/tier_4_rocket.json"
+hash = "78989cdf83ea4c2c929c38a97608405dd5efca5d26c6960e1e8d6f8b424fd81e"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/tier_5_rocket.json"
+hash = "7b9453c3911b7f8457ed1b1dfbced3246e6c61a81d9382a20b3944143c7f5639"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/tier_6_rocket.json"
+hash = "7a29374c6f656f9a0e29f53b0625e6c8c6e9029804fe16ed06c371abf4e042be"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/tier_7_rocket.json"
+hash = "efe3c67ce3f6da4a9ce6eb04d3683cc3907e0c5a9390d5593dd5c8d3f0605275"
+
+[[files]]
 file = "kubejs/data/sda_uuid_store/20f9f7b0-abc8-4475-8493-76943a1614c6.json"
 hash = "f237481d1374c59b6c54d8fb83cd1d96d8de61628d262a5b1d9f8e467c0c692d"
 
 [[files]]
+file = "kubejs/server_scripts/zz_ultimate_playtime.js"
+hash = "5ee2b3f742159b7f9b1f00dddf64d1a50f535a404a60a938081cf79f6a8bd11f"
+
+[[files]]
+file = "kubejs/server_scripts/zz_ultimate_v4.js"
+hash = "27af7f96ae8ce1a4456b50ba35720511328fdb4b6975ad8911ee4e47be5ecac2"
+
+[[files]]
 file = "mods/gtl-ultimate-fixes-1.3.0.jar"
-hash = "19e5497ce6c9b68ddf5e3d8c08060e848765a4aa25a5494066d1d9e0967b25cf"
+hash = "f517c70b0a77e0c49614b2c58ec3630dc0fee8004e7b3d72d1ce13db25aa7c13"

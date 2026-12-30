@@ -9,13 +9,16 @@
 		{ count: 5, item: "gtceu:me_dual_hatch_stock_part_machine", weight: 15.0f }
 		{ count: 5, item: "gtceu:tag_filter_me_stock_bus_part_machine", weight: 15.0f }
 		{ count: 4, item: "expatternprovider:ex_molecular_assembler", weight: 10.0f }
-		{ count: 2, item: "gtmadvancedhatch:iv_4096a_net_laser_target_hatch", weight: 8.0f }
-		{ count: 2, item: "gtmadvancedhatch:iv_65536a_net_laser_target_hatch", weight: 2.0f }
+		{ count: 2, item: "gtmadvancedhatch:iv_16a_net_energy_input_hatch", weight: 3.5f }
+		{ count: 4, item: "gtmadvancedhatch:iv_16a_net_energy_input_hatch", weight: 2.5f }
+		{ count: 2, item: "gtmadvancedhatch:iv_64a_net_energy_input_hatch", weight: 2.0f }
+		{ count: 4, item: "gtmadvancedhatch:iv_64a_net_energy_input_hatch", weight: 1.0f }
+		{ item: "gtmadvancedhatch:iv_4096a_net_laser_target_hatch", weight: 1.0f }
 		{ count: 2, item: "gtladditions:me_super_pattern_buffer", weight: 1.0f }
 		{ count: 2, item: "gt_shanhai:recipe_type_pattern_buffer", weight: 9.0f }
 		{ count: 10, item: "gtceu:ancient_gold_coin", weight: 8.0f }
 		{ item: "gtceu:osmium_credit", weight: 2.0f }
 		{ item: "gtladditions:super_parallel_hatch", weight: 0.001f }
 	]
-	title: "Lucky Draw: IV to LuV"
+	title: "Lucky Draw: IV"
 }

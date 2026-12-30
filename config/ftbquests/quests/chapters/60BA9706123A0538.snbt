@@ -486,6 +486,7 @@
 			description: [
 				"§fFit the cover to a single-block machine to draw from the wireless grid."
 				"§fSame-tier single-block machines within the §bLV Wireless Charger§f range\nno longer need individual receivers."
+				"§fThis quest gives the 4 receivers that the LV Wireless Charger needs."
 			]
 			icon: "gtmthings:lv_wireless_energy_receive_cover"
 			id: "1FA24513965B09A8"
@@ -504,9 +505,15 @@
 					type: "random"
 				}
 				{
-					count: 16
+					count: 4
 					id: "09DF2885A426F3DB"
 					item: "gtmthings:lv_wireless_energy_receive_cover"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6A2F90D14BE783C5"
+					item: "gtceu:lv_field_generator"
 					type: "item"
 				}
 			]

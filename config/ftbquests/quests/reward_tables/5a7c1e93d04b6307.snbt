@@ -8,8 +8,8 @@
 		{ count: 2, item: "expatternprovider:ex_molecular_assembler", weight: 15.0f }
 		{ count: 16, item: "minecraft:ender_pearl", weight: 15.0f }
 		{ count: 8, item: "minecraft:nether_star", weight: 10.0f }
-		{ count: 4, item: "gtmthings:lv_wireless_energy_receive_cover", weight: 5.0f }
-		{ count: 4, item: "gtmthings:mv_wireless_energy_receive_cover", weight: 5.0f }
+		{ count: 2, item: "gtceu:lv_field_generator", weight: 5.0f }
+		{ count: 2, item: "gtceu:mv_field_generator", weight: 5.0f }
 		{ count: 3, item: "gtmthings:me_export_buffer", weight: 10.0f }
 		{ count: 2, item: "gt_shanhai:recipe_type_pattern_buffer", weight: 10.0f }
 		{ count: 3, item: "gtceu:ancient_gold_coin", weight: 10.0f }

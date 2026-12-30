@@ -1,4 +1,4 @@
-# GTL-Ultimate-EN v5.1 : à lire
+# GTL-Ultimate-EN v5.2 : à lire
 
 Il faut Java 21 : un Prism récent le choisit ou le télécharge tout seul. Commencez un nouveau monde : un ancien monde perd les blocs et objets des addons retirés.
 
@@ -18,6 +18,7 @@ Pour en réactiver une : remettre `true` dans `config/gt_shanhai/machine/multibl
 
 ### Machines corrigées
 Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fixes-1.3.0.jar`, licence MIT). Le mod Shanhai lui-même n'est pas modifié.
+- **Aperçus des multiblocks dans JEI** (v5.2) : à la place de l'Energy Hatch, plusieurs aperçus montraient l'Endgame Convergence Hub, désactivé dans ce pack, donc le multi construit comme dans JEI ne se formait pas (Alloy Blast Smelter par exemple). Les hatches normaux passent maintenant en premier.
 - **Pattern Buffers** (v5.1) : les circuits écrits dans les patterns ne se perdent plus quand le monde ou la zone se recharge. Shanhai vidait les caches de chaque buffer à son chargement, et effaçait le circuit avec : la machine ne le recevait plus. Les patterns n'ont pas à être refaits.
 - **Spacetime Wave Matrix** : plus de production x15, et ses recettes consomment à nouveau leur EU. Avant, elles étaient gratuites en énergie.
 - **Eternal GregTech Workshop** : les 3 modules consomment à nouveau leur EU.
@@ -150,7 +151,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
   - Space Gift Pack : il ne donne plus d'Universal Parallel Overlimiter, un parallel presque infini pour 1 000 000 Sparks. Il ne donne plus non plus de rocket fuel infini, et ses 426 Power Modules sont de niveau 1 (UV) au lieu de 7 (OpV), qui ouvraient toutes les recettes du Space Elevator.
   - Quête Colored Lenses du Market : la cell infinie de Spacetime Lens (UXV) et celle de Non-Linear Optical Lens (UV) sont retirées. Les 22 autres restent.
   - Vente : seule la page Spark Exchange rachète des objets. L'Omniform Nucleus se revendait 100 milliards de Sparks, l'Universe Circuit Reassembly Unit 10 milliards et l'Universe Simulation Unit 10 000 milliards.
-  - Spark Exchange : First Light, circuits ULV et Navigation Prism ont deux ventes, une bien payée mais limitée par minute, et une sans limite mais moins chère. First Light 50 ou 5 Sparks, 10 circuits ULV 400 ou 40, Navigation Prism 1 000 ou 100. Light-Chasing Voyage 1 000, Will of Sparks 10 000 et Child of the Blue Star 25 000 n'ont pas de limite ; c'est 40 fois moins qu'avant.
+  - Spark Exchange : First Light, circuits ULV et Navigation Prism ont deux ventes, une bien payée mais limitée par minute, et une sans limite mais moins chère. First Light 50 Sparks, 10 circuits ULV 400, Navigation Prism 1 000 (prix des autres lights et ventes sans limite : voir v5.2).
   - Cloud Computation Kit : il est remplacé par trois articles, qui demandent la quête « UHV Grid Energy Hatch ». Cloud Computation Kit (2 émetteurs, 4 récepteurs) et Cloud Research Data Kit (1 machine, 4 récepteurs) à 20 000 000 Sparks, Cloud Computation Monitor à 5 000 000. Avant, un lot de 80 pièces coûtait 100 000 Sparks dès LV.
   - Moon Fragment : il demande d'avoir fini la quête « Tier 1 rocket » (HV).
   - Free Power : 153 600 EU par achat, 1 fois toutes les 10 minutes, de quoi démarrer une première base. Avant, 5 millions d'EU toutes les 30 secondes, gratuitement et dès le Steam Age.
@@ -204,7 +205,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 - De LuV à MAX, Overvoltage et Periodic Table (v4.3) : une trentaine de textes corrigés (Data Bank, Space Elevator MKII, Proto Matter, rituel du Creative Chest...). La quête « H » demande maintenant le tritium au lieu de deux fois le deuterium. Unknown Liquid, Cycloparaphenylene et Photoresist demandent un vrai seau au lieu d'un clic. Les deux quêtes « Thank you for playing », avec un lien de dons, sont retirées. La quête Shanhai « Worldline Board » ne propose plus une récompense aléatoire vide.
 - L'Infinity Bucket n'est plus donné en LV : il a son propre craft (v4.3).
 - Shanhai : les quêtes de worldline boards ZPM à UEV, Pinnacle et Ascension Matter Module ne tirent plus rien au-dessus de leur tier (v5.0). Avant, elles pouvaient donner des objets de MAX. Les boards UXV et OpV s'arrêtent à UXV.
-- Market : 512 Large Distilleries pour la cellule de Distilled Water, 512 Dimensionally Transcendent Steam Boilers pour la Steam, et 256 Biosphere III pour le Greenhouse Cell Kit (v4.3). Avant, c'était 128 partout.
+- Market : 512 Dimensionally Transcendent Steam Boilers pour la Steam (v4.3). Avant, c'était 128 partout.
 - Collections Shanhai : 8 Worldline Eternal Judgment Boards au lieu de 320, et 1 Universal Parallel Overlimiter au lieu de 16 (v4.3).
 - Shanhai : les tirages des quêtes qui se valident d'un clic depuis le début donnent des boards et un module ULV seulement (v5.0). Les Matter Modules LV et MV donnent le module d'avant, et le module MV à 16 Copper Credits demande la quête MV Grid Energy Hatch. Ces quêtes ne donnent plus de Heart of the Smogus, de Unity Shards, de Halo ni de worldline fragments.
 - « Starter platinum metals » demande d'avoir fabriqué les 6 métaux du platine et en donne 32 de chaque (v4.3).
@@ -214,6 +215,17 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 - Les Prismatic Wings sont aussi données dans « First run », le départ de ceux qui jouent pour la première fois (v4.2). Avant, seule la quête « Back for more » les donnait.
 - La quête cachée « The Long Pilgrimage » ne donne plus de Compressed Astral Array (v4.2) : il suffisait de marcher 1 km.
 - « Setting Sail » donnait un module Primordial au hasard et une grosse avance dès le départ. Maintenant : 16 Ancient Gold Coins au lieu de 648, 64 First Light au lieu de 512, et plus de module ni de monnaies avancées au hasard. Le reste est inchangé.
+- Fusées T2 à T7 (v5.2) : chacune se faisait avec la fusée d'avant, seule dans une table de craft. Elles ont maintenant la recette de la T1, dans un Assembler, avec les pièces de leur tier : EV pour T2, T3 et T4, IV pour T5, LuV pour T6 et ZPM pour T7.
+- Wireless Energy Receivers (v5.2) : les Wireless Chargers les rendent presque inutiles. Les quêtes et les tirages du début donnent des Field Generators du même tier à la place. La quête LV garde les 4 receivers que demande le LV Wireless Charger.
+- Steam Age (v5.2) : Enough coprocessors, Autocrafting kit, ME Building Tools et Wireless ME demandent seulement First ME network. Une petite quête explique les deux façons de recharger un terminal sans fil.
+- HV End Crystal Resonator (v5.2) : la quête se coche. Elle donne 1 resonator et 1 End Crystal au lieu de 16 End Crystals.
+- Temps de jeu (v5.2) : la commande `/playtime` compte à part le temps joué et le temps AFK. On est AFK après 5 minutes sans cliquer, tourner la tête ni changer d'écran, et ces 5 minutes comptent aussi. Le temps AFK d'avant la v5.2 n'est pas connu. Réglage : `AFK_MINUTES` dans `kubejs/server_scripts/zz_ultimate_playtime.js`.
+- Infinity Cells d'Oak Logs et de Distilled Water (v5.2) : supprimées de la boutique. Elles étaient seulement cachées : les op du serveur les voyaient encore, et le réglage des cells pouvait les remettre. La quête du Market « Infinite Distilled Water Cell » est retirée aussi, et le Greenhouse Cell Kit est caché.
+- Lucky Draws (v5.2) : les quêtes EV ont leur propre tirage, avec des Grid Energy Hatches EV de 16 A et 64 A au lieu de HV. Les pages IV, LuV, ZPM, UV et UHV ont aussi chacune le leur, avec des hatches 16 A et 64 A de leur tier au lieu de lasers, et 1 % de chances d'avoir un laser 4 096 A. La première quête de la page EV reste en HV, et celle de la page IV donne de l'EV. En UHV, les quêtes placées avant le Grid Energy Hatch donnent de l'UV.
+- Raw Material Extraction (v5.2) : les quêtes Miner, Digital Miner, Large Miner et Pump sont retirées, car ces machines vident un terrain qui n'existe pas en skyblock. Les Void Miners et les Fluid Drilling Rigs restent.
+- Spark Exchange (v5.2) : les lights valent plus cher en montant de tier, et ont tous une limite par minute. Navigation Prism (IV) : 1 000 Sparks, 100 par minute. Light-Chasing Voyage (ZPM) : 10 000, 50 par minute. Will of Sparks (UEV) : 200 000, 10 par minute. Child of the Blue Star (UXV) : 10 millions, 70 par minute. Avant, les trois derniers se vendaient 1 000, 10 000 et 25 000 sans limite. Les ventes sans limite existent toujours, mais 1 000 fois moins chères que le prix normal, au lieu de 10 fois.
+- Le kit de construction du Singularity Data Hub demande la quête UV Grid Energy Hatch (v5.2) : recyclé, il donnait plus de 500 UV Machine Hulls dès LV.
+- Surface-mount parts, en HV (v5.2) : le texte conseillait la bauxite pour le gallium, alors qu'elle vient de la Lune. Il conseille maintenant la Raw Sphalerite de l'Ancient World Fragment.
 - Shanhai Wallet (v5.1) : la quête « Off we go », au tout début, en donne un. S'il est perdu, il se refait avec 4 planches et 1 lingot de cuivre.
 - Quêtes LV (v5.1) : Ender Pearl n'attend plus la quête du LV Lightning Processor, et Annealed Copper n'attend plus celle de l'Arc Furnace. Le texte d'Annealed Copper dit qu'il y a d'autres méthodes dans JEI.
 - Le ME Hatch Disk Array, gratuit dans la Free Zone du shop, contient aussi une Infinity Cell de ME Output Hatch (v5.1). On peut le prendre 2 fois au lieu d'une, pour ceux qui ont déjà l'ancien.
@@ -268,7 +280,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 
 ---
 
-# GTL-Ultimate-EN v5.1: read me
+# GTL-Ultimate-EN v5.2: read me
 
 Java 21 is required: a recent Prism picks or downloads it by itself. Start a new world: an old world loses the blocks and items of the removed addons.
 
@@ -288,6 +300,7 @@ To enable one again: set it back to `true` in `config/gt_shanhai/machine/multibl
 
 ### Fixed machines
 These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.3.0.jar`, MIT licence). The Shanhai mod itself is not modified.
+- **Multiblock previews in JEI** (v5.2): in place of the energy hatch, several previews showed the Endgame Convergence Hub, which is disabled in this pack, so a multiblock built like in JEI did not form (Alloy Blast Smelter for example). Normal hatches now come first.
 - **Pattern Buffers** (v5.1): the circuits written in the patterns are no longer lost when the world or the area reloads. Shanhai emptied the caches of every buffer when it loaded, and the circuit went with them: the machine did not get it any more. Patterns do not have to be made again.
 - **Spacetime Wave Matrix**: no more 15x output, and its recipes use their EU again. They cost no energy before.
 - **Eternal GregTech Workshop**: its 3 modules use their EU again.
@@ -420,7 +433,7 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
   - Space Gift Pack: it no longer gives a Universal Parallel Overlimiter, near-infinite parallel for 1,000,000 Sparks. It no longer gives infinite rocket fuel either, and its 426 Power Modules are level 1 (UV) instead of 7 (OpV), which opened every Space Elevator recipe.
   - Colored Lenses quest of the Market: the infinite Spacetime Lens (UXV) and Non-Linear Optical Lens (UV) cells are removed. The 22 others stay.
   - Sales: only the Spark Exchange page buys items back. The Omniform Nucleus used to sell for 100 billion Sparks, the Universe Circuit Reassembly Unit for 10 billion and the Universe Simulation Unit for 10,000 billion.
-  - Spark Exchange: First Light, ULV circuits and Navigation Prisms can be sold in two ways, one that pays well but has a limit per minute, and one without a limit but cheaper. First Light 50 or 5 Sparks, 10 ULV circuits 400 or 40, Navigation Prism 1,000 or 100. Light-Chasing Voyage 1,000, Will of Sparks 10,000 and Child of the Blue Star 25,000 have no limit; that is 40 times less than before.
+  - Spark Exchange: First Light, ULV circuits and Navigation Prisms can be sold in two ways, one that pays well but has a limit per minute, and one without a limit but cheaper. First Light 50 Sparks, 10 ULV circuits 400, Navigation Prism 1,000 (other lights and no-limit prices: see v5.2).
   - Cloud Computation Kit: three products replace it, and they need the UHV Grid Energy Hatch quest. Cloud Computation Kit (2 transmitters, 4 receivers) and Cloud Research Data Kit (1 machine, 4 receivers) for 20,000,000 Sparks, Cloud Computation Monitor for 5,000,000. A set of 80 parts used to cost 100,000 Sparks from LV on.
   - Moon Fragment: it needs the "Tier 1 rocket" quest (HV).
   - Free Power: 153,600 EU per purchase, once every 10 minutes, enough to start a first base. It used to give 5 million EU every 30 seconds, for free and from the Steam Age.
@@ -474,7 +487,7 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
 - From LuV to MAX, Overvoltage and Periodic Table (v4.3): about thirty texts fixed (Data Bank, Space Elevator MKII, Proto Matter, Creative Chest ritual...). The "H" quest now asks for tritium instead of deuterium twice. Unknown Liquid, Cycloparaphenylene and Photoresist ask for a real bucket instead of a click. The two "Thank you for playing" quests, with a donation link, are removed. The Shanhai quest "Worldline Board" no longer shows an empty random reward.
 - The Infinity Bucket is no longer given in LV: it has its own craft (v4.3).
 - Shanhai: the quests of the ZPM to UEV worldline boards and of the Pinnacle and Ascension Matter Modules no longer draw anything above their tier (v5.0). They could give MAX items before. The UXV and OpV boards stop at UXV.
-- Market: 512 Large Distilleries for the Distilled Water cell, 512 Dimensionally Transcendent Steam Boilers for Steam, and 256 Biosphere III for the Greenhouse Cell Kit (v4.3). It was 128 for each.
+- Market: 512 Dimensionally Transcendent Steam Boilers for Steam (v4.3). It was 128 for each.
 - Shanhai collections: 8 Worldline Eternal Judgment Boards instead of 320, and 1 Universal Parallel Overlimiter instead of 16 (v4.3).
 - Shanhai: draws from quests you can complete with a click from the start only give ULV boards and an ULV module (v5.0). The LV and MV Matter Module quests give the module before them, and the MV module for 16 Copper Credits needs the MV Grid Energy Hatch quest. These quests no longer give the Heart of the Smogus, Unity Shards, the Halo or worldline fragments.
 - "Starter platinum metals" asks for the 6 platinum-group metals first and gives 32 of each (v4.3).
@@ -484,6 +497,17 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
 - The Prismatic Wings are also given in "First run", the start for new players (v4.2). Only the "Back for more" quest gave them before.
 - The hidden quest "The Long Pilgrimage" no longer gives a Compressed Astral Array (v4.2): walking 1 km was enough.
 - "Setting Sail" gave a random Primordial module and a big head start right away. Now: 16 Ancient Gold Coins instead of 648, 64 First Light instead of 512, and no more random module or random advanced currencies. The rest is unchanged.
+- Tier 2 to 7 Rockets (v5.2): each one was made from the previous rocket, alone in a crafting table. They now have the Tier 1 recipe, in an Assembler, with parts of their tier: EV for T2, T3 and T4, IV for T5, LuV for T6 and ZPM for T7.
+- Wireless Energy Receivers (v5.2): the Wireless Chargers make them almost useless. Quests and early draws give Field Generators of the same tier instead. The LV quest keeps the 4 receivers that the LV Wireless Charger needs.
+- Steam Age (v5.2): Enough coprocessors, Autocrafting kit, ME Building Tools and Wireless ME only need First ME network. A small quest explains the two ways to charge a wireless terminal.
+- HV End Crystal Resonator (v5.2): the quest is a checkmark. It gives 1 resonator and 1 End Crystal instead of 16 End Crystals.
+- Play time (v5.2): the command `/playtime` counts time played and time away (AFK) apart. You are away after 5 minutes without a click, a look around or a new screen, and these 5 minutes count too. Time away before v5.2 is not known. Setting: `AFK_MINUTES` in `kubejs/server_scripts/zz_ultimate_playtime.js`.
+- Infinity Cells of Oak Logs and Distilled Water (v5.2): deleted from the shop. They were only hidden, so server operators still saw them, and the cell switch could bring them back. The Market quest "Infinite Distilled Water Cell" is removed too, and the Greenhouse Cell Kit is hidden.
+- Lucky Draws (v5.2): the EV quests have their own draw, with 16 A and 64 A EV Grid Energy Hatches instead of HV. The IV, LuV, ZPM, UV and UHV pages each have their own too, with 16 A and 64 A hatches of their tier instead of lasers, and a 1% chance of one 4,096 A laser. The first quest of the EV page stays in HV, and the one of the IV page gives EV. In UHV, the quests before the Grid Energy Hatch give UV.
+- Raw Material Extraction (v5.2): the Miner, Digital Miner, Large Miner and Pump quests are removed, because these machines empty terrain that a skyblock does not have. The Void Miners and Fluid Drilling Rigs stay.
+- Spark Exchange (v5.2): lights are worth more at each tier, and they all have a limit per minute. Navigation Prism (IV): 1,000 Sparks, 100 per minute. Light-Chasing Voyage (ZPM): 10,000, 50 per minute. Will of Sparks (UEV): 200,000, 10 per minute. Child of the Blue Star (UXV): 10 million, 70 per minute. The last three used to sell for 1,000, 10,000 and 25,000 without a limit. No-limit sales still exist, but at 1,000 times less than the normal price instead of 10 times.
+- The Singularity Data Hub building kit needs the UV Grid Energy Hatch quest (v5.2): recycled, it gave more than 500 UV Machine Hulls from LV.
+- Surface-mount parts, in HV (v5.2): the text advised bauxite for gallium, but it comes from the Moon. It now advises the Raw Sphalerite of the Ancient World Fragment.
 - Shanhai Wallet (v5.1): the quest "Off we go", at the very start, gives one. If it is lost, craft another one with 4 planks and 1 copper ingot.
 - LV quests (v5.1): Ender Pearl no longer waits for the LV Lightning Processor quest, and Annealed Copper no longer waits for the Arc Furnace quest. The text of Annealed Copper says that JEI has other methods.
 - The ME Hatch Disk Array, free in the Free Zone of the shop, also has an Infinity Cell of ME Output Hatches (v5.1). It can be taken twice instead of once, for players who already have the old one.

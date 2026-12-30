@@ -1,0 +1,26 @@
+{
+	icon: "gtceu:doge_coin"
+	id: "5A7C1E93D04B630E"
+	loot_size: 1
+	order_index: 68
+	rewards: [
+		{ count: 5, item: "gtladditions:me_super_pattern_buffer", weight: 7.5f }
+		{ count: 5, item: "gt_shanhai:recipe_type_pattern_buffer", weight: 7.5f }
+		{ count: 64, item: "minecraft:nether_star", weight: 12.0f }
+		{ count: 8, item: "gtceu:carbon_nanoswarm", weight: 12.0f }
+		{ count: 2, item: "gtmadvancedhatch:uhv_16a_net_energy_input_hatch", weight: 4.0f }
+		{ count: 4, item: "gtmadvancedhatch:uhv_16a_net_energy_input_hatch", weight: 3.0f }
+		{ count: 2, item: "gtmadvancedhatch:uhv_64a_net_energy_input_hatch", weight: 2.5f }
+		{ count: 4, item: "gtmadvancedhatch:uhv_64a_net_energy_input_hatch", weight: 1.5f }
+		{ item: "gtmadvancedhatch:uhv_4096a_net_laser_target_hatch", weight: 1.0f }
+		{ count: 4, item: "gtceu:wetware_processor_mainframe", weight: 10.0f }
+		{ count: 4, item: "gtceu:gold_nanoswarm", weight: 8.0f }
+		{ count: 4, item: "gtceu:uv_parallel_hatch", weight: 8.0f }
+		{ count: 2, item: "gtceu:sterile_cleaning_maintenance_hatch", weight: 8.0f }
+		{ count: 10, item: "gtceu:me_dual_hatch_stock_part_machine", weight: 6.0f }
+		{ item: "gtceu:naquadah_credit", weight: 5.0f }
+		{ count: 4, item: "gtlcore:treasures_crystal", weight: 4.0f }
+		{ item: "gtladditions:super_parallel_hatch", weight: 0.001f }
+	]
+	title: "Lucky Draw: UHV"
+}

@@ -4443,7 +4443,7 @@
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "1AFF7390A40B6E27"
-				item: "gtmthings:mv_wireless_energy_receive_cover"
+				item: "gtceu:mv_field_generator"
 				type: "item"
 			}]
 			tasks: [{
@@ -4460,7 +4460,7 @@
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "58749E66FE0E6620"
-				item: "gtmthings:mv_wireless_energy_receive_cover"
+				item: "gtceu:mv_field_generator"
 				type: "item"
 			}]
 			tasks: [{
@@ -4477,10 +4477,9 @@
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "38B5BACDA479D0A6"
-				item: "gtmthings:lv_wireless_energy_receive_cover"
+				item: "gtceu:lv_field_generator"
 				type: "item"
 			}]
-			subtitle: "You can now use the Wireless Energy Acceptor to draw power straight from the wireless grid"
 			tasks: [{
 				id: "4D181E16DD78D7E6"
 				item: "gt_shanhai:lv_photon_siphon"
@@ -4495,10 +4494,9 @@
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "24914929A5AEAF1E"
-				item: "gtmthings:lv_wireless_energy_receive_cover"
+				item: "gtceu:lv_field_generator"
 				type: "item"
 			}]
-			subtitle: "You can now use the Wireless Energy Acceptor to draw power straight from the wireless grid"
 			tasks: [{
 				id: "2FB9CDD0334E2903"
 				item: "gt_shanhai:lv_zero_point_conversion"

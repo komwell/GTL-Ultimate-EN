@@ -8544,7 +8544,9 @@
           "nbt": "{RepairCost:0,display:{Name:'{\"text\":\"Singularity Data Hub Building Material Storage Array\"}'},internalCurrentPower:20000.0d,shanhai_fcs_lore:[\"§7Singularity Data Hub Building Material Pack\",\"§7Item types: §e5§7 types\",\"§7Contains all the Singularity Data Hub building materials\",\"§8Shanhai's Custom Content v2.7.3\"],shanhai_sda_runtime_uuid:1b,shanhai_sda_total:[B;2B,-85B],shanhai_sda_types:6,shanhai_sda_uuid:[I;-559567419,1545816098,-1135841208,-791768684]}"
         }
       ],
+      "description": "Needs the UV Grid Energy Hatch quest",
       "tradeMode": "BUY_ONLY",
+      "prerequisiteQuestId": "2719D88ECD353F24",
       "stableId": "3139771c-b006-43d4-a9a0-afff507051bb"
     },
     {
@@ -9406,7 +9408,7 @@
     },
     {
       "goods": "dishanhai:first_light",
-      "count": 1,
+      "count": 100,
       "category": "Spark Exchange",
       "description": "No limit, but a lower price",
       "cost": {
@@ -9436,7 +9438,7 @@
     },
     {
       "goods": "dishanhai:navigate_prism",
-      "count": 1,
+      "count": 100,
       "category": "Spark Exchange",
       "description": "No limit, but a lower price",
       "cost": {
@@ -9452,40 +9454,91 @@
       "goods": "dishanhai:light_voyage",
       "count": 1,
       "category": "Spark Exchange",
-      "cost": {
-        "spark": "1000",
-        "coins": {},
-        "items": []
-      },
-      "displayName": "Light-Chasing Voyage to Spark",
-      "tradeMode": "SELL_ONLY",
-      "stableId": "55b4c900-c758-419d-b62d-66d52ddb3799"
-    },
-    {
-      "goods": "dishanhai:star_spark",
-      "count": 1,
-      "category": "Spark Exchange",
+      "description": "50 per minute",
       "cost": {
         "spark": "10000",
         "coins": {},
         "items": []
       },
+      "displayName": "Light-Chasing Voyage to Spark",
+      "tradeMode": "SELL_ONLY",
+      "periodTicks": 1200,
+      "periodLimit": 50,
+      "stableId": "55b4c900-c758-419d-b62d-66d52ddb3799"
+    },
+    {
+      "goods": "dishanhai:light_voyage",
+      "count": 1,
+      "category": "Spark Exchange",
+      "description": "No limit, but a lower price",
+      "cost": {
+        "spark": "10",
+        "coins": {},
+        "items": []
+      },
+      "displayName": "Light-Chasing Voyage to Spark, no limit",
+      "tradeMode": "SELL_ONLY",
+      "stableId": "7d0c4f52-1b63-4e0a-9a57-3f8e21c6b901"
+    },
+    {
+      "goods": "dishanhai:star_spark",
+      "count": 1,
+      "category": "Spark Exchange",
+      "description": "10 per minute",
+      "cost": {
+        "spark": "200000",
+        "coins": {},
+        "items": []
+      },
       "displayName": "Will of Sparks to Spark",
       "tradeMode": "SELL_ONLY",
+      "periodTicks": 1200,
+      "periodLimit": 10,
       "stableId": "675870c8-e62a-4840-b1ef-0a6f4fb5e7fe"
+    },
+    {
+      "goods": "dishanhai:star_spark",
+      "count": 1,
+      "category": "Spark Exchange",
+      "description": "No limit, but a lower price",
+      "cost": {
+        "spark": "200",
+        "coins": {},
+        "items": []
+      },
+      "displayName": "Will of Sparks to Spark, no limit",
+      "tradeMode": "SELL_ONLY",
+      "stableId": "7d0c4f52-1b63-4e0a-9a57-3f8e21c6b902"
     },
     {
       "goods": "dishanhai:blue_son",
       "count": 1,
       "category": "Spark Exchange",
+      "description": "70 per minute",
       "cost": {
-        "spark": "25000",
+        "spark": "10000000",
         "coins": {},
         "items": []
       },
       "displayName": "Child of the Blue Star to Spark",
       "tradeMode": "SELL_ONLY",
+      "periodTicks": 1200,
+      "periodLimit": 70,
       "stableId": "2c30b668-de3a-49fb-8c15-196fd6c2885f"
+    },
+    {
+      "goods": "dishanhai:blue_son",
+      "count": 1,
+      "category": "Spark Exchange",
+      "description": "No limit, but a lower price",
+      "cost": {
+        "spark": "10000",
+        "coins": {},
+        "items": []
+      },
+      "displayName": "Child of the Blue Star to Spark, no limit",
+      "tradeMode": "SELL_ONLY",
+      "stableId": "7d0c4f52-1b63-4e0a-9a57-3f8e21c6b903"
     },
     {
       "goods": "gt_shanhai:super_disk_array",
@@ -9552,7 +9605,9 @@
           "nbt": "{RepairCost:0,display:{Name:'{\"text\":\"Singularity Data Hub Building Material Storage Array\"}'},internalCurrentPower:20000.0d,shanhai_fcs_lore:[\"§7Singularity Data Hub Building Material Pack\",\"§7Item types: §e5§7 types\",\"§7Contains all the Singularity Data Hub building materials\",\"§8Shanhai's Custom Content v2.7.3\"],shanhai_sda_runtime_uuid:1b,shanhai_sda_total:[B;2B,-83B],shanhai_sda_types:6,shanhai_sda_uuid:[I;-480149044,-666483791,-1159993820,295938628]}"
         }
       ],
+      "description": "Needs the UV Grid Energy Hatch quest",
       "tradeMode": "BUY_ONLY",
+      "prerequisiteQuestId": "2719D88ECD353F24",
       "stableId": "0676c642-2f05-4d13-9d12-d22a603d4902"
     },
     {
@@ -25056,26 +25111,6 @@
       "stableId": "ca3014d0-c3ad-4716-ab72-c688afc0c7fd"
     },
     {
-      "goods": "expatternprovider:infinity_cell",
-      "count": 1,
-      "category": "Infinity Cells/Early Game/ulv",
-      "cost": {
-        "spark": "0",
-        "coins": {},
-        "items": [
-          {
-            "id": "gtceu:distilled_water",
-            "fluid": true,
-            "count": 600000000
-          }
-        ]
-      },
-      "nbt": "{record:{\"#c\":\"ae2:f\",id:\"gtceu:distilled_water\"}}",
-      "tradeMode": "BUY_ONLY",
-      "hidden": true,
-      "stableId": "8ffdb066-f8c8-47ea-bf28-4f064384e12d"
-    },
-    {
       "goods": "gtceu:lanthanum_dust",
       "count": 100,
       "category": "General Goods/Normal/ev",
@@ -31762,58 +31797,6 @@
       "stableId": "f53375f2-5edb-4f39-97fa-5e2a8d083689"
     },
     {
-      "goods": "expatternprovider:infinity_cell",
-      "count": 1,
-      "category": "Infinity Cells/Early Game/ulv",
-      "cost": {
-        "spark": "400000",
-        "coins": {},
-        "items": []
-      },
-      "nbt": "{record:{\"#c\":\"ae2:i\",id:\"minecraft:oak_log\"}}",
-      "goodsList": [
-        {
-          "id": "expatternprovider:infinity_cell",
-          "fluid": false,
-          "count": 1,
-          "nbt": "{record:{\"#c\":\"ae2:i\",id:\"minecraft:oak_log\"}}"
-        },
-        {
-          "id": "expatternprovider:infinity_cell",
-          "fluid": false,
-          "count": 1,
-          "nbt": "{record:{\"#c\":\"ae2:i\",id:\"minecraft:stripped_oak_log\"}}"
-        },
-        {
-          "id": "expatternprovider:infinity_cell",
-          "fluid": false,
-          "count": 1,
-          "nbt": "{record:{\"#c\":\"ae2:i\",id:\"gtceu:rubber_log\"}}"
-        },
-        {
-          "id": "expatternprovider:infinity_cell",
-          "fluid": false,
-          "count": 1,
-          "nbt": "{record:{\"#c\":\"ae2:i\",id:\"gtceu:rubber_wood\"}}"
-        },
-        {
-          "id": "expatternprovider:infinity_cell",
-          "fluid": false,
-          "count": 1,
-          "nbt": "{record:{\"#c\":\"ae2:i\",id:\"minecraft:oak_sapling\"}}"
-        },
-        {
-          "id": "expatternprovider:infinity_cell",
-          "fluid": false,
-          "count": 1,
-          "nbt": "{record:{\"#c\":\"ae2:i\",id:\"gtceu:rubber_sapling\"}}"
-        }
-      ],
-      "tradeMode": "BUY_ONLY",
-      "hidden": true,
-      "stableId": "9874f60f-b0cc-47bb-b10d-6a786d2263ca"
-    },
-    {
       "goods": "industrial_platform:industrial_platform",
       "count": 1,
       "category": "General Goods/Functional Parts/Free",
@@ -34528,7 +34511,7 @@
     },
     {
       "goods": "kubejs:ulv_universal_circuit",
-      "count": 10,
+      "count": 1000,
       "category": "Spark Exchange",
       "description": "No limit, but a lower price",
       "cost": {
