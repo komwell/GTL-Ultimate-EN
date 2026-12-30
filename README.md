@@ -1,18 +1,64 @@
-# GTL-Ultimate-EN: automatic updates
+# GTL-Ultimate-EN
 
-The files that changed since the v5.0 zip. The game downloads them at launch with [packwiz-installer](https://github.com/packwiz/packwiz-installer).
+Automatic updates for the GTL-Ultimate-EN modpack (Minecraft 1.20.1, Forge 47.4.16, Java 21). [Français plus bas](#français).
 
-You still need the full pack first: this repository has no third-party mod.
+This repository only has the files that changed since v5.0. You need the full pack zip (v5.1 or newer) first: ask the person who gave you this link.
+
+## Install (players)
+
+1. Install [Prism Launcher](https://prismlauncher.org/) and sign in with your Minecraft account.
+2. **Add Instance → Import**, choose the pack zip, then **OK**. Do not unzip it.
+3. Start the game. A small window looks for updates first, then the game opens.
+
+The pack can use up to 12 GB of memory. If your PC has 16 GB or less, lower it in **Edit → Settings → Memory**.
+
+From then on, updates install themselves each time you start the game. Your worlds, options and key binds are never touched. No internet? Choose **Continue without updating**.
+
+### You already have v5.0 and want to keep your instance
+
+1. Put [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/tag/v0.0.3) and [packwiz-installer.jar](https://github.com/packwiz/packwiz-installer/releases/tag/v0.5.14) in the `minecraft` folder of the instance.
+2. In **Edit → Settings → Custom commands**, turn the custom commands on and paste this in **Pre-launch command**:
+
+```
+"$INST_JAVA" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update --bootstrap-main-jar packwiz-installer.jar -s client https://raw.githubusercontent.com/komwell/GTL-Ultimate-EN/stable/pack.toml
+```
+
+## Server
+
+Put the same two jars in the server folder, next to `mods`. Stop the server, run this command with Java 21, then start the server again:
+
+```
+java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update --bootstrap-main-jar packwiz-installer.jar -g -s server https://raw.githubusercontent.com/komwell/GTL-Ultimate-EN/stable/pack.toml
+```
+
+You can put it at the top of your start script. The server and the players must have the same version: restart the server after each update.
+
+---
+
+## Français
+
+Ce dépôt contient seulement les fichiers changés depuis la v5.0. Il faut d'abord le zip complet du pack (v5.1 ou plus récent) : demande-le à la personne qui t'a donné ce lien.
+
+### Installer (joueurs)
+
+1. Installe [Prism Launcher](https://prismlauncher.org/) et connecte-toi avec ton compte Minecraft.
+2. **Ajouter une instance → Importer**, choisis le zip du pack, puis **OK**. Ne le décompresse pas.
+3. Lance le jeu. Une petite fenêtre cherche d'abord les mises à jour, puis le jeu s'ouvre.
+
+Le pack peut utiliser jusqu'à 12 Go de mémoire. Si ton PC a 16 Go ou moins, baisse cette valeur dans les réglages de l'instance.
+
+Ensuite, les mises à jour s'installent toutes seules à chaque lancement. Tes mondes, tes réglages et tes touches ne sont jamais touchés. Pas d'internet ? Choisis **Continue without updating**.
+
+**Tu as déjà la v5.0 et tu veux garder ton instance :** suis les 2 étapes de « You already have v5.0 » plus haut, avec la même commande.
+
+### Serveur
+
+Mets les deux mêmes jars dans le dossier du serveur, à côté de `mods`. Arrête le serveur, lance la commande de la partie « Server » plus haut avec Java 21, puis redémarre-le. Tu peux la mettre au début de ton script de démarrage. Le serveur et les joueurs doivent avoir la même version : redémarre le serveur après chaque mise à jour.
+
+---
+
+## For the maintainer
 
 - `stable`: what players and the server receive. Every version there passed the checks and was launched in a real game.
 - `main`: work in progress. Do not point the game to it.
-
-An update never touches worlds, options, key binds or the other mods.
-
-## Going back to an older version
-
-Do not just revert the commit: packwiz deletes every file that leaves `index.toml`, instead of putting the v5.0 one back. Extract the old commit in a folder and run:
-
-`java tools/MakeUpdate.java <v5.0 zip> <that folder> . <version> rollback`
-
-`listed.txt` keeps the name of every file ever sent, so that the tool can put the right content back.
+- **Going back to an older version:** do not just revert the commit, because packwiz deletes every file that leaves `index.toml`. Extract the old commit in a folder and run `java tools/MakeUpdate.java <v5.0 zip> <that folder> . <version> rollback`. `listed.txt` keeps the name of every file ever sent.
