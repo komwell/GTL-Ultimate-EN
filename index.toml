@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "NOTE.md"
-hash = "b79c9b37f568394d3182f9ffe9967377f3c79995b001433278650b0e074edf6c"
+hash = "c81581ed6fb530621808bcf0d9b0c19070b20cbdf07064b91c8b909a7f655afc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/06D08E7D80EB667F.snbt"
@@ -42,7 +42,7 @@ hash = "37d9f0f6561b0729c66fe340281ad1ee1ba97dc6e82a5f6798a11a5547377819"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/788FB2D4EABACF18.snbt"
-hash = "a1a81a5fa73d2f65239b127a3fe0b22ae61cbf3d4c641358246ab86d50619e5e"
+hash = "9ef3c8943ad998d527c9f83c6e7b7e556f9de2eca2fd064ea64383d742392d9c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dishanhai_ftb.snbt"
@@ -170,4 +170,4 @@ hash = "27af7f96ae8ce1a4456b50ba35720511328fdb4b6975ad8911ee4e47be5ecac2"
 
 [[files]]
 file = "mods/gtl-ultimate-fixes-1.3.0.jar"
-hash = "f517c70b0a77e0c49614b2c58ec3630dc0fee8004e7b3d72d1ce13db25aa7c13"
+hash = "16796ac9e078b9f43df13f1f321dbdbf2d0554a6033139cab40e029538ec2b1e"

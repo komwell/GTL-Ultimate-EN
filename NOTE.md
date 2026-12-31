@@ -1,4 +1,4 @@
-# GTL-Ultimate-EN v5.3 : à lire
+# GTL-Ultimate-EN v5.4 : à lire
 
 Il faut Java 21 : un Prism récent le choisit ou le télécharge tout seul. Commencez un nouveau monde : un ancien monde perd les blocs et objets des addons retirés.
 
@@ -232,6 +232,8 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 - Boutique, page MAX+ (v5.3) : l'Infinity Upgrade et les Creative ME Cells sont retirés. La quête Shanhai qui demandait ces deux cells est retirée aussi, car rien d'autre n'en donne.
 - Boutique, Transfinite Computation Array (v5.3) : le kit et son pattern sont retirés. Enhancedcore a désactivé cette machine : son contrôleur est caché dans JEI, n'a plus de recette et ne se pose pas.
 - Boutique, rockets (v5.3) : les 4 rockets d'Ad Astra sont retirées. Elles ne servaient à rien ici, et leurs pièces ne se fabriquent pas. Les vraies rockets du pack se font dans un Assembler.
+- Recherches dans JEI (v5.4) : l'onglet Scanner ou Research Station manquait pour les Grid Energy Hatches LuV, ZPM et UV, les Grid Dynamo Hatches ZPM et UV, et les 5 Fusion Reactors. JEI lisait encore les anciens objets. Il montre maintenant quoi scanner pour les 344 recherches.
+- Pattern Buffers (v5.4) : le slot catalyseur refusait un objet non consommé qui avait déjà été chargé, comme l'HV Item Magnet de la recette Rare Earth Chlorides. Il l'accepte maintenant, vide ou chargé, comme un Input Bus.
 - Shanhai Wallet (v5.1) : la quête « Off we go », au tout début, en donne un. S'il est perdu, il se refait avec 4 planches et 1 lingot de cuivre.
 - Quêtes LV (v5.1) : Ender Pearl n'attend plus la quête du LV Lightning Processor, et Annealed Copper n'attend plus celle de l'Arc Furnace. Le texte d'Annealed Copper dit qu'il y a d'autres méthodes dans JEI.
 - Le ME Hatch Disk Array, gratuit dans la Free Zone du shop, contient aussi une Infinity Cell de ME Output Hatch (v5.1). On peut le prendre 2 fois au lieu d'une, pour ceux qui ont déjà l'ancien.
@@ -286,7 +288,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 
 ---
 
-# GTL-Ultimate-EN v5.3: read me
+# GTL-Ultimate-EN v5.4: read me
 
 Java 21 is required: a recent Prism picks or downloads it by itself. Start a new world: an old world loses the blocks and items of the removed addons.
 
@@ -520,6 +522,8 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
 - Shop, MAX+ page (v5.3): the Infinity Upgrade and the Creative ME Cells are removed. The Shanhai quest that asked for these two cells is removed too, because nothing else gives them.
 - Shop, Transfinite Computation Array (v5.3): the kit and its pattern are removed. Enhancedcore turned this machine off: its controller is hidden in JEI, has no recipe and cannot be placed.
 - Shop, rockets (v5.3): the 4 Ad Astra rockets are removed. They had no use here, and their parts cannot be crafted. The real rockets of the pack are made in an Assembler.
+- Research in JEI (v5.4): the Scanner or Research Station tab was missing for the LuV, ZPM and UV Grid Energy Hatches, the ZPM and UV Grid Dynamo Hatches and the 5 Fusion Reactors. JEI still read the old items. It now shows what to scan for all 344 researches.
+- Pattern Buffers (v5.4): the catalyst slot refused an item that is not consumed once it had been charged, like the HV Item Magnet of the Rare Earth Chlorides recipe. It now accepts it, empty or charged, like an Input Bus.
 - Shanhai Wallet (v5.1): the quest "Off we go", at the very start, gives one. If it is lost, craft another one with 4 planks and 1 copper ingot.
 - LV quests (v5.1): Ender Pearl no longer waits for the LV Lightning Processor quest, and Annealed Copper no longer waits for the Arc Furnace quest. The text of Annealed Copper says that JEI has other methods.
 - The ME Hatch Disk Array, free in the Free Zone of the shop, also has an Infinity Cell of ME Output Hatches (v5.1). It can be taken twice instead of once, for players who already have the old one.
