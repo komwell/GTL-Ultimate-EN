@@ -1,0 +1,11 @@
+{
+	id: "5A7C1E93D04B6312"
+	loot_size: 1
+	order_index: 31
+	rewards: [
+		{ count: 2, item: "gtmadvancedhatch:hv_16a_net_energy_input_hatch", weight: 45.0f }
+		{ count: 2, item: "gtmadvancedhatch:ev_16a_net_energy_input_hatch", weight: 30.0f }
+		{ item: "gtmadvancedhatch:ev_64a_net_energy_input_hatch", weight: 25.0f }
+	]
+	title: "Grid Hatch Lucky Draw: HV and EV"
+}

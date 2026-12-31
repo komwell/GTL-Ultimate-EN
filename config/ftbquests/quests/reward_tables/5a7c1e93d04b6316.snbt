@@ -1,0 +1,12 @@
+{
+	id: "5A7C1E93D04B6316"
+	loot_size: 1
+	order_index: 35
+	rewards: [
+		{ count: 2, item: "gtmadvancedhatch:uiv_16a_net_energy_input_hatch", weight: 40.0f }
+		{ count: 2, item: "gtmadvancedhatch:uxv_16a_net_energy_input_hatch", weight: 25.0f }
+		{ item: "gtmadvancedhatch:uiv_64a_net_energy_input_hatch", weight: 20.0f }
+		{ item: "gtmadvancedhatch:uxv_64a_net_energy_input_hatch", weight: 15.0f }
+	]
+	title: "Grid Hatch Lucky Draw: UIV and UXV"
+}

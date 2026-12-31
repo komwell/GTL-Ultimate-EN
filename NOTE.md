@@ -1,4 +1,4 @@
-# GTL-Ultimate-EN v5.2 : à lire
+# GTL-Ultimate-EN v5.3 : à lire
 
 Il faut Java 21 : un Prism récent le choisit ou le télécharge tout seul. Commencez un nouveau monde : un ancien monde perd les blocs et objets des addons retirés.
 
@@ -36,7 +36,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 - La vente des circuits ULV est limitée à 1 000 par minute, au lieu de 30 090 (v4.2). On pouvait acheter des circuits, les redescendre en ULV et les revendre plus cher. L'achat reste possible.
 - La vente du First Light est limitée à 1 000 par minute (v4.2). Il se fabrique avec de l'eau, et rien ne limitait sa vente.
 - Les tirages Basic et Advanced Matter Module sont retirés (v5.0) : ils donnaient des modules de bien plus haut tier dès la vapeur. L'Ultimate Module Lucky Draw est retiré aussi. Tous ces modules se craftent, chacun à son tier.
-- Autres produits avec une condition (v5.0) : l'Universal Parallel Overlimiter et l'Endgame Item Lucky Draw demandent la quête MAX Grid Energy Hatch, « Thread Items » la quête UXV, le Grand Lucky Draw la quête UEV. Le Worldline Board Lucky Draw demande la quête ZPM et s'arrête aux boards ZPM. Le certificat final ne s'achète qu'après la dernière quête de hk3. Les « Pick-Your-Own » Worldline Board, Worldline Shard, Matter Module, Thread Item et Endgame Item demandent la quête MAX. Le Primordial Module demande toujours 2 400 Astral Arrays.
+- Autres produits avec une condition (v5.0) : l'Universal Parallel Overlimiter et l'Endgame Item Lucky Draw demandent la quête MAX Grid Energy Hatch, le Grand Lucky Draw la quête UEV. Le Worldline Board Lucky Draw demande la quête ZPM et s'arrête aux boards ZPM. Le certificat final ne s'achète qu'après la dernière quête de hk3. Les « Pick-Your-Own » Worldline Board et Worldline Shard demandent la quête MAX. Thread Items et les autres « Pick-Your-Own » : voir v5.3. Le Primordial Module demande toujours 2 400 Astral Arrays.
 - Le Logical Compute Hatch (computation infinie) n'est plus dans la boutique ni dans « Pick-Your-Own » (v4.2). Son craft passe en UXV : il demande un Super Computer, 8 Exotic Mainframes, 32 HPCA et 64 HPCA Advanced Computation Components.
 - La vapeur ne se vend plus : c'était une source infinie de Sparks.
 - L'Infinity Cell de Warped Stem (UV) ne se revend plus : la boutique reprenait n'importe quelle Infinity Cell à ce prix, même les gratuites.
@@ -160,17 +160,16 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
   - Retirés : les articles d'addons absents du pack, 3 tirages sans aucun lot, les têtes et sponsors, et les 27 « Tips ». Les conseils utiles sont dans la quête « Invincible Little Shop ».
   - Les articles gratuits et les Infinity Cells s'achètent seulement : on ne peut plus les revendre.
   - Le Primordial Critical Processing Module ne s'achète plus directement. Restent son craft UXV et l'Ultimate Primordial Module Draw.
-  - Le tirage de covers est divisé en 7, un pour deux tiers. Chacun demande aussi 1 lingot du premier tier : steel, stainless steel, tungstensteel, naquadah alloy, neutronium, adamantium ou draconium. « Pick-Your-Own Cover » coûte 500 000 000 Sparks et 1 lingot de draconium.
+  - Le tirage de covers est divisé en 7, un pour deux tiers. Chacun demande aussi 1 lingot du premier tier : steel, stainless steel, tungstensteel, naquadah alloy, neutronium, adamantium ou draconium. Depuis la v5.3, ces tirages donnent des Grid Energy Hatches.
   - 10 ME Super Pattern Buffers et 10 proxies coûtent 5 000 000 Sparks et 16 circuits UIV, au lieu de 3 000 Sparks, et demandent la quête « UEV Grid Energy Hatch ». Un proxy se transforme en buffer dans un Assembler, avec un UIV Electric Motor non consommé (1 tick, 1 EU/t), et non plus dans une table de craft.
   - Le tirage d'Overclock Hatches est divisé en 4 : LV à UV (50 000 Sparks et 1 lingot de steel), UHV et UEV (1 000 000 et neutronium), UIV et UXV (100 000 000 et adamantium), OpV et MAX (2 milliards et draconium). Avant, 400 000 Sparks pouvaient donner un hatch MAX.
-  - Prix UXV : 500 000 000 Sparks les 100 circuits, 1 milliard le Parts Kit et 300 000 000 les Wireless Energy Receivers. C'était 5, 20 et 3 millions.
+  - Prix UXV : 500 000 000 Sparks les 100 circuits et 500 000 000 le Parts Kit (v5.3). C'était 5 et 20 millions avant la v5.0.
   - Nouvel article : 4 proxies Stellar Law pour 500 Sparks.
   - L'Advanced Primordial Module Draw coûte aussi 16 circuits UXV et demande la quête « OpV Grid Energy Hatch ».
   - Les Infinity Cells de la page UIV demandent 10 000 de chaque pièce, comme les autres tiers, au lieu de 1 000 000.
   - L'Infinity Catalyst et les circuits UV étaient vendus deux fois : il reste le moins cher (3 milliards les 10, et 1 500 000 les 100).
   - L'Io Fragment coûte 100 000 Sparks en MV comme en LV, au lieu de 3 000.
   - Les pages cachées « Cheat Items » et « dev » sont retirées. Un lien du shop normal y menait : on pouvait acheter un Matter Copier, qui copie n'importe quel objet, pour 1 Spark.
-  - Le kit du Transfinite Computation Array demande aussi 1 LuV Machine Hull : recyclé, il donnait du naquadria dès LV.
   - Les Stable Titanium Machine Casings ne se recyclent plus : le Large Fragment Collector Kit gratuit donnait 500 titanium en LV.
   - Les blocs du « Subspace Lane Hub » et leur quête sont retirés, car cette machine n'existe pas dans le pack.
 - Les quêtes du chapitre Shanhai donnent des Sparks au lieu de pièces Shanhai (v5.0). Ils vont directement dans le wallet : 1 500 au début, 10 000 ensuite et jusqu'en UV, 120 000 en UHV et UEV, 12 millions d'UXV à MAX, et 1 milliard après MAX. La quête de chaque tier (ULV, LV, MV…) demande maintenant la première quête de ce tier dans le livre, et donne plus : 2 500 Sparks en ULV, 25 000 en HV, 500 000 en LuV, 2 millions en UV, 10 millions en UIV, 1 milliard en OpV et 5 milliards après MAX. Avant, ces pièces restaient bloquées tant que la page de leur tier n'était pas ouverte. Currency Codex, Primordial Series et Matter Module donnent toujours des pièces, car on les finit en MAX.
@@ -226,6 +225,13 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 - Spark Exchange (v5.2) : les lights valent plus cher en montant de tier, et ont tous une limite par minute. Navigation Prism (IV) : 1 000 Sparks, 100 par minute. Light-Chasing Voyage (ZPM) : 10 000, 50 par minute. Will of Sparks (UEV) : 200 000, 10 par minute. Child of the Blue Star (UXV) : 10 millions, 70 par minute. Avant, les trois derniers se vendaient 1 000, 10 000 et 25 000 sans limite. Les ventes sans limite existent toujours, mais 1 000 fois moins chères que le prix normal, au lieu de 10 fois.
 - Le kit de construction du Singularity Data Hub demande la quête UV Grid Energy Hatch (v5.2) : recyclé, il donnait plus de 500 UV Machine Hulls dès LV.
 - Surface-mount parts, en HV (v5.2) : le texte conseillait la bauxite pour le gallium, alors qu'elle vient de la Lune. Il conseille maintenant la Raw Sphalerite de l'Ancient World Fragment.
+- Boutique, General Goods (v5.3) : 103 articles devenus trop chers depuis la v5.2 coûtent 2 ou 4 fois moins, surtout de LuV à UHV et en OpV. Ce sont ceux qui demandaient plus d'une minute et demie de ventes au maximum de leur tier. Les gros lots LV (Petrochemical, Wood, Slaughter, Fishery) sont divisés par 10 ou par 100. Les autres prix ne changent pas.
+- Boutique, covers (v5.3) : elle ne vend plus de Wireless Energy Receivers, et « Pick-Your-Own Cover » est retiré. Les covers se fabriquent toujours. Les 7 tirages de covers donnent maintenant des Grid Energy Hatches : 4 A et 16 A pour LV et MV, 16 A et 64 A ensuite. Chacun demande la quête Grid Energy Hatch de son tier le plus haut. Trois coûtent plus cher : 500 000 Sparks (UHV et UEV), 20 millions (UIV et UXV), 500 millions (OpV et MAX).
+- Boutique, fin de partie (v5.3) : « Thread Items » donnait des Astral Arrays dès l'UXV. Il demande maintenant la quête Astral Array Fabricator (MAX), et « Pick-Your-Own Thread Item » celle du Compressed Astral Array. « Pick-Your-Own Matter Module » demande la quête qui réunit les 16 Matter Modules, et « Pick-Your-Own Endgame Item » celle du Big Freeze - Genesis. Leurs prix étaient impossibles à payer : ils passent à 1 000 milliards de Sparks (Matter Module), 5 000 milliards (Endgame Item) et 10 000 milliards (Thread Item). Le Worldline Beacon n'est plus dans Thread Items, et la quête Shanhai OpV donne un tirage de Worldline Shards à la place. « Pick-Your-Own Hatches » est caché : il coûtait 922 trilliards de Sparks.
+- Boutique, Advanced Items (v5.3) : l'Ultimate World Fragment High-Speed Collection Module demande la quête Space Elevator (UV), et l'Omniform Nucleus la quête MAX Grid Energy Hatch. Avant, on pouvait les acheter à n'importe quel tier.
+- Boutique, page MAX+ (v5.3) : l'Infinity Upgrade et les Creative ME Cells sont retirés. La quête Shanhai qui demandait ces deux cells est retirée aussi, car rien d'autre n'en donne.
+- Boutique, Transfinite Computation Array (v5.3) : le kit et son pattern sont retirés. Enhancedcore a désactivé cette machine : son contrôleur est caché dans JEI, n'a plus de recette et ne se pose pas.
+- Boutique, rockets (v5.3) : les 4 rockets d'Ad Astra sont retirées. Elles ne servaient à rien ici, et leurs pièces ne se fabriquent pas. Les vraies rockets du pack se font dans un Assembler.
 - Shanhai Wallet (v5.1) : la quête « Off we go », au tout début, en donne un. S'il est perdu, il se refait avec 4 planches et 1 lingot de cuivre.
 - Quêtes LV (v5.1) : Ender Pearl n'attend plus la quête du LV Lightning Processor, et Annealed Copper n'attend plus celle de l'Arc Furnace. Le texte d'Annealed Copper dit qu'il y a d'autres méthodes dans JEI.
 - Le ME Hatch Disk Array, gratuit dans la Free Zone du shop, contient aussi une Infinity Cell de ME Output Hatch (v5.1). On peut le prendre 2 fois au lieu d'une, pour ceux qui ont déjà l'ancien.
@@ -280,7 +286,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 
 ---
 
-# GTL-Ultimate-EN v5.2: read me
+# GTL-Ultimate-EN v5.3: read me
 
 Java 21 is required: a recent Prism picks or downloads it by itself. Start a new world: an old world loses the blocks and items of the removed addons.
 
@@ -318,7 +324,7 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
 - ULV circuit sales are limited to 1,000 per minute instead of 30,090 (v4.2). It was possible to buy circuits, turn them into ULV ones and sell them for more. Buying circuits is still possible.
 - First Light sales are limited to 1,000 per minute (v4.2). It is made from water and nothing limited its sale.
 - The Basic and Advanced Matter Module draws are removed (v5.0): they gave modules of much higher tiers from the Steam Age. The Ultimate Module Lucky Draw is removed too. All these modules can be crafted, each at its tier.
-- Other products with a condition (v5.0): the Universal Parallel Overlimiter and the Endgame Item Lucky Draw need the MAX Grid Energy Hatch quest, "Thread Items" the UXV one, the Grand Lucky Draw the UEV one. The Worldline Board Lucky Draw needs the ZPM quest and stops at ZPM boards. The final certificate can only be bought after the last quest of hk3. The "Pick-Your-Own" Worldline Board, Worldline Shard, Matter Module, Thread Item and Endgame Item need the MAX quest. The Primordial Module still asks for 2,400 Astral Arrays.
+- Other products with a condition (v5.0): the Universal Parallel Overlimiter and the Endgame Item Lucky Draw need the MAX Grid Energy Hatch quest, the Grand Lucky Draw the UEV one. The Worldline Board Lucky Draw needs the ZPM quest and stops at ZPM boards. The final certificate can only be bought after the last quest of hk3. The "Pick-Your-Own" Worldline Board and Worldline Shard need the MAX quest. Thread Items and the other "Pick-Your-Own": see v5.3. The Primordial Module still asks for 2,400 Astral Arrays.
 - The Logical Compute Hatch (infinite computation) is no longer in the shop or in "Pick-Your-Own" (v4.2). Its craft moves to UXV: it needs a Super Computer, 8 Exotic Mainframes, 32 HPCA and 64 HPCA Advanced Computation Components.
 - Steam can no longer be sold: it was an endless source of Sparks.
 - The Warped Stem Infinity Cell (UV) can no longer be sold back: the shop bought any Infinity Cell at that price, even the free ones.
@@ -442,17 +448,16 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
   - Removed: products of addons that are not in the pack, 3 draws without any prize, player heads and sponsors, and the 27 "Tips". The useful advice is now in the "Invincible Little Shop" quest.
   - Free products and Infinity Cells can only be bought: they can no longer be sold back.
   - The Primordial Critical Processing Module can no longer be bought directly. Its UXV craft and the Ultimate Primordial Module Draw remain.
-  - The cover draw is split into 7, one for every two tiers. Each one also costs 1 ingot of its first tier: steel, stainless steel, tungstensteel, naquadah alloy, neutronium, adamantium or draconium. "Pick-Your-Own Cover" costs 500,000,000 Sparks and 1 draconium ingot.
+  - The cover draw is split into 7, one for every two tiers. Each one also costs 1 ingot of its first tier: steel, stainless steel, tungstensteel, naquadah alloy, neutronium, adamantium or draconium. Since v5.3, these draws give Grid Energy Hatches.
   - 10 ME Super Pattern Buffers and 10 proxies cost 5,000,000 Sparks and 16 UIV circuits instead of 3,000 Sparks, and need the UEV Grid Energy Hatch quest. A proxy is turned into a buffer in an Assembler, with a UIV Electric Motor that is not consumed (1 tick, 1 EU/t), no longer in a crafting table.
   - The Overclock Hatch draw is split into 4: LV to UV (50,000 Sparks and 1 steel ingot), UHV and UEV (1,000,000 and neutronium), UIV and UXV (100,000,000 and adamantium), OpV and MAX (2 billion and draconium). Before, 400,000 Sparks could give a MAX hatch.
-  - UXV prices: 500,000,000 Sparks for 100 circuits, 1 billion for the Parts Kit and 300,000,000 for the Wireless Energy Receivers. They were 5, 20 and 3 million.
+  - UXV prices: 500,000,000 Sparks for 100 circuits and 500,000,000 for the Parts Kit (v5.3). They were 5 and 20 million before v5.0.
   - New product: 4 Stellar Law proxies for 500 Sparks.
   - The Advanced Primordial Module Draw also costs 16 UXV circuits and needs the OpV Grid Energy Hatch quest.
   - The Infinity Cells of the UIV page need 10,000 of each part, like the other tiers, instead of 1,000,000.
   - The Infinity Catalyst and the UV circuits were sold twice: the cheaper one stays (3 billion for 10, and 1,500,000 for 100).
   - The Io Fragment costs 100,000 Sparks in MV as in LV, instead of 3,000.
   - The hidden "Cheat Items" and "dev" pages are removed. A link in the normal shop led there: a Matter Copier, which copies any item, cost 1 Spark.
-  - The Transfinite Computation Array kit also costs 1 LuV Machine Hull: recycled, it gave naquadria from LV.
   - Stable Titanium Machine Casings can no longer be recycled: the free Large Fragment Collector Kit gave 500 titanium in LV.
   - The "Subspace Lane Hub" blocks and their quest are removed, because this machine is not in the pack.
 - The quests of the Shanhai chapter give Sparks instead of Shanhai coins (v5.0). They go straight into the wallet: 1,500 at the start, 10,000 after that and up to UV, 120,000 in UHV and UEV, 12 million from UXV to MAX, and 1 billion after MAX. The quest of each tier (ULV, LV, MV...) now needs the first quest of that tier in the book, and gives more: 2,500 Sparks at ULV, 25,000 at HV, 500,000 at LuV, 2 million at UV, 10 million at UIV, 1 billion at OpV and 5 billion after MAX. These coins used to stay locked until the page of their tier was open. Currency Codex, Primordial Series and Matter Module still give coins, because you finish them in MAX.
@@ -508,6 +513,13 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
 - Spark Exchange (v5.2): lights are worth more at each tier, and they all have a limit per minute. Navigation Prism (IV): 1,000 Sparks, 100 per minute. Light-Chasing Voyage (ZPM): 10,000, 50 per minute. Will of Sparks (UEV): 200,000, 10 per minute. Child of the Blue Star (UXV): 10 million, 70 per minute. The last three used to sell for 1,000, 10,000 and 25,000 without a limit. No-limit sales still exist, but at 1,000 times less than the normal price instead of 10 times.
 - The Singularity Data Hub building kit needs the UV Grid Energy Hatch quest (v5.2): recycled, it gave more than 500 UV Machine Hulls from LV.
 - Surface-mount parts, in HV (v5.2): the text advised bauxite for gallium, but it comes from the Moon. It now advises the Raw Sphalerite of the Ancient World Fragment.
+- Shop, General Goods (v5.3): 103 products that became too expensive since v5.2 cost 2 or 4 times less, mostly from LuV to UHV and in OpV. They are the ones that took more than a minute and a half of sales at the limit of their tier. The big LV lots (Petrochemical, Wood, Slaughter, Fishery) are divided by 10 or 100. The other prices do not change.
+- Shop, covers (v5.3): it no longer sells Wireless Energy Receivers, and "Pick-Your-Own Cover" is removed. Covers can still be crafted. The 7 cover draws now give Grid Energy Hatches: 4 A and 16 A for LV and MV, 16 A and 64 A after that. Each one needs the Grid Energy Hatch quest of its highest tier. Three cost more: 500,000 Sparks (UHV and UEV), 20 million (UIV and UXV), 500 million (OpV and MAX).
+- Shop, endgame (v5.3): "Thread Items" gave Astral Arrays from UXV. It now needs the Astral Array Fabricator quest (MAX), and "Pick-Your-Own Thread Item" needs the Compressed Astral Array one. "Pick-Your-Own Matter Module" needs the quest that collects the 16 Matter Modules, and "Pick-Your-Own Endgame Item" needs the Big Freeze - Genesis one. Their prices could not be paid: they are now 1,000 billion Sparks (Matter Module), 5,000 billion (Endgame Item) and 10,000 billion (Thread Item). The Worldline Beacon is no longer in Thread Items, and the Shanhai OpV quest gives a Worldline Shard draw instead. "Pick-Your-Own Hatches" is hidden: it cost 922 sextillion Sparks.
+- Shop, Advanced Items (v5.3): the Ultimate World Fragment High-Speed Collection Module needs the Space Elevator quest (UV), and the Omniform Nucleus needs the MAX Grid Energy Hatch quest. Before, they could be bought at any tier.
+- Shop, MAX+ page (v5.3): the Infinity Upgrade and the Creative ME Cells are removed. The Shanhai quest that asked for these two cells is removed too, because nothing else gives them.
+- Shop, Transfinite Computation Array (v5.3): the kit and its pattern are removed. Enhancedcore turned this machine off: its controller is hidden in JEI, has no recipe and cannot be placed.
+- Shop, rockets (v5.3): the 4 Ad Astra rockets are removed. They had no use here, and their parts cannot be crafted. The real rockets of the pack are made in an Assembler.
 - Shanhai Wallet (v5.1): the quest "Off we go", at the very start, gives one. If it is lost, craft another one with 4 planks and 1 copper ingot.
 - LV quests (v5.1): Ender Pearl no longer waits for the LV Lightning Processor quest, and Annealed Copper no longer waits for the Arc Furnace quest. The text of Annealed Copper says that JEI has other methods.
 - The ME Hatch Disk Array, free in the Free Zone of the shop, also has an Infinity Cell of ME Output Hatches (v5.1). It can be taken twice instead of once, for players who already have the old one.

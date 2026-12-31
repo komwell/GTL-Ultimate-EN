@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "NOTE.md"
-hash = "135ab3f27b4b78b5bc643306ce011884c8e410ba5e68bd5def2b6c28ed314dc7"
+hash = "b79c9b37f568394d3182f9ffe9967377f3c79995b001433278650b0e074edf6c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/06D08E7D80EB667F.snbt"
@@ -42,11 +42,11 @@ hash = "37d9f0f6561b0729c66fe340281ad1ee1ba97dc6e82a5f6798a11a5547377819"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/788FB2D4EABACF18.snbt"
-hash = "94609ec252b92fa1d79896dee2199acc266ed2fbf54f4760a6d587caaa296c7a"
+hash = "a1a81a5fa73d2f65239b127a3fe0b22ae61cbf3d4c641358246ab86d50619e5e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dishanhai_ftb.snbt"
-hash = "9ce32cc0afd6169e397b1a9cb6dd259186b6fb569f4aafda2b1ecc775e99c992"
+hash = "b348f1d165a94734cececcd57a5e17cb60ca7f7ca9f3689aa68ec4da5ddcec1d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ziyuan.snbt"
@@ -85,8 +85,44 @@ file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b630e.snbt"
 hash = "86c8e079abe1b7c05c2bbee0f08df54b6f61106734b4f5f0692cd3578d6b7c41"
 
 [[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6311.snbt"
+hash = "709fb8ee70a87207bfce6f48f953370aa0a8f4c65b36622e53189b5defdabe6e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6312.snbt"
+hash = "b08e3b868f58a5538155ea8051122bc30046f21746664d29442ffff35a7a754a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6313.snbt"
+hash = "0b049f667fb03f31f5e60588a2157ca5c8142620be172199cbaaf27c6ddf47b8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6314.snbt"
+hash = "dea2bd6fff6881f5cc75763a65c43977bfb3108e0df313f8d32655dd51a347c0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6315.snbt"
+hash = "069eac7958636f2121289ca03182e3f206567a5c40710c848b27ef86a669a554"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6316.snbt"
+hash = "838d7944a6780f6847a55fba9cdd642975513d68d55512e55b6a511dce383ee5"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6317.snbt"
+hash = "6990bd69f9480929123e310a5207780718b4e944639a13cb3663a0630c406365"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/7b4e95fd45262e35.snbt"
+hash = "7076dd8930608d39588435833019f858a1d928dec8a3e46de18d00fea21b9102"
+
+[[files]]
 file = "config/gt_shanhai/shop/shop.json"
-hash = "e70003d841d9358532c08b70e55a4128c40a5d7da4349c7b189521b014fc8eb4"
+hash = "02199e8ed8789d16f97ae1885c783cbb60f4cdf021e5faa79db822d7c83dacad"
+
+[[files]]
+file = "config/gt_shanhai/shop/shop_quest_links.json"
+hash = "c2b0c55b6fb7abd5c28ca244c4b8451560b792364a2555a3a7f061ccd5248953"
 
 [[files]]
 file = "kubejs/config/infinity_cells_shop.json"

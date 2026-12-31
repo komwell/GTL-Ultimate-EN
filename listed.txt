@@ -19,7 +19,16 @@ config/ftbquests/quests/reward_tables/5a7c1e93d04b630b.snbt
 config/ftbquests/quests/reward_tables/5a7c1e93d04b630c.snbt
 config/ftbquests/quests/reward_tables/5a7c1e93d04b630d.snbt
 config/ftbquests/quests/reward_tables/5a7c1e93d04b630e.snbt
+config/ftbquests/quests/reward_tables/5a7c1e93d04b6311.snbt
+config/ftbquests/quests/reward_tables/5a7c1e93d04b6312.snbt
+config/ftbquests/quests/reward_tables/5a7c1e93d04b6313.snbt
+config/ftbquests/quests/reward_tables/5a7c1e93d04b6314.snbt
+config/ftbquests/quests/reward_tables/5a7c1e93d04b6315.snbt
+config/ftbquests/quests/reward_tables/5a7c1e93d04b6316.snbt
+config/ftbquests/quests/reward_tables/5a7c1e93d04b6317.snbt
+config/ftbquests/quests/reward_tables/7b4e95fd45262e35.snbt
 config/gt_shanhai/shop/shop.json
+config/gt_shanhai/shop/shop_quest_links.json
 kubejs/config/infinity_cells_shop.json
 kubejs/data/gtl_ultimate/recipes/shanhai_wallet.json
 kubejs/data/gtl_ultimate/recipes/tier_2_rocket.json

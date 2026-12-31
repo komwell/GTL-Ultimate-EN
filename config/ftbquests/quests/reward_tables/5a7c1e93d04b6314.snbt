@@ -1,0 +1,12 @@
+{
+	id: "5A7C1E93D04B6314"
+	loot_size: 1
+	order_index: 33
+	rewards: [
+		{ count: 2, item: "gtmadvancedhatch:zpm_16a_net_energy_input_hatch", weight: 40.0f }
+		{ count: 2, item: "gtmadvancedhatch:uv_16a_net_energy_input_hatch", weight: 25.0f }
+		{ item: "gtmadvancedhatch:zpm_64a_net_energy_input_hatch", weight: 20.0f }
+		{ item: "gtmadvancedhatch:uv_64a_net_energy_input_hatch", weight: 15.0f }
+	]
+	title: "Grid Hatch Lucky Draw: ZPM and UV"
+}

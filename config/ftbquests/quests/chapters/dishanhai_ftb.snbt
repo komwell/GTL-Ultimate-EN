@@ -4111,7 +4111,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "6DCF3D3E0F8D8530"
-					table_id: 8885204029867961909L
+					table_id: 6565375869008878092L
 					type: "random"
 				}
 			]
@@ -7239,25 +7239,6 @@
 			]
 			x: 60.0d
 			y: 1.0d
-		}
-		{
-			dependencies: ["31584D4BEF90C41D"]
-			id: "47C2BF953187487D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "3EFBFA8BB583C6C0"
-					item: "ae2:creative_item_cell"
-					type: "item"
-				}
-				{
-					id: "3669B3DFF809B8C2"
-					item: "ae2:creative_fluid_cell"
-					type: "item"
-				}
-			]
-			x: 64.0d
-			y: 0.0d
 		}
 		{
 			dependencies: ["0CFCBADA589A5458"]

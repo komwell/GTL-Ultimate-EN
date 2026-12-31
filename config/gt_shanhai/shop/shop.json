@@ -7544,8 +7544,8 @@
           "count": 100
         }
       ],
-      "description": "Needs the UXV Grid Energy Hatch quest",
-      "prerequisiteQuestId": "17F6AFC430A15CDA",
+      "description": "Needs the Astral Array Fabricator quest (MAX)",
+      "prerequisiteQuestId": "0B87BB83444F0ED0",
       "stableId": "4492513a-0c4b-48f1-8237-7505a29cb798"
     },
     {
@@ -7715,6 +7715,7 @@
       "tradeMode": "BUY_ONLY",
       "periodTicks": 6000,
       "periodLimit": 100,
+      "hidden": true,
       "stableId": "a01c4261-9dde-486e-ac59-0dc9d5516231"
     },
     {
@@ -7904,7 +7905,7 @@
       "count": 1,
       "category": "Pick-Your-Own",
       "cost": {
-        "spark": "9223372036854775800",
+        "spark": "1000000000000",
         "coins": {},
         "items": []
       },
@@ -7915,8 +7916,8 @@
       "tradeMode": "BUY_ONLY",
       "periodTicks": 6000,
       "periodLimit": 3000,
-      "description": "Needs the MAX Grid Energy Hatch quest",
-      "prerequisiteQuestId": "1DA72A668D70950E",
+      "description": "Needs the Shanhai collection quest with all 16 Matter Modules",
+      "prerequisiteQuestId": "55AC899B6E053A01",
       "stableId": "24a191a0-49ef-4cb6-a340-50bbc7ac32e1"
     },
     {
@@ -7925,7 +7926,7 @@
       "category": "Pick-Your-Own",
       "limit": 9993,
       "cost": {
-        "spark": "92233720368547758",
+        "spark": "10000000000000",
         "coins": {},
         "items": []
       },
@@ -7934,33 +7935,9 @@
       "ftbqSubMode": "CHOICE",
       "displayName": "Pick-Your-Own Thread Item",
       "tradeMode": "BUY_ONLY",
-      "description": "Needs the MAX Grid Energy Hatch quest",
-      "prerequisiteQuestId": "1DA72A668D70950E",
+      "description": "Needs the Compressed Astral Array quest",
+      "prerequisiteQuestId": "4BF3799D090C6556",
       "stableId": "00dcbd27-8706-49fc-bc00-55cc132adab0"
-    },
-    {
-      "goods": "gtmthings:lv_wireless_energy_receive_cover",
-      "count": 1,
-      "category": "Pick-Your-Own",
-      "cost": {
-        "spark": "500000000",
-        "coins": {},
-        "items": [
-          {
-            "id": "gtceu:draconium_ingot",
-            "fluid": false,
-            "count": 1
-          }
-        ]
-      },
-      "rewardMode": "FTBQ",
-      "ftbqTableId": "17FC421B0616EF1A",
-      "ftbqSubMode": "CHOICE",
-      "displayName": "Pick-Your-Own Cover",
-      "tradeMode": "BUY_ONLY",
-      "periodTicks": 6000,
-      "periodLimit": 30000,
-      "stableId": "2c861567-15ed-4c6b-8492-b47fe6cd20b3"
     },
     {
       "goods": "gtladditions:super_parallel_hatch",
@@ -10493,10 +10470,10 @@
     },
 
     {
-      "goods": "gtmthings:lv_wireless_energy_receive_cover",
+      "goods": "gtmadvancedhatch:lv_16a_net_energy_input_hatch",
       "count": 1,
       "category": "Lucky Draw",
-      "description": "Wireless Energy Receivers of LV and MV, normal and 4A, or a wireless transfer cover",
+      "description": "4A and 16A Grid Energy Hatches of LV and MV\n\nNeeds the MV Grid Energy Hatch quest",
       "cost": {
         "spark": "2000",
         "coins": {},
@@ -10511,15 +10488,16 @@
       "rewardMode": "FTBQ",
       "ftbqTableId": "5A7C1E93D04B6311",
       "ftbqSubMode": "RANDOM",
-      "displayName": "Cover Lucky Draw: LV and MV",
+      "displayName": "Grid Hatch Lucky Draw: LV and MV",
       "tradeMode": "BUY_ONLY",
+      "prerequisiteQuestId": "56EA21AD61D2ACB1",
       "stableId": "bd891580-2268-330a-88fe-a76a4198117e"
     },
     {
-      "goods": "gtmthings:hv_wireless_energy_receive_cover",
+      "goods": "gtmadvancedhatch:hv_16a_net_energy_input_hatch",
       "count": 1,
       "category": "Lucky Draw",
-      "description": "Wireless Energy Receivers of HV and EV, normal and 4A, or a wireless transfer cover",
+      "description": "16A and 64A Grid Energy Hatches of HV and EV\n\nNeeds the EV Grid Energy Hatch quest",
       "cost": {
         "spark": "10000",
         "coins": {},
@@ -10534,15 +10512,16 @@
       "rewardMode": "FTBQ",
       "ftbqTableId": "5A7C1E93D04B6312",
       "ftbqSubMode": "RANDOM",
-      "displayName": "Cover Lucky Draw: HV and EV",
+      "displayName": "Grid Hatch Lucky Draw: HV and EV",
       "tradeMode": "BUY_ONLY",
+      "prerequisiteQuestId": "4C43D30FD9B89965",
       "stableId": "beee6055-2adf-3aac-927f-f08c3a7f418f"
     },
     {
-      "goods": "gtmthings:iv_wireless_energy_receive_cover",
+      "goods": "gtmadvancedhatch:iv_16a_net_energy_input_hatch",
       "count": 1,
       "category": "Lucky Draw",
-      "description": "Wireless Energy Receivers of IV and LuV, normal and 4A, or a wireless transfer cover",
+      "description": "16A and 64A Grid Energy Hatches of IV and LuV\n\nNeeds the LuV Grid Energy Hatch quest",
       "cost": {
         "spark": "20000",
         "coins": {},
@@ -10557,15 +10536,16 @@
       "rewardMode": "FTBQ",
       "ftbqTableId": "5A7C1E93D04B6313",
       "ftbqSubMode": "RANDOM",
-      "displayName": "Cover Lucky Draw: IV and LuV",
+      "displayName": "Grid Hatch Lucky Draw: IV and LuV",
       "tradeMode": "BUY_ONLY",
+      "prerequisiteQuestId": "00B9091E4824D78C",
       "stableId": "58eb2ceb-4302-3c14-91bf-6a51eb404b58"
     },
     {
-      "goods": "gtmthings:zpm_wireless_energy_receive_cover",
+      "goods": "gtmadvancedhatch:zpm_16a_net_energy_input_hatch",
       "count": 1,
       "category": "Lucky Draw",
-      "description": "Wireless Energy Receivers of ZPM and UV, normal and 4A, or a wireless transfer cover",
+      "description": "16A and 64A Grid Energy Hatches of ZPM and UV\n\nNeeds the UV Grid Energy Hatch quest",
       "cost": {
         "spark": "100000",
         "coins": {},
@@ -10580,17 +10560,18 @@
       "rewardMode": "FTBQ",
       "ftbqTableId": "5A7C1E93D04B6314",
       "ftbqSubMode": "RANDOM",
-      "displayName": "Cover Lucky Draw: ZPM and UV",
+      "displayName": "Grid Hatch Lucky Draw: ZPM and UV",
       "tradeMode": "BUY_ONLY",
+      "prerequisiteQuestId": "2719D88ECD353F24",
       "stableId": "8f349452-810e-33f3-a0c5-bc9be6fd51b4"
     },
     {
-      "goods": "gtmthings:uhv_wireless_energy_receive_cover",
+      "goods": "gtmadvancedhatch:uhv_16a_net_energy_input_hatch",
       "count": 1,
       "category": "Lucky Draw",
-      "description": "Wireless Energy Receivers of UHV and UEV, normal and 4A, or a wireless transfer cover",
+      "description": "16A and 64A Grid Energy Hatches of UHV and UEV\n\nNeeds the UEV Grid Energy Hatch quest",
       "cost": {
-        "spark": "200000",
+        "spark": "500000",
         "coins": {},
         "items": [
           {
@@ -10603,17 +10584,18 @@
       "rewardMode": "FTBQ",
       "ftbqTableId": "5A7C1E93D04B6315",
       "ftbqSubMode": "RANDOM",
-      "displayName": "Cover Lucky Draw: UHV and UEV",
+      "displayName": "Grid Hatch Lucky Draw: UHV and UEV",
       "tradeMode": "BUY_ONLY",
+      "prerequisiteQuestId": "78F0147BABE80DDD",
       "stableId": "5dc286d5-96a2-3de1-91aa-e8801374cfe4"
     },
     {
-      "goods": "gtmthings:uiv_wireless_energy_receive_cover",
+      "goods": "gtmadvancedhatch:uiv_16a_net_energy_input_hatch",
       "count": 1,
       "category": "Lucky Draw",
-      "description": "Wireless Energy Receivers of UIV and UXV, normal and 4A, or a wireless transfer cover",
+      "description": "16A and 64A Grid Energy Hatches of UIV and UXV\n\nNeeds the UXV Grid Energy Hatch quest",
       "cost": {
-        "spark": "2000000",
+        "spark": "20000000",
         "coins": {},
         "items": [
           {
@@ -10626,17 +10608,18 @@
       "rewardMode": "FTBQ",
       "ftbqTableId": "5A7C1E93D04B6316",
       "ftbqSubMode": "RANDOM",
-      "displayName": "Cover Lucky Draw: UIV and UXV",
+      "displayName": "Grid Hatch Lucky Draw: UIV and UXV",
       "tradeMode": "BUY_ONLY",
+      "prerequisiteQuestId": "17F6AFC430A15CDA",
       "stableId": "8df91557-4c24-3d14-829e-7cd67fc43d65"
     },
     {
-      "goods": "gtmthings:opv_wireless_energy_receive_cover",
+      "goods": "gtmadvancedhatch:opv_16a_net_energy_input_hatch",
       "count": 1,
       "category": "Lucky Draw",
-      "description": "Wireless Energy Receivers of OpV and MAX, normal and 4A, or a wireless transfer cover",
+      "description": "16A and 64A Grid Energy Hatches of OpV and MAX\n\nNeeds the MAX Grid Energy Hatch quest",
       "cost": {
-        "spark": "200000000",
+        "spark": "500000000",
         "coins": {},
         "items": [
           {
@@ -10649,8 +10632,9 @@
       "rewardMode": "FTBQ",
       "ftbqTableId": "5A7C1E93D04B6317",
       "ftbqSubMode": "RANDOM",
-      "displayName": "Cover Lucky Draw: OpV and MAX",
+      "displayName": "Grid Hatch Lucky Draw: OpV and MAX",
       "tradeMode": "BUY_ONLY",
+      "prerequisiteQuestId": "1DA72A668D70950E",
       "stableId": "8bec47b2-bfd0-3745-b1df-04306ccae9a6"
     },
     {
@@ -23034,132 +23018,6 @@
       "stableId": "1f90ed72-b7ae-43cf-9249-50794d1d7676"
     },
     {
-      "goods": "gtceu:transfinite_computation_array",
-      "count": 1,
-      "category": "General Goods/Machines/gtlcore",
-      "limit": 2,
-      "cost": {
-        "spark": "100000",
-        "coins": {},
-        "items": [
-          {
-            "id": "gtceu:luv_machine_hull",
-            "fluid": false,
-            "count": 1
-          }
-        ]
-      },
-      "goodsList": [
-        {
-          "id": "gtceu:transfinite_computation_array",
-          "fluid": false,
-          "count": 1
-        },
-        {
-          "id": "gtlcore:max_storage",
-          "fluid": false,
-          "count": 1
-        },
-        {
-          "id": "mae2:256x_crafting_accelerator",
-          "fluid": false,
-          "count": 308
-        },
-        {
-          "id": "gtceu:me_crafting_cpu_interface",
-          "fluid": false,
-          "count": 1
-        },
-        {
-          "id": "gtlcore:oxidation_resistant_hastelloy_n_mechanical_casing",
-          "fluid": false,
-          "count": 232
-        },
-        {
-          "id": "gtlcore:iridium_casing",
-          "fluid": false,
-          "count": 844
-        },
-        {
-          "id": "gtlcore:improved_superconductor_coil",
-          "fluid": false,
-          "count": 26
-        },
-        {
-          "id": "ad_astra:glowing_iron_pillar",
-          "fluid": false,
-          "count": 13
-        },
-        {
-          "id": "gtceu:naquadria_frame",
-          "fluid": false,
-          "count": 159
-        },
-        {
-          "id": "ae2:smooth_sky_stone_wall",
-          "fluid": false,
-          "count": 105
-        },
-        {
-          "id": "gtceu:tempered_glass",
-          "fluid": false,
-          "count": 24
-        },
-        {
-          "id": "gtceu:electrolytic_cell",
-          "fluid": false,
-          "count": 28
-        },
-        {
-          "id": "gtceu:palladium_substation",
-          "fluid": false,
-          "count": 522
-        },
-        {
-          "id": "gtceu:heat_vent",
-          "fluid": false,
-          "count": 32
-        },
-        {
-          "id": "gtceu:extreme_engine_intake_casing",
-          "fluid": false,
-          "count": 5
-        },
-        {
-          "id": "gtceu:sterilizing_filter_casing",
-          "fluid": false,
-          "count": 16
-        },
-        {
-          "id": "gtceu:cleanroom_glass",
-          "fluid": false,
-          "count": 72
-        },
-        {
-          "id": "gtceu:advanced_computer_casing",
-          "fluid": false,
-          "count": 52
-        },
-        {
-          "id": "gtceu:computer_heat_vent",
-          "fluid": false,
-          "count": 50
-        },
-        {
-          "id": "gtceu:high_power_casing",
-          "fluid": false,
-          "count": 36
-        },
-        {
-          "id": "minecraft:water",
-          "fluid": true,
-          "count": 998000
-        }
-      ],
-      "tradeMode": "BUY_ONLY",
-      "stableId": "1b920f29-7b90-4c10-99f0-be208f5ba7d6"
-    },
-    {
       "goods": "kubejs:luv_universal_circuit",
       "count": 1,
       "category": "General Goods/Normal/luv",
@@ -23179,7 +23037,7 @@
       "count": 100,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "1000000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -23239,7 +23097,7 @@
       "count": 100,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "400000",
+        "spark": "200000",
         "coins": {},
         "items": []
       },
@@ -24444,7 +24302,7 @@
       "count": 100,
       "category": "General Goods/Normal/iv",
       "cost": {
-        "spark": "500000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -24516,7 +24374,7 @@
       "count": 100,
       "category": "General Goods/Normal/iv",
       "cost": {
-        "spark": "1000000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -24641,7 +24499,7 @@
       "count": 100,
       "category": "General Goods/Normal/iv",
       "cost": {
-        "spark": "500000",
+        "spark": "250000",
         "coins": {},
         "items": [
           {
@@ -24850,35 +24708,11 @@
       "stableId": "97470b0a-9428-4ec0-b3f8-0b2c8a26d49e"
     },
     {
-      "goods": "gtmthings:iv_wireless_energy_receive_cover",
-      "count": 10,
-      "category": "General Goods/Normal/iv",
-      "cost": {
-        "spark": "50000",
-        "coins": {},
-        "items": []
-      },
-      "tradeMode": "BUY_ONLY",
-      "stableId": "dbb9d9f4-9809-4313-b71d-f6e9fcd54fad"
-    },
-    {
-      "goods": "gtmthings:iv_4a_wireless_energy_receive_cover",
-      "count": 10,
-      "category": "General Goods/Normal/iv",
-      "cost": {
-        "spark": "100000",
-        "coins": {},
-        "items": []
-      },
-      "tradeMode": "BUY_ONLY",
-      "stableId": "731bd25c-6393-40c3-bc63-e51d8eb8a3f6"
-    },
-    {
       "goods": "gtceu:advanced_smd_transistor",
       "count": 100,
       "category": "General Goods/Normal/iv",
       "cost": {
-        "spark": "500000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -25115,7 +24949,7 @@
       "count": 100,
       "category": "General Goods/Normal/ev",
       "cost": {
-        "spark": "100000",
+        "spark": "50000",
         "coins": {},
         "items": [
           {
@@ -25441,7 +25275,7 @@
       "count": 100,
       "category": "General Goods/Normal/ev",
       "cost": {
-        "spark": "500000",
+        "spark": "130000",
         "coins": {},
         "items": [
           {
@@ -25696,7 +25530,7 @@
       "count": 100,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "300000",
+        "spark": "150000",
         "coins": {},
         "items": []
       },
@@ -25744,7 +25578,7 @@
       "count": 1000,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "1000000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -25806,7 +25640,7 @@
       "count": 100,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "200000",
+        "spark": "100000",
         "coins": {},
         "items": []
       },
@@ -25818,7 +25652,7 @@
       "count": 100,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "200000",
+        "spark": "100000",
         "coins": {},
         "items": []
       },
@@ -25830,7 +25664,7 @@
       "count": 100,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "300000",
+        "spark": "150000",
         "coins": {},
         "items": []
       },
@@ -25842,7 +25676,7 @@
       "count": 100,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "400000",
+        "spark": "200000",
         "coins": {},
         "items": []
       },
@@ -25850,36 +25684,11 @@
       "stableId": "31058c91-76f7-4901-9e68-234da16748bb"
     },
     {
-      "goods": "gtmthings:luv_wireless_energy_receive_cover",
-      "count": 10,
-      "category": "General Goods/Normal/luv",
-      "cost": {
-        "spark": "200000",
-        "coins": {},
-        "items": []
-      },
-      "goodsList": [
-        {
-          "id": "gtmthings:luv_wireless_energy_receive_cover",
-          "fluid": false,
-          "count": 10
-        },
-        {
-          "id": "gtmthings:luv_4a_wireless_energy_receive_cover",
-          "fluid": false,
-          "count": 10
-        }
-      ],
-      "tradeMode": "BUY_ONLY",
-      "displayName": "LuV Wireless Energy Receivers (normal and 4A)",
-      "stableId": "0dbf588a-8231-4e2e-9eba-6fc22ddd45c6"
-    },
-    {
       "goods": "gtceu:naquadah_boule",
       "count": 100,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "500000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -25891,7 +25700,7 @@
       "count": 10,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "1500000",
+        "spark": "380000",
         "coins": {},
         "items": []
       },
@@ -25903,7 +25712,7 @@
       "count": 10,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "1000000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -25915,7 +25724,7 @@
       "count": 10,
       "category": "General Goods/Normal/luv",
       "cost": {
-        "spark": "1000000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -25942,7 +25751,7 @@
       "count": 100,
       "category": "General Goods/Normal/zpm",
       "cost": {
-        "spark": "2000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26002,7 +25811,7 @@
       "count": 100,
       "category": "General Goods/Normal/zpm",
       "cost": {
-        "spark": "1000000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -26088,7 +25897,7 @@
       "count": 10,
       "category": "General Goods/Normal/zpm",
       "cost": {
-        "spark": "1000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26130,7 +25939,7 @@
       "count": 10,
       "category": "General Goods/Normal/zpm",
       "cost": {
-        "spark": "1000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26142,37 +25951,12 @@
       "count": 10,
       "category": "General Goods/Normal/zpm",
       "cost": {
-        "spark": "1000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
       "tradeMode": "BUY_ONLY",
       "stableId": "a48baba6-1fed-400a-9771-26b87e24509d"
-    },
-    {
-      "goods": "gtmthings:zpm_wireless_energy_receive_cover",
-      "count": 10,
-      "category": "General Goods/Normal/zpm",
-      "cost": {
-        "spark": "1000000",
-        "coins": {},
-        "items": []
-      },
-      "goodsList": [
-        {
-          "id": "gtmthings:zpm_wireless_energy_receive_cover",
-          "fluid": false,
-          "count": 10
-        },
-        {
-          "id": "gtmthings:zpm_4a_wireless_energy_receive_cover",
-          "fluid": false,
-          "count": 10
-        }
-      ],
-      "tradeMode": "BUY_ONLY",
-      "displayName": "ZPM Wireless Energy Receivers (normal and 4A)",
-      "stableId": "26cf0ddf-38de-4f7c-b3cb-01a13abe3f31"
     },
     {
       "goods": "gtlcore:fast_conversion_simulate_card",
@@ -26203,7 +25987,7 @@
       "count": 10000,
       "category": "General Goods/Normal/zpm",
       "cost": {
-        "spark": "1000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26280,7 +26064,7 @@
       "count": 100,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "3000000",
+        "spark": "750000",
         "coins": {},
         "items": []
       },
@@ -26340,7 +26124,7 @@
       "count": 10000,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "4000000",
+        "spark": "1000000",
         "coins": {},
         "items": []
       },
@@ -26352,7 +26136,7 @@
       "count": 1000,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "500000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -26377,7 +26161,7 @@
       "count": 100,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "1500000",
+        "spark": "380000",
         "coins": {},
         "items": []
       },
@@ -26389,7 +26173,7 @@
       "count": 1000,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "800000",
+        "spark": "200000",
         "coins": {},
         "items": []
       },
@@ -26401,7 +26185,7 @@
       "count": 100,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "1000000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -26413,7 +26197,7 @@
       "count": 1000,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "700000",
+        "spark": "180000",
         "coins": {},
         "items": []
       },
@@ -26425,7 +26209,7 @@
       "count": 100,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "2000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26437,7 +26221,7 @@
       "count": 10,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "1000000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -26449,7 +26233,7 @@
       "count": 100,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "3000000",
+        "spark": "750000",
         "coins": {},
         "items": []
       },
@@ -26461,7 +26245,7 @@
       "count": 10,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "3000000",
+        "spark": "750000",
         "coins": {},
         "items": []
       },
@@ -26473,7 +26257,7 @@
       "count": 50,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "1000000",
+        "spark": "250000",
         "coins": {},
         "items": []
       },
@@ -26485,7 +26269,7 @@
       "count": 10,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "2000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26497,7 +26281,7 @@
       "count": 10,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "4000000",
+        "spark": "1000000",
         "coins": {},
         "items": []
       },
@@ -26524,7 +26308,7 @@
       "count": 100,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "5000000",
+        "spark": "1300000",
         "coins": {},
         "items": []
       },
@@ -26584,7 +26368,7 @@
       "count": 100,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "3000000",
+        "spark": "750000",
         "coins": {},
         "items": []
       },
@@ -26592,36 +26376,11 @@
       "stableId": "d8f90d0d-2352-42aa-8f11-518e2218674c"
     },
     {
-      "goods": "gtmthings:uhv_wireless_energy_receive_cover",
-      "count": 10,
-      "category": "General Goods/Normal/uhv",
-      "cost": {
-        "spark": "1500000",
-        "coins": {},
-        "items": []
-      },
-      "goodsList": [
-        {
-          "id": "gtmthings:uhv_wireless_energy_receive_cover",
-          "fluid": false,
-          "count": 10
-        },
-        {
-          "id": "gtmthings:uhv_4a_wireless_energy_receive_cover",
-          "fluid": false,
-          "count": 10
-        }
-      ],
-      "tradeMode": "BUY_ONLY",
-      "displayName": "UHV Wireless Energy Receivers (normal and 4A)",
-      "stableId": "2a6be344-45c6-4d55-a904-c0059b392c5f"
-    },
-    {
       "goods": "gtceu:kevlar_plate",
       "count": 100,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "2000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26646,7 +26405,7 @@
       "count": 100,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "1000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26670,7 +26429,7 @@
       "count": 100,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "5000000",
+        "spark": "1300000",
         "coins": {},
         "items": []
       },
@@ -26713,7 +26472,7 @@
       "count": 100,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "1000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26737,7 +26496,7 @@
       "count": 100,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "900000",
+        "spark": "450000",
         "coins": {},
         "items": []
       },
@@ -26749,7 +26508,7 @@
       "count": 100,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "1000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26761,7 +26520,7 @@
       "count": 10,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "3000000",
+        "spark": "750000",
         "coins": {},
         "items": []
       },
@@ -26773,7 +26532,7 @@
       "count": 1000,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "1000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26785,7 +26544,7 @@
       "count": 10,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "1000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26797,7 +26556,7 @@
       "count": 50,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "3000000",
+        "spark": "750000",
         "coins": {},
         "items": []
       },
@@ -26809,7 +26568,7 @@
       "count": 100,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "1000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26821,7 +26580,7 @@
       "count": 10000,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "1000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26833,7 +26592,7 @@
       "count": 100,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "2000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26863,7 +26622,7 @@
       "count": 100,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "800000",
+        "spark": "400000",
         "coins": {},
         "items": []
       },
@@ -26893,7 +26652,7 @@
       "count": 35,
       "category": "General Goods/Normal/uhv",
       "cost": {
-        "spark": "2000000",
+        "spark": "500000",
         "coins": {},
         "items": []
       },
@@ -26939,7 +26698,7 @@
       "count": 100,
       "category": "General Goods/Normal/uev",
       "cost": {
-        "spark": "10000000",
+        "spark": "2500000",
         "coins": {},
         "items": []
       },
@@ -26999,37 +26758,12 @@
       "count": 100,
       "category": "General Goods/Normal/uev",
       "cost": {
-        "spark": "4000000",
+        "spark": "2000000",
         "coins": {},
         "items": []
       },
       "tradeMode": "BUY_ONLY",
       "stableId": "ea66f91f-43c0-4140-9b09-31a44d10156e"
-    },
-    {
-      "goods": "gtmthings:uev_wireless_energy_receive_cover",
-      "count": 10,
-      "category": "General Goods/Normal/uev",
-      "cost": {
-        "spark": "2000000",
-        "coins": {},
-        "items": []
-      },
-      "goodsList": [
-        {
-          "id": "gtmthings:uev_wireless_energy_receive_cover",
-          "fluid": false,
-          "count": 10
-        },
-        {
-          "id": "gtmthings:uev_4a_wireless_energy_receive_cover",
-          "fluid": false,
-          "count": 10
-        }
-      ],
-      "tradeMode": "BUY_ONLY",
-      "displayName": "UEV Wireless Energy Receivers (normal and 4A)",
-      "stableId": "aa34bc92-9ada-4968-a420-38b99b6b9c3a"
     },
     {
       "goods": "gtceu:iron_dust",
@@ -27072,7 +26806,7 @@
       "count": 10,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "700000",
+        "spark": "180000",
         "coins": {},
         "items": []
       },
@@ -27144,7 +26878,7 @@
       "count": 100,
       "category": "General Goods/Normal/uev",
       "cost": {
-        "spark": "4000000",
+        "spark": "2000000",
         "coins": {},
         "items": []
       },
@@ -27228,7 +26962,7 @@
       "count": 2000,
       "category": "General Goods/Normal/uev",
       "cost": {
-        "spark": "4000000",
+        "spark": "2000000",
         "coins": {},
         "items": []
       },
@@ -27240,7 +26974,7 @@
       "count": 10,
       "category": "General Goods/Normal/uev",
       "cost": {
-        "spark": "5000000",
+        "spark": "2500000",
         "coins": {},
         "items": []
       },
@@ -27252,7 +26986,7 @@
       "count": 5000,
       "category": "General Goods/Normal/uev",
       "cost": {
-        "spark": "3000000",
+        "spark": "1500000",
         "coins": {},
         "items": []
       },
@@ -27312,7 +27046,7 @@
       "count": 10,
       "category": "General Goods/Normal/uev",
       "cost": {
-        "spark": "4000000",
+        "spark": "2000000",
         "coins": {},
         "items": []
       },
@@ -27339,7 +27073,7 @@
       "count": 100,
       "category": "General Goods/Normal/uxv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -27407,31 +27141,6 @@
       "stableId": "4b6145cd-3425-4a07-ac77-41e9e14139b3"
     },
     {
-      "goods": "gtmthings:uxv_wireless_energy_receive_cover",
-      "count": 10,
-      "category": "General Goods/Normal/uxv",
-      "cost": {
-        "spark": "300000000",
-        "coins": {},
-        "items": []
-      },
-      "goodsList": [
-        {
-          "id": "gtmthings:uxv_wireless_energy_receive_cover",
-          "fluid": false,
-          "count": 10
-        },
-        {
-          "id": "gtmthings:uxv_4a_wireless_energy_receive_cover",
-          "fluid": false,
-          "count": 10
-        }
-      ],
-      "tradeMode": "BUY_ONLY",
-      "displayName": "UXV Wireless Energy Receivers (normal and 4A)",
-      "stableId": "8189fa89-953a-48cb-9fb0-2930cd0ffe55"
-    },
-    {
       "goods": "kubejs:resonating_gem",
       "count": 10000,
       "category": "General Goods/Normal/uxv",
@@ -27489,7 +27198,7 @@
       "count": 10,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "900000000",
+        "spark": "450000000",
         "coins": {},
         "items": []
       },
@@ -27501,7 +27210,7 @@
       "count": 100,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "21474836470",
+        "spark": "5400000000",
         "coins": {},
         "items": []
       },
@@ -29026,7 +28735,7 @@
       "count": 10000,
       "category": "General Goods/Normal/lv",
       "cost": {
-        "spark": "10000000",
+        "spark": "100000",
         "coins": {},
         "items": []
       },
@@ -29107,7 +28816,7 @@
       "count": 20000,
       "category": "General Goods/Normal/lv",
       "cost": {
-        "spark": "10000000",
+        "spark": "100000",
         "coins": {},
         "items": []
       },
@@ -29233,7 +28942,7 @@
       "count": 100,
       "category": "General Goods/Normal/lv",
       "cost": {
-        "spark": "1000000",
+        "spark": "100000",
         "coins": {},
         "items": []
       },
@@ -29334,7 +29043,7 @@
       "count": 1000,
       "category": "General Goods/Normal/lv",
       "cost": {
-        "spark": "2000000",
+        "spark": "200000",
         "coins": {},
         "items": []
       },
@@ -29455,7 +29164,7 @@
       "count": 1000,
       "category": "General Goods/Normal/lv",
       "cost": {
-        "spark": "500000",
+        "spark": "50000",
         "coins": {},
         "items": []
       },
@@ -29521,7 +29230,7 @@
       "count": 100000,
       "category": "General Goods/Normal/lv",
       "cost": {
-        "spark": "3000000",
+        "spark": "300000",
         "coins": {},
         "items": []
       },
@@ -29883,7 +29592,7 @@
       "count": 10,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -29907,7 +29616,7 @@
       "count": 100,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -29938,7 +29647,7 @@
       "count": 100,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "3000000000",
+        "spark": "750000000",
         "coins": {},
         "items": []
       },
@@ -29950,7 +29659,7 @@
       "count": 100,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "2000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -29962,7 +29671,7 @@
       "count": 100,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -29974,7 +29683,7 @@
       "count": 100,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "900000000",
+        "spark": "450000000",
         "coins": {},
         "items": []
       },
@@ -30005,7 +29714,7 @@
       "count": 1000,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "900000000",
+        "spark": "450000000",
         "coins": {},
         "items": []
       },
@@ -30017,7 +29726,7 @@
       "count": 10000,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -30036,7 +29745,7 @@
       "count": 10000,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -30055,7 +29764,7 @@
       "count": 100,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "900000000",
+        "spark": "450000000",
         "coins": {},
         "items": []
       },
@@ -30067,7 +29776,7 @@
       "count": 1,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "5000000000",
+        "spark": "1300000000",
         "coins": {},
         "items": []
       },
@@ -30079,7 +29788,7 @@
       "count": 100,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -30091,7 +29800,7 @@
       "count": 1,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "3000000000",
+        "spark": "750000000",
         "coins": {},
         "items": []
       },
@@ -30103,7 +29812,7 @@
       "count": 1,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "2000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -30115,7 +29824,7 @@
       "count": 1,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -30127,7 +29836,7 @@
       "count": 1,
       "category": "General Goods/Normal/opv",
       "cost": {
-        "spark": "3000000000",
+        "spark": "750000000",
         "coins": {},
         "items": []
       },
@@ -30139,7 +29848,7 @@
       "count": 100,
       "category": "General Goods/Normal/uxv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -30151,7 +29860,7 @@
       "count": 10,
       "category": "General Goods/Normal/uxv",
       "cost": {
-        "spark": "800000000",
+        "spark": "400000000",
         "coins": {},
         "items": []
       },
@@ -30199,7 +29908,7 @@
       "count": 10,
       "category": "General Goods/Normal/uxv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -30235,7 +29944,7 @@
       "count": 100,
       "category": "General Goods/Normal/uxv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -30247,7 +29956,7 @@
       "count": 100,
       "category": "General Goods/Normal/uxv",
       "cost": {
-        "spark": "1000000000",
+        "spark": "500000000",
         "coins": {},
         "items": []
       },
@@ -30259,7 +29968,7 @@
       "count": 100,
       "category": "General Goods/Normal/uxv",
       "cost": {
-        "spark": "900000000",
+        "spark": "450000000",
         "coins": {},
         "items": []
       },
@@ -30283,7 +29992,7 @@
       "count": 10,
       "category": "General Goods/Normal/uxv",
       "cost": {
-        "spark": "3000000000",
+        "spark": "750000000",
         "coins": {},
         "items": []
       },
@@ -30369,7 +30078,7 @@
       "count": 1,
       "category": "Pick-Your-Own",
       "cost": {
-        "spark": "9223372036854775807",
+        "spark": "5000000000000",
         "coins": {},
         "items": []
       },
@@ -30378,8 +30087,8 @@
       "ftbqSubMode": "CHOICE",
       "displayName": "Pick-Your-Own Endgame Item",
       "tradeMode": "BUY_ONLY",
-      "description": "Needs the MAX Grid Energy Hatch quest",
-      "prerequisiteQuestId": "1DA72A668D70950E",
+      "description": "Needs the ending quest of the Big Freeze - Genesis",
+      "prerequisiteQuestId": "27BC6F9E0AEBDD34",
       "stableId": "43b7a40d-7e15-4488-9f84-ddd42eef2704"
     },
     {
@@ -30396,63 +30105,6 @@
       "tradeMode": "BUY_ONLY",
       "hidden": true,
       "stableId": "4d0d6af8-65aa-429f-b898-0abe8de34a35"
-    },
-    {
-      "goods": "ae2:creative_item_cell",
-      "count": 1,
-      "category": "General Goods/Normal/max+",
-      "description": "Ruler of the Cosmos",
-      "cost": {
-        "spark": "0",
-        "coins": {},
-        "items": [
-          {
-            "id": "avaritia:infinity_ring",
-            "fluid": false,
-            "count": 1
-          },
-          {
-            "id": "avaritia:neutron_ring",
-            "fluid": false,
-            "count": 1
-          },
-          {
-            "id": "sgjourney:universe_stargate",
-            "fluid": false,
-            "count": 1
-          },
-          {
-            "id": "avaritia:infinity_umbrella",
-            "fluid": false,
-            "count": 1
-          },
-          {
-            "id": "sgjourney:pegasus_stargate",
-            "fluid": false,
-            "count": 1
-          },
-          {
-            "id": "sgjourney:pegasus_dhd",
-            "fluid": false,
-            "count": 1
-          }
-        ]
-      },
-      "goodsList": [
-        {
-          "id": "ae2:creative_item_cell",
-          "fluid": false,
-          "count": 1
-        },
-        {
-          "id": "ae2:creative_fluid_cell",
-          "fluid": false,
-          "count": 1
-        }
-      ],
-      "tradeMode": "BUY_ONLY",
-      "displayName": "Creative ME Cells (item and fluid)",
-      "stableId": "6b672356-d876-49a8-828f-aab7c543e485"
     },
     {
       "goods": "ae2:controller",
@@ -30999,30 +30651,6 @@
       "stableId": "9ae25c1e-91d0-4365-946a-adda2a931576"
     },
     {
-      "goods": "gtmthings:mv_wireless_energy_receive_cover",
-      "count": 10,
-      "category": "General Goods/Normal/mv",
-      "cost": {
-        "spark": "5900",
-        "coins": {},
-        "items": []
-      },
-      "tradeMode": "BUY_ONLY",
-      "stableId": "dda0500d-b93d-40f7-be50-848ecc352e87"
-    },
-    {
-      "goods": "gtmthings:mv_4a_wireless_energy_receive_cover",
-      "count": 1,
-      "category": "General Goods/Normal/mv",
-      "cost": {
-        "spark": "10000",
-        "coins": {},
-        "items": []
-      },
-      "tradeMode": "BUY_ONLY",
-      "stableId": "47b23285-83fc-470a-860f-8af767dd62c3"
-    },
-    {
       "goods": "gtlcore:throughput_monitor_configurator",
       "count": 1,
       "category": "General Goods/Tools/AE Series",
@@ -31195,25 +30823,6 @@
       "displayName": "Creative Aggregator",
       "tradeMode": "BUY_ONLY",
       "stableId": "748dc132-98a0-4d0f-89c7-28a105e068c0"
-    },
-    {
-      "goods": "ae2:processing_pattern",
-      "count": 1,
-      "category": "Machine Patterns",
-      "cost": {
-        "spark": "1",
-        "coins": {},
-        "items": []
-      },
-      "nbt": "{encodePlayer:\"dishanhai\",gtlcore:{patternEncoderId:[I;1926063742,1647464155,-1293015680,-1511016505],patternEncoderName:\"dishanhai\"},in:[{\"#\":1L,\"#c\":\"ae2:i\",id:\"gtceu:transfinite_computation_array\"},{\"#\":1L,\"#c\":\"ae2:i\",id:\"gtlcore:max_storage\"},{\"#\":308L,\"#c\":\"ae2:i\",id:\"mae2:256x_crafting_accelerator\"},{\"#\":1L,\"#c\":\"ae2:i\",id:\"gtceu:me_crafting_cpu_interface\"},{\"#\":232L,\"#c\":\"ae2:i\",id:\"gtlcore:oxidation_resistant_hastelloy_n_mechanical_casing\"},{\"#\":844L,\"#c\":\"ae2:i\",id:\"gtlcore:iridium_casing\"},{\"#\":26L,\"#c\":\"ae2:i\",id:\"gtlcore:improved_superconductor_coil\"},{\"#\":13L,\"#c\":\"ae2:i\",id:\"ad_astra:glowing_iron_pillar\"},{\"#\":105L,\"#c\":\"ae2:i\",id:\"ae2:smooth_sky_stone_wall\"},{\"#\":159L,\"#c\":\"ae2:i\",id:\"gtceu:naquadria_frame\"},{\"#\":36L,\"#c\":\"ae2:i\",id:\"gtceu:high_power_casing\"},{\"#\":50L,\"#c\":\"ae2:i\",id:\"gtceu:computer_heat_vent\"},{\"#\":52L,\"#c\":\"ae2:i\",id:\"gtceu:advanced_computer_casing\"},{\"#\":72L,\"#c\":\"ae2:i\",id:\"gtceu:cleanroom_glass\"},{\"#\":16L,\"#c\":\"ae2:i\",id:\"gtceu:sterilizing_filter_casing\"},{\"#\":5L,\"#c\":\"ae2:i\",id:\"gtceu:extreme_engine_intake_casing\"},{\"#\":32L,\"#c\":\"ae2:i\",id:\"gtceu:heat_vent\"},{\"#\":28L,\"#c\":\"ae2:i\",id:\"gtceu:electrolytic_cell\"},{\"#\":24L,\"#c\":\"ae2:i\",id:\"gtceu:tempered_glass\"},{\"#\":522L,\"#c\":\"ae2:i\",id:\"gtceu:palladium_substation\"},{\"#\":988L,\"#c\":\"ae2:i\",id:\"minecraft:water_bucket\"},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],out:[{\"#\":1L,\"#c\":\"ae2:i\",id:\"minecraft:written_book\",tag:{display:{Name:'{\"color\":\"#FC54FC\",\"translate\":\"block.gtceu.transfinite_computation_array\"}'}}},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}]}",
-      "icons": [
-        {
-          "id": "gtceu:transfinite_computation_array"
-        }
-      ],
-      "displayName": "Transfinite Computation Array",
-      "tradeMode": "BUY_ONLY",
-      "stableId": "a56f5fae-2e75-49c6-81b3-627520307c7c"
     },
     {
       "goods": "ae2:processing_pattern",
@@ -31532,49 +31141,6 @@
       "stableId": "552b4d91-8ea9-4dab-9f40-e45e72685aff"
     },
     {
-      "goods": "sophisticatedbackpacks:infinity_upgrade",
-      "count": 1,
-      "category": "General Goods/Normal/max+",
-      "cost": {
-        "spark": "9223372036854775807",
-        "coins": {},
-        "items": [
-          {
-            "id": "gtceu:door_of_create",
-            "fluid": false,
-            "count": 3600
-          },
-          {
-            "id": "gtceu:create_aggregation",
-            "fluid": false,
-            "count": 3600
-          },
-          {
-            "id": "gtceu:create_computation",
-            "fluid": false,
-            "count": 1200
-          },
-          {
-            "id": "kubejs:dimension_creation_casing",
-            "fluid": false,
-            "count": 2400
-          },
-          {
-            "id": "kubejs:create_aggregatione_core",
-            "fluid": false,
-            "count": 1200
-          },
-          {
-            "id": "kubejs:create_hpca_component",
-            "fluid": false,
-            "count": 999
-          }
-        ]
-      },
-      "tradeMode": "BUY_ONLY",
-      "stableId": "e9693964-6e1c-4c70-b059-f10002be7cdd"
-    },
-    {
       "goods": "expatternprovider:infinity_cell",
       "count": 1,
       "category": "Infinity Cells/Mid Game/uv",
@@ -31846,159 +31412,6 @@
       "stableId": "7d0ff14b-95f5-4ade-b108-3c6f3d7564c0"
     },
     {
-      "goods": "ad_astra:tier_1_rocket",
-      "count": 1,
-      "category": "General Goods/Normal/hv",
-      "description": "That stupid NASA Workbench sound can scare you to death",
-      "cost": {
-        "spark": "0",
-        "coins": {},
-        "items": [
-          {
-            "id": "ad_astra:rocket_nose_cone",
-            "fluid": false,
-            "count": 1
-          },
-          {
-            "id": "ad_astra:iron_plate",
-            "fluid": false,
-            "count": 6
-          },
-          {
-            "id": "ad_astra:rocket_fin",
-            "fluid": false,
-            "count": 4
-          },
-          {
-            "id": "ad_astra:steel_tank",
-            "fluid": false,
-            "count": 2
-          },
-          {
-            "id": "ad_astra:steel_engine",
-            "fluid": false,
-            "count": 1
-          }
-        ]
-      },
-      "tradeMode": "BUY_ONLY",
-      "stableId": "6a449edd-5ab4-44e4-b603-ebcd649dfeeb"
-    },
-    {
-      "goods": "ad_astra:tier_2_rocket",
-      "count": 1,
-      "category": "General Goods/Normal/ev",
-      "cost": {
-        "spark": "0",
-        "coins": {},
-        "items": [
-          {
-            "id": "ad_astra:rocket_nose_cone",
-            "fluid": false,
-            "count": 1
-          },
-          {
-            "id": "ad_astra:steel_plate",
-            "fluid": false,
-            "count": 6
-          },
-          {
-            "id": "ad_astra:rocket_fin",
-            "fluid": false,
-            "count": 4
-          },
-          {
-            "id": "ad_astra:steel_tank",
-            "fluid": false,
-            "count": 2
-          },
-          {
-            "id": "ad_astra:steel_engine",
-            "fluid": false,
-            "count": 1
-          }
-        ]
-      },
-      "tradeMode": "BUY_ONLY",
-      "stableId": "e59d6ced-0050-4684-a6b1-b114575683f5"
-    },
-    {
-      "goods": "ad_astra:tier_3_rocket",
-      "count": 1,
-      "category": "General Goods/Normal/ev",
-      "cost": {
-        "spark": "0",
-        "coins": {},
-        "items": [
-          {
-            "id": "ad_astra:rocket_nose_cone",
-            "fluid": false,
-            "count": 1
-          },
-          {
-            "id": "ad_astra:steel_block",
-            "fluid": false,
-            "count": 6
-          },
-          {
-            "id": "ad_astra:rocket_fin",
-            "fluid": false,
-            "count": 4
-          },
-          {
-            "id": "ad_astra:steel_tank",
-            "fluid": false,
-            "count": 2
-          },
-          {
-            "id": "ad_astra:steel_engine",
-            "fluid": false,
-            "count": 1
-          }
-        ]
-      },
-      "tradeMode": "BUY_ONLY",
-      "stableId": "a555acbd-baa9-4b91-8263-5c8c91e1eb25"
-    },
-    {
-      "goods": "ad_astra:tier_4_rocket",
-      "count": 1,
-      "category": "General Goods/Normal/ev",
-      "cost": {
-        "spark": "0",
-        "coins": {},
-        "items": [
-          {
-            "id": "ad_astra:rocket_nose_cone",
-            "fluid": false,
-            "count": 1
-          },
-          {
-            "id": "ad_astra:desh_plate",
-            "fluid": false,
-            "count": 6
-          },
-          {
-            "id": "ad_astra:rocket_fin",
-            "fluid": false,
-            "count": 4
-          },
-          {
-            "id": "ad_astra:desh_tank",
-            "fluid": false,
-            "count": 2
-          },
-          {
-            "id": "ad_astra:desh_engine",
-            "fluid": false,
-            "count": 1
-          }
-        ]
-      },
-      "tradeMode": "BUY_ONLY",
-      "stableId": "ceee92ad-e004-4b78-b51d-751cad14fd06"
-    },
-    {
       "goods": "gtceu:ash_dust",
       "count": 10000,
       "category": "General Goods/Normal/zpm",
@@ -32113,7 +31526,7 @@
       "count": 100,
       "category": "General Goods/Normal/uiv",
       "cost": {
-        "spark": "30000000",
+        "spark": "7500000",
         "coins": {},
         "items": []
       },
@@ -32173,7 +31586,7 @@
       "count": 1000,
       "category": "General Goods/Normal/uiv",
       "cost": {
-        "spark": "3000000",
+        "spark": "1500000",
         "coins": {},
         "items": []
       },
@@ -32185,7 +31598,7 @@
       "count": 1000,
       "category": "General Goods/Normal/uiv",
       "cost": {
-        "spark": "3000000",
+        "spark": "1500000",
         "coins": {},
         "items": []
       },
@@ -32209,7 +31622,7 @@
       "count": 100,
       "category": "General Goods/Normal/uiv",
       "cost": {
-        "spark": "3000000",
+        "spark": "1500000",
         "coins": {},
         "items": []
       },
@@ -32233,7 +31646,7 @@
       "count": 1000,
       "category": "General Goods/Normal/uiv",
       "cost": {
-        "spark": "4000000",
+        "spark": "2000000",
         "coins": {},
         "items": []
       },
@@ -32245,7 +31658,7 @@
       "count": 1000,
       "category": "General Goods/Normal/uiv",
       "cost": {
-        "spark": "4000000",
+        "spark": "2000000",
         "coins": {},
         "items": []
       },
@@ -32257,7 +31670,7 @@
       "count": 100,
       "category": "General Goods/Normal/uiv",
       "cost": {
-        "spark": "6000000",
+        "spark": "3000000",
         "coins": {},
         "items": []
       },
@@ -32539,7 +31952,7 @@
       "count": 1,
       "category": "General Goods/Normal/uv",
       "cost": {
-        "spark": "10000000",
+        "spark": "2500000",
         "coins": {},
         "items": []
       },
@@ -32786,6 +32199,8 @@
       },
       "displayName": "Ultimate World Fragment High-Speed Collection Module",
       "tradeMode": "BUY_ONLY",
+      "description": "Needs the Space Elevator quest",
+      "prerequisiteQuestId": "7A7C73D046390488",
       "stableId": "054acdf7-76fc-471f-b909-e078ce38cd3a"
     },
     {
@@ -32798,6 +32213,8 @@
         "items": []
       },
       "tradeMode": "BUY_ONLY",
+      "description": "Needs the MAX Grid Energy Hatch quest",
+      "prerequisiteQuestId": "1DA72A668D70950E",
       "stableId": "6208924b-eb5c-41ef-b236-9f3ff0951cc1"
     },
     {
