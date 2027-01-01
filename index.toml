@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "NOTE.md"
-hash = "dc5a99525d056a5f5a6232149215e13d6c5d78f90c80f6d9d0caeed391e9832c"
+hash = "1b0ed5c6efe89ccb64e5b04ee42fcd658aa43d1dde55f995edc20b2263d53a49"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/06D08E7D80EB667F.snbt"
@@ -74,11 +74,11 @@ hash = "231a01398478d9407dbec0a0392bc6cdfec623611aa6706445844d5ac84ec370"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/788FB2D4EABACF18.snbt"
-hash = "7832daaa5f6526fb9100728cb4d3acb4e8e04979261152bc28075e1d8558c711"
+hash = "cc6535ca2847d242aa51fd52e1b832f48bc895872f871ea1eb911bbc490408d1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dishanhai_ftb.snbt"
-hash = "b9a4cee38acb49bb6e2e326a316005f380c4c34359887edc65e9611db49c8c8e"
+hash = "58379f4597ab56c6bd244dffa2e28341f56d79eec5e023e912236f61f9e92a38"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gtlel.snbt"
@@ -266,7 +266,7 @@ hash = "521d8038320f4d544291bf87a88d62ebf925b73d5293413c9480cbb8e238f95f"
 
 [[files]]
 file = "config/gt_shanhai/shop/shop.json"
-hash = "808ff3682ab3473efef4cf3825a43c08b3400bf04e39bd83e83be6cd6db22a49"
+hash = "2c785726ef58261fd87ba9080c37be848138ce2a57ccbca1f9bfcf8a128eadad"
 
 [[files]]
 file = "config/gt_shanhai/shop/shop_quest_links.json"
@@ -813,6 +813,18 @@ file = "kubejs/assets/ae2/ae2guide/tips-and-tricks.md"
 hash = "c485afb0d1b8145aec29bdf01d4f26d59e85bdd9b3450d78b84a4790ce7b677d"
 
 [[files]]
+file = "kubejs/assets/gt_shanhai/models/obj/star_layer_0.json"
+hash = "75a87995c44faebf78e74c395e98a9a781c86389ecf68c81c4c9fbef7e87591e"
+
+[[files]]
+file = "kubejs/assets/gt_shanhai/models/obj/star_layer_1.json"
+hash = "75a87995c44faebf78e74c395e98a9a781c86389ecf68c81c4c9fbef7e87591e"
+
+[[files]]
+file = "kubejs/assets/gt_shanhai/models/obj/star_layer_2.json"
+hash = "75a87995c44faebf78e74c395e98a9a781c86389ecf68c81c4c9fbef7e87591e"
+
+[[files]]
 file = "kubejs/assets/gtceu/lang/en_us.json"
 hash = "60cfa555e0d52fc8dcc28ebc06018657a8f43311c7499ab0eb1a7505b1a46526"
 
@@ -917,8 +929,72 @@ file = "kubejs/assets/gtladditions/lang/en_us.json"
 hash = "86f2ae0e72eb4d3645c6fb4b5fa69429b9be5a07dbcd6ac34ec812d3d01ec1f8"
 
 [[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/ceres.json"
+hash = "c106e3948ea18c76648370df53f08fe3a72b3c2419130e7e6f7f0c975eed5cf2"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/enceladus.json"
+hash = "efa55c1b2eaf7c1991e841431ac42c58c7e7c67e772396c34bbbbba3d2fbef0f"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/ganymede.json"
+hash = "ef69bb6fd19c947d5e435a93a30b54f8bf2e9ea1fb3d0d61f5f2cfea95297e9c"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/io.json"
+hash = "7b5d3dd1d904cee14154924b88b76d44c7ced366951767d26d785223e3e06212"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/mars.json"
+hash = "83bc63e6024d413bea447452bf7c24c852ac1f198937bc30a9616696db68fc34"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/mercury.json"
+hash = "a2fe3316fd8261466853159ee8f752fdfe98d6b5a6e6012d6ec9bed261cef946"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/moon.json"
+hash = "9cddedb648fad60868fb7d817e2d665ffa48548fea83aa0bf6884f34e1dc1b1f"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/overworld.json"
+hash = "6c77d3eff9aeadd4a692155faf0e91c2ecf279438eee75ee2bd454e6577cc7f2"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/pluto.json"
+hash = "2e301bc9ffcbdb213624ae3f5a262728f1d2e6a2090e05aa7f062d2f98c06e20"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/the_end.json"
+hash = "a0e13e29d2c46a7bb544b6c8508310708a3e7a5211198393a3c97e2e362cbaf2"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/the_nether.json"
+hash = "77dc9c30b45d15ba165f6c201ed1ebba67c04011b24900c973814e48866f8e48"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/titan.json"
+hash = "93d706a03ba34ddc20d3e56129a20ff299124921333bb062354a7bb99fbd91c6"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/planets/venus.json"
+hash = "06b36d8104f5ec47e4411299cc75790c9d3f649c1585c218a424b07c4df99a67"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/star_layer_0.json"
+hash = "75a87995c44faebf78e74c395e98a9a781c86389ecf68c81c4c9fbef7e87591e"
+
+[[files]]
+file = "kubejs/assets/gtladditions/models/obj/star_layer_2.json"
+hash = "75a87995c44faebf78e74c395e98a9a781c86389ecf68c81c4c9fbef7e87591e"
+
+[[files]]
 file = "kubejs/assets/hk3gtl/lang/en_us.json"
 hash = "d1d5a83c36fd7a9abf9c64b06fb35203f8176aa49f5dc9420ced2d6867dbc5ab"
+
+[[files]]
+file = "kubejs/client_scripts/zz_ultimate_controller_height.js"
+hash = "cdc16b68ad75cae91f44e7cb1b6f9fb435c635d51d6cf3c5aaac59707bdde2cd"
 
 [[files]]
 file = "kubejs/client_scripts/zz_ultimate_tooltips.js"
@@ -937,6 +1013,10 @@ file = "kubejs/config/client.properties"
 hash = "eebc0e868e74703383748f77fe75858f75e1c150f9d79571976aeb425bd09475"
 
 [[files]]
+file = "kubejs/config/controller_heights.json"
+hash = "f3a05f367b41ccc3a5fae6bc48506e766c992d161e63d34a15f9e3f2f06d502d"
+
+[[files]]
 file = "kubejs/config/english_texts.json"
 hash = "72e1d8ed35cbe6c4b46da15b44baf28c5688081983c150babadc0768dcf64bbe"
 
@@ -946,7 +1026,11 @@ hash = "35e8a579ac91ff56097133b38ec340213ccd6269fd9431a912acc41712a76fa6"
 
 [[files]]
 file = "kubejs/config/pack_version.json"
-hash = "ddb8b1a6e7f6cd88b17750b28b9b2d4df106b1bbb3d7b26ff2e9abb191fa6cad"
+hash = "6828b3b5c9148088ceaebe8f4bdc52ecfb7050910a8679993b0e8edc9d26d6d3"
+
+[[files]]
+file = "kubejs/data/gtceu/tags/items/universal_circuits.json"
+hash = "84ae51ef9977a6dbb3e5cfc3e174380354a97ec78f5c5694de86419f6731853b"
 
 [[files]]
 file = "kubejs/data/gtl_ultimate/recipes/advanced_pattern_box.json"
@@ -1090,7 +1174,7 @@ hash = "7dd5e0c99cff88d614fd7aee27d43f1f05f5452fe2785bd6e7db959aae07e7e5"
 
 [[files]]
 file = "mods/gtl-ultimate-fixes-1.3.0.jar"
-hash = "89d2166d8b49700b6a68ca12ee6f0f2bc9f08a0cc877e3b452e6f76a50b90644"
+hash = "3a9f6dc2e63a5ba6f20dcbf83d261bceac9b28ac448d0daf3d00714348baaec5"
 
 [[files]]
 file = "mods/observable-4.4.2.jar"

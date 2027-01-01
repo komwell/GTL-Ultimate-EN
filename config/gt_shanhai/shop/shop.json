@@ -9570,14 +9570,14 @@
       "goods": "gt_shanhai:super_disk_array",
       "count": 1,
       "category": "General Goods/Machines/gt_shanhai",
-      "description": "People said the Omega Engine was too expensive, so here it is: a special offer, limit 2. No controller!!!! Building materials only",
+      "description": "All the blocks of the Primordial Omega Engine, without its controller. Limit 2. It is a portable cell: right-click it and take the blocks",
       "limit": 2,
       "cost": {
         "spark": "600",
         "coins": {},
         "items": []
       },
-      "nbt": "{RepairCost:0,display:{Name:'{\"text\":\"Primitive Omega Engine Building Material Array\"}'},internalCurrentPower:20000.0d,shanhai_sda_runtime_uuid:1b,shanhai_sda_total:[B;77B,82B],shanhai_sda_types:8,shanhai_sda_uuid:[I;-760559588,2075937630,-1959487730,-311009103]}",
+      "nbt": "{RepairCost:0,display:{Name:'{\"text\":\"Primordial Omega Engine Kit (no controller)\"}'},internalCurrentPower:20000.0d,shanhai_sda_runtime_uuid:1b,shanhai_sda_total:[B;77B,82B],shanhai_sda_types:8,shanhai_sda_uuid:[I;-760559588,2075937630,-1959487730,-311009103]}",
       "icons": [
         {
           "id": "gt_shanhai:primordial_omega_engine"
@@ -9597,19 +9597,19 @@
       ],
       "tradeMode": "BUY_ONLY",
       "stableId": "781a7ca8-7a11-4cdd-8a5f-06521eb8be2d",
-      "displayName": "Primitive Omega Engine Array (no controller)"
+      "displayName": "Primordial Omega Engine Kit (no controller)"
     },
     {
       "goods": "gt_shanhai:super_disk_array",
       "count": 1,
       "category": "General Goods/Machines/gt_shanhai",
-      "description": "People said the Omega Engine was too expensive, so here it is: no purchase limit",
+      "description": "The controller of the Primordial Omega Engine and all its blocks. No limit. It is a portable cell: right-click it and take the blocks",
       "cost": {
         "spark": "6400",
         "coins": {},
         "items": []
       },
-      "nbt": "{RepairCost:0,display:{Name:'{\"text\":\"Primitive Omega Engine Building Material Array\"}'},internalCurrentPower:19984.0d,shanhai_sda_runtime_uuid:1b,shanhai_sda_total:[B;77B,-106B],shanhai_sda_types:9,shanhai_sda_uuid:[I;1084104760,-1326823885,-1829560467,1865658671]}",
+      "nbt": "{RepairCost:0,display:{Name:'{\"text\":\"Primordial Omega Engine Kit (controller included)\"}'},internalCurrentPower:19984.0d,shanhai_sda_runtime_uuid:1b,shanhai_sda_total:[B;77B,-106B],shanhai_sda_types:9,shanhai_sda_uuid:[I;1084104760,-1326823885,-1829560467,1865658671]}",
       "icons": [
         {
           "id": "gt_shanhai:primordial_omega_engine"
@@ -9628,6 +9628,7 @@
         }
       ],
       "tradeMode": "BUY_ONLY",
+      "displayName": "Primordial Omega Engine Kit (controller included)",
       "stableId": "232df780-8514-482f-929a-f02a9263c306"
     },
     {

@@ -1,0 +1,9 @@
+{
+  "loader": "forge:obj",
+  "model": "gt_shanhai:models/obj/star.obj",
+  "flip_v": true,
+  "textures": {
+    "texture0": "gtlcore:block/obj/star_layer",
+    "particle": "gtlcore:block/obj/star_layer"
+  }
+}

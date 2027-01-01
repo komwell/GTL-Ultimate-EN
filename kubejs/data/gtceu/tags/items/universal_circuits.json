@@ -1,0 +1,19 @@
+{
+  "values": [
+    "kubejs:ulv_universal_circuit",
+    "kubejs:lv_universal_circuit",
+    "kubejs:mv_universal_circuit",
+    "kubejs:hv_universal_circuit",
+    "kubejs:ev_universal_circuit",
+    "kubejs:iv_universal_circuit",
+    "kubejs:luv_universal_circuit",
+    "kubejs:zpm_universal_circuit",
+    "kubejs:uv_universal_circuit",
+    "kubejs:uhv_universal_circuit",
+    "kubejs:uev_universal_circuit",
+    "kubejs:uiv_universal_circuit",
+    "kubejs:uxv_universal_circuit",
+    "kubejs:opv_universal_circuit",
+    "kubejs:max_universal_circuit"
+  ]
+}

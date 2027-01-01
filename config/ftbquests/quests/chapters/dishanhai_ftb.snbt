@@ -3054,7 +3054,7 @@
 		}
 		{
 			dependencies: ["2D0BE813C8675556"]
-			description: ["Before the structure is complete, the controller shows a ring made of fake blocks. This is normal: mining one gives back the original block.", "In this pack the engine and its modules take their EU from your wireless grid: they stop when it is empty. To fill it, craft a Wireless Energy Interface or a Grid Dynamo Hatch in LV. Before that, Free Power in the shop gives a small charge."]
+			description: ["Before the structure is complete, the controller shows a ring made of fake blocks. This is normal: mining one gives back the original block.", "In this pack the engine and its modules take their EU from your wireless grid: they stop when it is empty. To fill it, craft a Wireless Energy Interface or a Grid Dynamo Hatch in LV. Before that, Free Power in the shop gives a small charge.", "§bThe shop sells the whole engine for 6,400 Sparks:§f search Omega Engine Kit. Right-click the kit to take the controller and the blocks out."]
 			hide_text_until_complete: true
 			id: "4F7C12D71833797C"
 			quest_enhance_disable_scroll_paging: false
@@ -5078,7 +5078,7 @@
 				"Use a Data Module to bind the host and the module"
 				"&eIn this pack the modules use their normal EU. The Eye of Harmony module also needs the start-up EU, hydrogen and helium of the real Eye of Harmony"
 				"§fThe Workshop grows with §bGraviton Shards§f. It earns them as it works, from four milestones: power, recipes, fuel and structure."
-				"§fSpend them on its own screen: choose an upgrade with the arrows, then unlock it. There are §b31 upgrades§f: parallel, time, EU and fuel. You can also give one back."
+				"§fThey buy the upgrades by themselves. In its §bUpgrades§f tab, you only choose a §bbranch§f: Parallel, Power or Speed. Changing it is free."
 			]
 			id: "261CDE9558812BE0"
 			quest_enhance_disable_scroll_paging: false
@@ -5709,7 +5709,7 @@
 				"§fShanhai is an addon made of two things: a §bshop§f, and §bmachines that replace many others§f. Most of it is optional: take what helps you and leave the rest."
 				""
 				"§6The shop:§f open it with the Shanhai Wallet. Quests and First Light give you §bSparks§f to spend there."
-				"§6The Primordial Omega Engine:§f the machine to know. You install §bmodules§f in it, and each one does the work of a whole family of machines. It takes its EU from your wireless grid."
+				"§6The Primordial Omega Engine:§f the machine to know. You install §bmodules§f in it, and each one does the work of a whole family of machines. It takes its EU from your wireless grid. §bThe shop sells it as a kit§f, controller and blocks: search Omega Engine Kit."
 				"§6Matter Modules:§f put one in each module. It works like the tier of a machine: a better one runs higher recipes, and more of them at once."
 				""
 				"§fYou do not have to look for them here: the chapters from ULV to MAX show each important Shanhai machine when it becomes useful."

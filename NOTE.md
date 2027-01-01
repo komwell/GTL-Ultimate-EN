@@ -1,4 +1,4 @@
-# GTL-Ultimate-EN v5.6 : à lire
+# GTL-Ultimate-EN v5.7 : à lire
 
 Il faut Java 21 : un Prism récent le choisit ou le télécharge tout seul. Commencez un nouveau monde : un ancien monde perd les blocs et objets des addons retirés.
 
@@ -277,6 +277,14 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 - Dyson Sphere (v5.6) : chaque lancement ajoute 128 A de MAX au lieu de 2, donc 1 280 000 A au maximum au lieu de 20 000. Même pleine, elle donnait 4 fois moins que l'Extreme Reactor du même tier. Le calcul demandé et l'usure ne changent pas. Elle a sa quête dans le chapitre énergie.
 - Livre de quêtes (v5.6) : dans le chapitre énergie, les quêtes des grandes turbines et des Mega Turbines sont plus petites, et rangées avec HV et IV.
 - Connexion (v5.6) : de temps en temps, après un démarrage, plus personne ne pouvait entrer dans le monde ou sur le serveur (« Invalid player data »), jusqu'au redémarrage suivant. Plusieurs mods écrivaient en même temps dans une liste d'Architectury. Ils passent maintenant un par un.
+- Eternal GregTech Workshop (v5.7) : les améliorations s'achètent toutes seules, dans l'ordre, dès qu'il y a assez de Graviton Shards. Il reste un seul choix : la branche Parallel, Power ou Speed. En changer est gratuit. Tout est dessiné dans un onglet à part, « Upgrades », entre l'écran principal et les réglages : on y clique une branche, et l'achat automatique s'y coupe. Les effets et les prix n'ont pas changé.
+- Universal Circuits (v5.7) : un tag les réunit tous les 15, gtceu:universal_circuits, pour les filtres par tag. Chacun garde aussi le tag des circuits de son tier, par exemple gtceu:circuits/lv.
+- Animations (v5.7) : dans un vieux monde, les grosses machines tournaient par saccades, jusqu'à 5 images par seconde après 650 heures. Leur temps perdait en précision avec l'âge du monde. Corrigé pour l'Eternal GregTech Workshop, l'Omega Engine, l'Eye of Harmony, l'Annihilate Generator, la Spacetime Wave Matrix, la Stellar Forge et les Quantum Chests.
+- Textures (v5.7) : autour de l'Eternal GregTech Workshop, 13 planètes s'affichaient en cubes roses et noirs, et les étoiles de la Spacetime Wave Matrix aussi. GTLAdditions avait déplacé leurs modèles : ils sont rebranchés dans kubejs/assets/gtladditions/models/obj.
+- Shop (v5.7) : le kit du Primordial Omega Engine à 6 400 Sparks contient aussi le contrôleur, et son nom le dit maintenant. Il s'appelait « Primitive Omega Engine Building Material Array ».
+- Multiblocks (v5.7) : l'infobulle d'un contrôleur dit à quelle couche il se place, en partant du bas. Les hauteurs sont calculées une fois pour le pack, dans kubejs/config/controller_heights.json : à refaire si un mod change une structure.
+- ASTERIA (v5.7) : sur la page de recherche, chaque case affichait le coût de la recherche sélectionnée. Elle affiche maintenant le sien.
+- Mods (v5.7) : GTLCore 1.2.3.4-fix1 et fix2, et GTLAdditions 3.6.12, ne sont pas installés. GTL-Enhancedcore 6.9.5, Shanhai 5.0.0 et hk3gtl 1.4.10 s'accrochent à du code que ces versions ont changé. La perte de contenu des cellules infinies, corrigée par fix2, l'est déjà ici par GTL-Enhancedcore.
 - Shanhai Wallet (v5.1) : la quête « Off we go », au tout début, en donne un. S'il est perdu, il se refait avec 4 planches et 1 lingot de cuivre.
 - Quêtes LV (v5.1) : Ender Pearl n'attend plus la quête du LV Lightning Processor, et Annealed Copper n'attend plus celle de l'Arc Furnace. Le texte d'Annealed Copper dit qu'il y a d'autres méthodes dans JEI.
 - Le ME Hatch Disk Array, gratuit dans la Free Zone du shop, contient aussi une Infinity Cell de ME Output Hatch (v5.1). On peut le prendre 2 fois au lieu d'une, pour ceux qui ont déjà l'ancien.
@@ -331,7 +339,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 
 ---
 
-# GTL-Ultimate-EN v5.6: read me
+# GTL-Ultimate-EN v5.7: read me
 
 Java 21 is required: a recent Prism picks or downloads it by itself. Start a new world: an old world loses the blocks and items of the removed addons.
 
@@ -610,6 +618,14 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
 - Dyson Sphere (v5.6): each launch adds 128 A of MAX instead of 2, so 1,280,000 A at most instead of 20,000. Even full, it gave 4 times less than the Extreme Reactor of the same tier. The computation it needs and its wear do not change. It has its quest in the power chapter.
 - Quest book (v5.6): in the power chapter, the quests of the large turbines and of the Mega Turbines are smaller, and placed with HV and IV.
 - Joining (v5.6): once in a while, after a start, nobody could enter the world or the server ("Invalid player data") until the next restart. Several mods wrote in a list of Architectury at the same time. They now go one by one.
+- Eternal GregTech Workshop (v5.7): the upgrades are bought by themselves, in order, as soon as there are enough Graviton Shards. One choice is left: the Parallel, Power or Speed branch. Changing it is free. Everything is drawn in its own tab, "Upgrades", between the main screen and the settings: click a branch there, or turn automatic buying off. Effects and prices did not change.
+- Universal Circuits (v5.7): one tag holds all 15 of them, gtceu:universal_circuits, for the tag filters. Each one also keeps the circuit tag of its tier, such as gtceu:circuits/lv.
+- Animations (v5.7): in an old world, the big machines turned in jerks, down to 5 steps per second after 650 hours. Their time lost precision with the age of the world. Fixed for the Eternal GregTech Workshop, Omega Engine, Eye of Harmony, Annihilate Generator, Spacetime Wave Matrix, Stellar Forge and Quantum Chests.
+- Textures (v5.7): around the Eternal GregTech Workshop, 13 planets were pink and black cubes, and so were the stars of the Spacetime Wave Matrix. GTLAdditions had moved their models: they are linked again in kubejs/assets/gtladditions/models/obj.
+- Shop (v5.7): the Primordial Omega Engine kit for 6,400 Sparks also holds the controller, and its name now says so. It was called "Primitive Omega Engine Building Material Array".
+- Multiblocks (v5.7): the tooltip of a controller says on which layer it goes, counted from the bottom. The heights were worked out once for the pack, in kubejs/config/controller_heights.json: to be done again if a mod changes a structure.
+- ASTERIA (v5.7): on the research page, each box showed the cost of the selected research. It now shows its own.
+- Mods (v5.7): GTLCore 1.2.3.4-fix1 and fix2, and GTLAdditions 3.6.12, are not installed. GTL-Enhancedcore 6.9.5, Shanhai 5.0.0 and hk3gtl 1.4.10 hook into code these versions changed. The loss of content of infinite cells, fixed by fix2, is already fixed here by GTL-Enhancedcore.
 - Shanhai Wallet (v5.1): the quest "Off we go", at the very start, gives one. If it is lost, craft another one with 4 planks and 1 copper ingot.
 - LV quests (v5.1): Ender Pearl no longer waits for the LV Lightning Processor quest, and Annealed Copper no longer waits for the Arc Furnace quest. The text of Annealed Copper says that JEI has other methods.
 - The ME Hatch Disk Array, free in the Free Zone of the shop, also has an Infinity Cell of ME Output Hatches (v5.1). It can be taken twice instead of once, for players who already have the old one.
