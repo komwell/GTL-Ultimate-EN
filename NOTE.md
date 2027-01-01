@@ -1,4 +1,4 @@
-# GTL-Ultimate-EN v5.5 : à lire
+# GTL-Ultimate-EN v5.6 : à lire
 
 Il faut Java 21 : un Prism récent le choisit ou le télécharge tout seul. Commencez un nouveau monde : un ancien monde perd les blocs et objets des addons retirés.
 
@@ -267,6 +267,16 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 - Chaos Computation Controller (v5.5) : cette machine géante calculait sans rien produire. Tant qu'une tourne, les Causality Reconstruction Terminals de la même dimension réussissent 2 fois sur 1 000 au lieu de 1. L'écran du Terminal affiche sa chance, et une quête facultative l'explique (UXV).
 - Star Harvester (v5.5) : sa quête explique maintenant sa recherche (points, stades, structure).
 - JEI, Miners (v5.5) : le Steam Miner et les Digital Miners sont cachés. Ils cassent des minerais posés dans le monde, et une île n'en a pas. Les Void Miners et les World Fragments donnent leurs minerais. Les autres Miners restent : ils servent au craft des Void Miners.
+- Stellar Vortex Space Station (v5.6) : elle donnait 10 000 threads à toutes les machines reliées dès l'OpV, et les threads multiplient les parallèles. Sa quête passe en MAX, après l'Ω-Spheres Divergence Engine. Son craft demande un Ω-Spheres Divergence Engine, 16 Astral Arrays et des milliers de pièces MAX. Une station déjà construite marche toujours.
+- Machines à threads (v5.6) : les 4 machines IV (Magnetic Confinement Plasma Machine Tool, Hadron Flow Catalytic Refinery Tower, Quantum Field Mass Spectrometry Dissociation Array, Superconducting Magnetic Confinement Fusion Assembler) profitent enfin de la Configurable Auto Maintenance Hatch : leurs recettes sont plus courtes et coûtent moins d'EU.
+- Version (v5.6) : le chat affiche la version du pack à la connexion, et prévient si le serveur en a une autre. Elle est dans kubejs/config/pack_version.json. Les autres messages de connexion de Shanhai (nombre de recettes, versions, conseil d'installer JEI Optimize) ne s'affichent plus.
+- Noms (v5.6) : l'Ω-Spheres Divergence Engine avait quatre noms dans les textes, il n'en a plus qu'un. Sa quête explique ce qu'il fait.
+- Livre de quêtes (v5.6) : l'Eternal GregTech Workshop explique ses 31 améliorations, et le Star Harvester dit où lancer celle de sa structure.
+- Wireless Chargers (v5.6) : un chargeur payait 1 A pour chacun de ses 121 chunks, même vides, soit 3 872 EU/t en LV et 15 488 EU/t en MV. Il paie maintenant 4 A en tout (128 et 512 EU/t), plus l'énergie qu'il livre vraiment.
+- Shanhai (v5.6) : son chapitre commence par une quête « Shanhai in short », qui dit ce qui est utile et ce qu'on peut ignorer. 91 quêtes qui montraient juste un objet disent maintenant à quoi il sert.
+- Dyson Sphere (v5.6) : chaque lancement ajoute 128 A de MAX au lieu de 2, donc 1 280 000 A au maximum au lieu de 20 000. Même pleine, elle donnait 4 fois moins que l'Extreme Reactor du même tier. Le calcul demandé et l'usure ne changent pas. Elle a sa quête dans le chapitre énergie.
+- Livre de quêtes (v5.6) : dans le chapitre énergie, les quêtes des grandes turbines et des Mega Turbines sont plus petites, et rangées avec HV et IV.
+- Connexion (v5.6) : de temps en temps, après un démarrage, plus personne ne pouvait entrer dans le monde ou sur le serveur (« Invalid player data »), jusqu'au redémarrage suivant. Plusieurs mods écrivaient en même temps dans une liste d'Architectury. Ils passent maintenant un par un.
 - Shanhai Wallet (v5.1) : la quête « Off we go », au tout début, en donne un. S'il est perdu, il se refait avec 4 planches et 1 lingot de cuivre.
 - Quêtes LV (v5.1) : Ender Pearl n'attend plus la quête du LV Lightning Processor, et Annealed Copper n'attend plus celle de l'Arc Furnace. Le texte d'Annealed Copper dit qu'il y a d'autres méthodes dans JEI.
 - Le ME Hatch Disk Array, gratuit dans la Free Zone du shop, contient aussi une Infinity Cell de ME Output Hatch (v5.1). On peut le prendre 2 fois au lieu d'une, pour ceux qui ont déjà l'ancien.
@@ -321,7 +331,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 
 ---
 
-# GTL-Ultimate-EN v5.5: read me
+# GTL-Ultimate-EN v5.6: read me
 
 Java 21 is required: a recent Prism picks or downloads it by itself. Start a new world: an old world loses the blocks and items of the removed addons.
 
@@ -590,6 +600,16 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
 - Chaos Computation Controller (v5.5): this giant machine computed without making anything. While one runs, the Causality Reconstruction Terminals of the same dimension succeed 2 times in 1,000 instead of 1. The screen of the Terminal shows its chance, and an optional quest explains it (UXV).
 - Star Harvester (v5.5): its quest now explains its research (points, stages, structure).
 - JEI, Miners (v5.5): the Steam Miner and the Digital Miners are hidden. They break ores placed in the world, and an island has none. The Void Miners and the World Fragments give their ores. The other Miners stay: the Void Miners are crafted from them.
+- Stellar Vortex Space Station (v5.6): it gave 10,000 threads to every linked machine from OpV, and threads multiply the parallel. Its quest is in MAX now, after the Ω-Spheres Divergence Engine. Its craft needs one Ω-Spheres Divergence Engine, 16 Astral Arrays and thousands of MAX parts. A station already built still works.
+- Machines with threads (v5.6): the 4 IV machines (Magnetic Confinement Plasma Machine Tool, Hadron Flow Catalytic Refinery Tower, Quantum Field Mass Spectrometry Dissociation Array, Superconducting Magnetic Confinement Fusion Assembler) finally benefit from the Configurable Auto Maintenance Hatch: their recipes are shorter and cost less EU.
+- Version (v5.6): the chat shows the version of the pack when you join, and warns you if the server has another one. It is in kubejs/config/pack_version.json. The other login messages of Shanhai (number of recipes, versions, advice to install JEI Optimize) are gone.
+- Names (v5.6): the Ω-Spheres Divergence Engine had four names in the texts, it has only one now. Its quest explains what it does.
+- Quest book (v5.6): the Eternal GregTech Workshop explains its 31 upgrades, and the Star Harvester says where to start the one of its structure.
+- Wireless Chargers (v5.6): a charger paid 1 A for each of its 121 chunks, even empty ones: 3,872 EU/t in LV and 15,488 EU/t in MV. It now pays 4 A in all (128 and 512 EU/t), plus the energy it really delivers.
+- Shanhai (v5.6): its chapter starts with a quest, Shanhai in short, that says what is useful and what you can skip. 91 quests that only showed an item now say what it is for.
+- Dyson Sphere (v5.6): each launch adds 128 A of MAX instead of 2, so 1,280,000 A at most instead of 20,000. Even full, it gave 4 times less than the Extreme Reactor of the same tier. The computation it needs and its wear do not change. It has its quest in the power chapter.
+- Quest book (v5.6): in the power chapter, the quests of the large turbines and of the Mega Turbines are smaller, and placed with HV and IV.
+- Joining (v5.6): once in a while, after a start, nobody could enter the world or the server ("Invalid player data") until the next restart. Several mods wrote in a list of Architectury at the same time. They now go one by one.
 - Shanhai Wallet (v5.1): the quest "Off we go", at the very start, gives one. If it is lost, craft another one with 4 planks and 1 copper ingot.
 - LV quests (v5.1): Ender Pearl no longer waits for the LV Lightning Processor quest, and Annealed Copper no longer waits for the Arc Furnace quest. The text of Annealed Copper says that JEI has other methods.
 - The ME Hatch Disk Array, free in the Free Zone of the shop, also has an Infinity Cell of ME Output Hatches (v5.1). It can be taken twice instead of once, for players who already have the old one.

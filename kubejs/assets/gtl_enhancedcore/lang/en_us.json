@@ -1,4 +1,11 @@
 {
+  "tooltip.gtl_enhancedcore.wireless_charger.power": "Costs §f%s × 4A§r in all, even when idle; the energy actually delivered is charged on top.",
+  "tooltip.gtl_enhancedcore.add_threads.threads": "Runs §f128§r cross-recipe threads; the Ω-Spheres Divergence Engine stacks on top.",
+  "tooltip.gtl_enhancedcore.large_furnace.thread_engine": "Accepts the §6Ω-Spheres Divergence Engine§r for extra threads.",
+  "tooltip.gtl_enhancedcore.wood_distillation.threads": "Runs §f15§r cross-recipe threads; the Ω-Spheres Divergence Engine stacks on top.",
+  "tooltip.gtl_enhancedcore.stellar_vortex.intro": "Adds §f10,000§r threads to linked machines. Stacks with the Ω-Spheres Divergence Engine.",
+  "tooltip.gtl_enhancedcore.thread_engine.supported": "Supports the Ω-Spheres Divergence Engine and its extra recipe threads.",
+  "tooltip.gtl_enhancedcore.iv_maintenance_penalty": "Configurable maintenance hatches shorten its recipes and lower their EU",
   "tooltip.gtl_enhancedcore.causality_terminal.output_random": "Success chance is §f0.1%%§r, or §f0.2%%§r while a Chaos Computation Controller runs in the same dimension. A failure yields nothing; losing power refunds nothing.",
   "gui.gtl_ultimate.causality.alone": "§7Success chance: §f0.1%%",
   "gui.gtl_ultimate.causality.chaos": "§7Success chance: §a0.2%% §7(Chaos Computation Controller)",

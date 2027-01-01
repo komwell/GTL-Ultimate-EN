@@ -5,7 +5,7 @@ import java.nio.charset.StandardCharsets;import java.nio.file.*;import java.secu
  * packwiz DELETES a file that leaves the index, so a file listed once stays listed (listed.txt), with its v5.0 content when the source has no other.
  */
 public class MakeUpdate{
- static final List<String> OK=List.of("kubejs/","config/ftbquests/","config/gt_shanhai/","mods/gtl-ultimate-fixes-","NOTE.md");
+ static final List<String> OK=List.of("kubejs/","config/ftbquests/","config/gt_shanhai/","mods/gtl-ultimate-fixes-","mods/gtl-english-","mods/spark-1.10.53-forge.jar","mods/observable-4.4.2.jar","config/observable.json","NOTE.md");
  static boolean ok(String n){return OK.stream().anyMatch(n::startsWith);}
  static String sha(byte[] b)throws Exception{return HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(b));}
  public static void main(String[] a)throws Exception{Path W=Path.of(a[1]),R=Path.of(a[2]);boolean back=a.length>4&&a[4].equals("rollback");var out=new TreeMap<String,byte[]>();var skip=new ArrayList<String>();Path L=R.resolve("listed.txt");var ever=new TreeSet<String>();if(Files.exists(L))for(var l:Files.readAllLines(L))if(!l.isBlank())ever.add(l);
@@ -16,6 +16,7 @@ public class MakeUpdate{
     if(!ok(n)){skip.add(n);continue;}out.put(n,Files.readAllBytes(p));}}
    if(!back){var gone=new TreeSet<String>();for(var n:z.keySet())if(!seen.contains(n))gone.add(n);if(!gone.isEmpty())throw new Exception("removed since the zip, players would keep them: "+gone);}
    for(var n:ever)if(!out.containsKey(n)&&z.containsKey(n))out.put(n,zf.getInputStream(z.get(n)).readAllBytes());}
+  if(!back){var pv=W.resolve("kubejs/config/pack_version.json");if(Files.exists(pv)&&!Files.readString(pv).contains("\""+a[3]+"\""))throw new Exception("pack_version.json does not say "+a[3]);}
   ever.addAll(out.keySet());
   for(var d:List.of("kubejs","config","mods"))if(Files.exists(R.resolve(d)))try(var s=Files.walk(R.resolve(d))){for(var p:s.sorted(Comparator.reverseOrder()).toList())Files.delete(p);}
   var x=new StringBuilder("hash-format = \"sha256\"\n");

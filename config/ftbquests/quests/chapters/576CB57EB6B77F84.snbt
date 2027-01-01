@@ -151,13 +151,12 @@
 			y: 1.8204d
 		}
 		{
-			dependencies: ["51B9A72C19F84F0E"]
+			dependencies: ["5460CFE78B89DC30"]
 			description: [
 				"§fThe giant version of the turbines: §b16 times§f the power for steam, gas and rocket fuel, §b32 times§f for plasma. IV to UV."
 				"§fFrom 65,536 EU/t for steam to 2,097,152 EU/t for plasma, before the bonus of the rotors."
 				"§7Any one of them completes this quest."
 			]
-			hide_dependency_lines: true
 			icon: "gtceu:gas_mega_turbine"
 			id: "5A1E0F5C0DE60018"
 			min_required_tasks: 1
@@ -171,6 +170,7 @@
 				type: "custom"
 			}]
 			shape: "rsquare"
+			size: 1.0d
 			subtitle: "12 rotors in one machine"
 			tasks: [
 				{
@@ -195,17 +195,16 @@
 				}
 			]
 			title: "Mega Turbines"
-			x: -1.6000d
-			y: -7.3000d
+			x: -3.6094d
+			y: -0.2374d
 		}
 		{
-			dependencies: ["51B9A72C19F84F0E"]
+			dependencies: ["6934C9C15FAAD00A"]
 			description: [
 				"§fSteam, gas, semi-fluid, combustion, rocket fuel or plasma: each fuel has its own big generator, from HV to LuV."
 				"§fFrom 4,096 EU/t for steam to 65,536 EU/t for plasma, before the bonus of the rotor."
 				"§7Any one of them completes this quest."
 			]
-			hide_dependency_lines: true
 			icon: "gtceu:gas_large_turbine"
 			id: "5A1E0F5C0DE6000F"
 			min_required_tasks: 1
@@ -219,6 +218,7 @@
 				type: "custom"
 			}]
 			shape: "rsquare"
+			size: 1.0d
 			subtitle: "One for each fuel"
 			tasks: [
 				{
@@ -258,8 +258,8 @@
 				}
 			]
 			title: "Large Turbines and Engines"
-			x: -0.6000d
-			y: -5.8000d
+			x: -7.0494d
+			y: -0.2374d
 		}
 		{
 			dependencies: [
@@ -1424,6 +1424,35 @@
 			}]
 			x: 8.4306d
 			y: 3.8559d
+		}
+		{
+			dependencies: ["45D10B2563E47799"]
+			description: [
+				"§fIt makes nothing at first: send §bDyson Swarm Modules§f, 64 per launch. Each launch adds §b128 A of MAX§f for good, up to 10,000 launches."
+				"§fEach launch also asks for §b1 CWU/t§f more. To make power, it needs a little Gelid Cryotheum and a Programmed Circuit: see JEI."
+				"§fIt needs a clear view of the sky, and every launch sets the time to midnight. It makes no power during a launch."
+				"§6It wears out. Above 60% damage, the power drops: launch once more to repair it."
+			]
+			id: "5A1E0F5C0DE6008D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "5A1E0F5C0DE6008E"
+				tags: ["sparks_50000000"]
+				title: "50,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "The more you launch, the more it gives"
+			tasks: [{
+				id: "5A1E0F5C0DE6008F"
+				item: "gtceu:dyson_sphere"
+				type: "item"
+			}]
+			x: 8.4306d
+			y: 5.9798d
 		}
 		{
 			dependencies: ["31779C5096523FEF"]

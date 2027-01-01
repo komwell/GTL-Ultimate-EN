@@ -224,7 +224,7 @@
 				"Made in the Guixu Star Lifting Module."
 				"§fIt starts at §b64 parallel§f and grows with its own research, in its terminal. Each parallel of a harvest gives §b1 research point§f, and much more with the better stars of the later stages: 1,000 times from stage 3, a million times from stage 5."
 				"§fSpend the points on technologies, for more parallel, more products and less EU, then on the next stage. There are 15 stages."
-				"§6Stages 5, 9, 13 and 15 also need better parts in the structure.§f The upgrade takes Nether Stars, then Netherite Ingots, then Dragon's Breath."
+				"§6Stages 5, 9, 13 and 15 also need better parts in the structure.§f Start that upgrade in its terminal too: it takes Nether Stars, then Netherite Ingots, then Dragon's Breath, from you or from your ME network."
 				"§fFrom stage T8, each harvest also needs §b64 CWU/t§f. The Millennium Stars can give it."
 			]
 			hide_dependency_lines: true
@@ -1308,6 +1308,11 @@
 		}
 		{
 			dependencies: ["1ED0816BECCA098D"]
+			description: [
+				"§fA part to install in a machine that accepts it. Each §bAstral Array§f inside, up to 64, adds 64 threads times the Thread Multiplier of the machine, written in its tooltip."
+				"§fThreads let the machine run many recipes at once, and they multiply its parallel."
+				"§7Some texts called it Celestial or Astral Array Divergence Engine: it is the same part."
+			]
 			id: "5A80894A5942204F"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -1326,6 +1331,39 @@
 			}]
 			x: -3.468d
 			y: 3.6898d
+		}
+		{
+			dependencies: ["5A80894A5942204F"]
+			description: [
+				"§6In this pack it comes after the Ω-Spheres Divergence Engine, and its craft needs one.§f One station serves as many machines as you want."
+				"§fFit §b1 Stellar Source Hatch§f and at least one input bus in the six marked slots."
+				"§fFill unused slots with §bDimensionally Transcendent Machine Casings§f.\n§fSet circuit 1 on the regular input bus."
+				"§fThe placer powers the source. Put the target on the other machine."
+				"§fUse a GT data stick on both ends. Keep both loaded."
+				"§fSneak-use the target to unlink."
+				"§fEach linked machine gets §b10,000 threads§f more, and threads multiply its parallel. With §b64 Astral Arrays§f in the station, threads and parallel have no limit."
+			]
+			id: "63887031FAFEF7E7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "657A2468122214BC"
+					tags: ["sparks_250000000"]
+					title: "250,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "Shining Stars · 1 A MAX continuously"
+			tasks: [{
+				id: "37BFBA1546E48167"
+				item: "gtl_enhancedcore:stellar_vortex_space_station"
+				type: "item"
+			}]
+			x: 0.0320d
+			y: 5.2000d
 		}
 		{
 			dependencies: [

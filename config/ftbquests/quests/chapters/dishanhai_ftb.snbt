@@ -1551,6 +1551,7 @@
 		}
 		{
 			dependencies: ["1695466EFDA07A57"]
+			description: ["An ingredient. In the cosmos simulations, it becomes matter of every kind and Eternity Dust."]
 			icon: "dishanhai:hxsp"
 			id: "3ED268B8CA9768AD"
 			quest_enhance_disable_scroll_paging: false
@@ -2768,6 +2769,7 @@
 		}
 		{
 			dependencies: ["7726B4E8AE5F8E12"]
+			description: ["An ingredient. It has one use: the Genesis Piggy."]
 			id: "148094D3EE7125FF"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -2879,6 +2881,7 @@
 		}
 		{
 			dependencies: ["519BF0EC71C52B6B"]
+			description: ["An ingredient. It makes the Genesis Reality Rewrite Module, and Distort recipes use it without consuming it."]
 			id: "5E4BB7036DFD6630"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -2891,6 +2894,7 @@
 		}
 		{
 			dependencies: ["15520C12FF202C56"]
+			description: ["An ingredient. It makes the Genesis Reality Rewrite Module, with Bridge and Gate."]
 			id: "6D95777C3D68FA59"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3085,6 +3089,7 @@
 		}
 		{
 			dependencies: ["4F7C12D71833797C"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It makes most of the other modules, so it is the one to get first."]
 			id: "50B056EB2FE838A7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3097,6 +3102,7 @@
 		}
 		{
 			dependencies: ["4F7C12D71833797C"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It is the only machine for the last Shanhai items."]
 			id: "2B2E6A8941E0DDB5"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3109,6 +3115,7 @@
 		}
 		{
 			dependencies: ["4F7C12D71833797C"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It makes the Critical Processing and Sixfold Resource modules."]
 			id: "1992A6A672CFF02B"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3191,6 +3198,7 @@
 		}
 		{
 			dependencies: ["6E7F6B0BF32056AF"]
+			description: ["A part that goes where a Parallel Control Hatch fits. Each §bPrimeval Parallel Particle§r inside adds 32 parallel, each §bSeed of the Primeval Worldline§r adds 2 recipes at once."]
 			id: "1758185E5FEDAFBF"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3220,7 +3228,7 @@
 			dependencies: ["75284E01C88675C4"]
 			id: "33F2F81400149138"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Congratulations, you can now build the Primeval Divergence Engine. It supplies parallels and threads. Replaces: Parallel Hatch, Celestial Divergence Engine"
+			subtitle: "Congratulations, you can now build the Primeval Divergence Engine. It supplies parallels and threads. Replaces: Parallel Hatch, Ω-Spheres Divergence Engine"
 			tasks: [{
 				id: "309693DBA3AA95D2"
 				item: "gt_shanhai:divergence_engine"
@@ -3485,6 +3493,7 @@
 		}
 		{
 			dependencies: ["04AAAC655E620531"]
+			description: ["You can sell it in the shop. It also makes the Worldline Singularity Board and several Matter Modules."]
 			id: "6141C0502244A2EF"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3497,6 +3506,7 @@
 		}
 		{
 			dependencies: ["62A6A3E4CB50DAA4"]
+			description: ["An ingredient. It makes the ZPM and UV Worldline Boards and several Matter Modules."]
 			id: "34BCF9DDD250AFC9"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3509,6 +3519,7 @@
 		}
 		{
 			dependencies: ["0847D3D95772DD9D"]
+			description: ["An ingredient. It makes the UEV to UXV Worldline Boards, the Child of Bluestar and the last Matter Modules."]
 			id: "4AAB2CEFB4919996"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3521,6 +3532,7 @@
 		}
 		{
 			dependencies: ["7BE66225F5C5A152"]
+			description: ["An ingredient. It makes the OpV and MAX Worldline Boards and most endgame Shanhai items."]
 			id: "4671AB953BE78886"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3533,6 +3545,7 @@
 		}
 		{
 			dependencies: ["0D52624BCB5B0510"]
+			description: ["An ingredient. It makes the Nova Catalyst, the Dimensional Matrix and the Dark Energy Multiplier, which lowers the EU of your modules."]
 			id: "4593F4CB811F88D3"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3545,6 +3558,7 @@
 		}
 		{
 			dependencies: ["450194F36C3B9835"]
+			description: ["An ingredient. Almost every Matter Module needs some, so keep a stock."]
 			id: "368CF2999369B958"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3557,6 +3571,7 @@
 		}
 		{
 			dependencies: ["04AAAC655E620531"]
+			description: ["An ingredient. Most Matter Modules from IV on need it."]
 			id: "043D0ABF81211F4D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3569,6 +3584,7 @@
 		}
 		{
 			dependencies: ["6CE6CDCBD7E3A6D8"]
+			description: ["An ingredient. It makes high Matter Modules and the Origin Worldline Genesis Embryo. Photon Separation uses it without consuming it."]
 			id: "24D74BC1AFF72891"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3581,6 +3597,7 @@
 		}
 		{
 			dependencies: ["6455673315D69269"]
+			description: ["An ingredient. It makes the last Matter Modules, the Child of Bluestar and the Annihilate Core."]
 			id: "37DABB076C22252E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3593,6 +3610,7 @@
 		}
 		{
 			dependencies: ["75284E01C88675C4"]
+			description: ["An ingredient. It makes the IV Worldline Board, the Genesis Fragment and the Seed of the Primeval Worldline."]
 			id: "027D1381F4D74AE9"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3605,6 +3623,7 @@
 		}
 		{
 			dependencies: ["689436044B8719EB"]
+			description: ["An ingredient. Every high Matter Module needs it. Distort recipes use it without consuming it."]
 			id: "380E9D12C8E3DDC7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3617,6 +3636,7 @@
 		}
 		{
 			dependencies: ["6CE6CDCBD7E3A6D8"]
+			description: ["An ingredient. It makes the UHV Worldline Board, the high Matter Modules and the Child of Bluestar."]
 			id: "2BABAF6AB0DD1E91"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3629,6 +3649,7 @@
 		}
 		{
 			dependencies: ["6455673315D69269"]
+			description: ["An ingredient. It makes the Reality Core, the Origin Worldline Genesis Embryo and two late Omega Engine modules."]
 			id: "737CB7E922C904F2"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3641,6 +3662,7 @@
 		}
 		{
 			dependencies: ["7BE66225F5C5A152"]
+			description: ["An ingredient. It makes the Dimensional Frame and two late Omega Engine modules."]
 			id: "05BA06574DB74927"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3653,6 +3675,7 @@
 		}
 		{
 			dependencies: ["519BF0EC71C52B6B"]
+			description: ["An ingredient. It makes endgame machines like Da Ming Technology and the Workshop modules, and the Annihilate Core."]
 			id: "61E539FF884E6C1D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3665,6 +3688,7 @@
 		}
 		{
 			dependencies: ["7C6E4DD043AFCFDD"]
+			description: ["An ingredient. It makes the Universal Parallel Core, the Eternal GregTech Workshop and the Apocalyptic Torsion Quantum Matrix."]
 			id: "0E4C075E63F9F47E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3709,6 +3733,7 @@
 		}
 		{
 			dependencies: ["400D304B6777999A"]
+			description: ["An ingredient. The ULV to HV version of the Etching Matrices. It makes the Primeval Parallel Particle, the Nova Catalyst and the Zero Photon Converter."]
 			id: "4F44426309BF4209"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3721,6 +3746,7 @@
 		}
 		{
 			dependencies: ["450194F36C3B9835"]
+			description: ["An ingredient. The ULV to HV version of the Etching Matrices. It makes the Primeval Parallel Particle, the Nova Catalyst and the Zero Photon Converter."]
 			id: "798B5BC26B7A6AD3"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3733,6 +3759,7 @@
 		}
 		{
 			dependencies: ["4C8F9DC18C32762E"]
+			description: ["An ingredient. The EV to ZPM version of the Etching Matrices. It makes the Zeroing Matter Module and the Primordial Biological Core."]
 			id: "2A9D43A44A7D3764"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3787,6 +3814,7 @@
 				"3FF8EB0358A4E9C4"
 				"219983ECD7ADDCCA"
 			]
+			description: ["The Shanhai board of LV. It makes the Basic Matter Module and the Primordial Matter Recombinator Core."]
 			id: "30EEE3B73DC7308B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -3809,6 +3837,7 @@
 				"0D52624BCB5B0510"
 				"30EEE3B73DC7308B"
 			]
+			description: ["The Shanhai board of MV. It makes the Matter Deduction Module and the Primordial Deep Space Extraction Core."]
 			id: "4D689A3DA0E9AF1C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -3831,6 +3860,7 @@
 				"450194F36C3B9835"
 				"4D689A3DA0E9AF1C"
 			]
+			description: ["The Shanhai board of HV. It makes the Phantom Matter Module."]
 			id: "44D0097FCB9D4D56"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3846,6 +3876,7 @@
 				"75284E01C88675C4"
 				"44D0097FCB9D4D56"
 			]
+			description: ["The Shanhai board of EV. It makes the Transmutation Matter Module and the Seed of the Primeval Worldline."]
 			id: "7F5C8AC44E15819A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3861,6 +3892,7 @@
 				"04AAAC655E620531"
 				"7F5C8AC44E15819A"
 			]
+			description: ["The Shanhai board of IV. It makes the Dark Star Matter Module."]
 			id: "53D7C3941FFBF008"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -3876,6 +3908,7 @@
 				"689436044B8719EB"
 				"53D7C3941FFBF008"
 			]
+			description: ["The Shanhai board of LuV. It makes the Matter Recombination Module and the Worldline Fragment · Resonance."]
 			id: "7E11EEC28BBCD6B8"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -3906,6 +3939,7 @@
 				"62A6A3E4CB50DAA4"
 				"7E11EEC28BBCD6B8"
 			]
+			description: ["The Shanhai board of ZPM. It makes the Imaginary Matter Transition Reforging Module and the Worldline Fragment · Transition."]
 			id: "1D473872E5F02E71"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -3942,6 +3976,7 @@
 				"15520C12FF202C56"
 				"1D473872E5F02E71"
 			]
+			description: ["The Shanhai board of UV. It makes the Zeroing Matter Module and the Primordial Mass-Energy Core."]
 			id: "2B8AE605858CD69C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -3972,6 +4007,7 @@
 				"6CE6CDCBD7E3A6D8"
 				"2B8AE605858CD69C"
 			]
+			description: ["The Shanhai board of UHV. It makes the Pinnacle Matter Module and the Worldline Fragment · Transcendence."]
 			id: "75C5DA6C33ECE899"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4008,6 +4044,7 @@
 				"0847D3D95772DD9D"
 				"75C5DA6C33ECE899"
 			]
+			description: ["The Shanhai board of UEV. It makes the Ascension Matter Module, the Super Parallel Core and the Worldline Fragment · Unification."]
 			id: "2B735690E7C1B079"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4044,6 +4081,7 @@
 				"6455673315D69269"
 				"2B735690E7C1B079"
 			]
+			description: ["The Shanhai board of UIV. It makes the Transfinite Matter Module and the Worldline Fragment · Oneness."]
 			id: "39D3BAA8EA0890B8"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4059,6 +4097,7 @@
 				"7BE66225F5C5A152"
 				"39D3BAA8EA0890B8"
 			]
+			description: ["The Shanhai board of UXV. It makes the Chaos Matter Module."]
 			id: "381796536AD565E2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4101,6 +4140,7 @@
 				"519BF0EC71C52B6B"
 				"381796536AD565E2"
 			]
+			description: ["The Shanhai board of OpV. It makes the Eternal Matter Module, the Singularity Ring and the Annihilate Core."]
 			id: "5EE5D77FCCEAE01D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4149,6 +4189,7 @@
 				"7C6E4DD043AFCFDD"
 				"5EE5D77FCCEAE01D"
 			]
+			description: ["The Shanhai board of MAX. It makes the Matter Creation Module, the Universal Parallel Core and the Worldline Eternal Judgment Board."]
 			id: "20751B793EC3B319"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4203,6 +4244,7 @@
 				"658D1CEC404603CF"
 				"063AC74282472938"
 			]
+			description: ["The first §bMatter Module§r. In a module of the Omega Engine, it sets which recipes run and how many at once. It is also needed for the next one."]
 			id: "76B21EB95925EAEF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -4314,6 +4356,7 @@
 			y: 1.0d
 		}
 		{
+			description: ["An ingredient. It makes the other gravitational items."]
 			id: "368F6A45EA384B66"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4329,6 +4372,7 @@
 				"2DF6086EA55BD3EE"
 				"368F6A45EA384B66"
 			]
+			description: ["An ingredient. It makes the Graviton Shard, for the upgrades of the Eternal GregTech Workshop, and the Strong Interaction Droplet."]
 			id: "17B79868FB6D9AFB"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4340,6 +4384,7 @@
 			y: 3.0d
 		}
 		{
+			description: ["An ingredient. It makes the Singularity Ring and the Graviton Shard."]
 			id: "2DF6086EA55BD3EE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4355,6 +4400,7 @@
 				"17B79868FB6D9AFB"
 				"368F6A45EA384B66"
 			]
+			description: ["An ingredient. It makes the Gravitational Wave Antenna Transmitter and the Super Parallel Core."]
 			id: "1A44CDF26D586B07"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4394,6 +4440,7 @@
 		}
 		{
 			dependencies: ["4F7C12D71833797C"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It replaces the blast furnaces, alloy smelters and electric furnaces, and makes Taixu Dust."]
 			id: "646863CA9032C1F0"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4455,6 +4502,7 @@
 		}
 		{
 			dependencies: ["450194F36C3B9835"]
+			description: ["One machine for both steps: water into Zero-Point Energy, and Zero-Point Energy into First Light. It accepts a Parallel Control Hatch."]
 			id: "5CB6ACA7C88E1B1F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4467,6 +4515,7 @@
 		}
 		{
 			dependencies: ["0D52624BCB5B0510"]
+			description: ["Turns water into Zero-Point Energy, faster than the LV one."]
 			id: "63811E34B14E64FA"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -4484,6 +4533,7 @@
 		}
 		{
 			dependencies: ["0D52624BCB5B0510"]
+			description: ["Turns Zero-Point Energy into First Light and Light, faster than the LV one."]
 			id: "6F57CAE8C7218AF7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -4501,6 +4551,7 @@
 		}
 		{
 			dependencies: ["3FF8EB0358A4E9C4"]
+			description: ["Turns Zero-Point Energy into First Light, which you can sell, and into Light."]
 			id: "65123D645377BEE2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -4518,6 +4569,7 @@
 		}
 		{
 			dependencies: ["3FF8EB0358A4E9C4"]
+			description: ["Turns water into Zero-Point Energy, the start of First Light."]
 			id: "5A62F4280B9CD808"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -4562,6 +4614,7 @@
 		}
 		{
 			dependencies: ["4F7C12D71833797C"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It replaces the freezers and the plasma condensers."]
 			id: "379AB5BF54E3707A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4574,6 +4627,7 @@
 		}
 		{
 			dependencies: ["4F7C12D71833797C"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It gives Zero-Point Energy and easy Cosmic Dust."]
 			id: "68D772DC23B71641"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4586,6 +4640,7 @@
 		}
 		{
 			dependencies: ["4F7C12D71833797C"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It makes Light, the Matter Fluids and all the Matter Modules."]
 			id: "766599166A9C759E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4603,6 +4658,7 @@
 				"1F46896FAFA7642A"
 				"6B33A2625C450D59"
 			]
+			description: ["An ingredient. It makes the biggest Shanhai machines: Da Ming Technology, the Eternal GregTech Workshop and the Genesis Reality Rewrite Module."]
 			id: "69668DAC56B05A4E"
 			quest_enhance_disable_scroll_paging: false
 			shape: "diamond"
@@ -4619,6 +4675,7 @@
 				"568460A246562383"
 				"20751B793EC3B319"
 			]
+			description: ["The last Shanhai board. Most endgame Shanhai machines need it."]
 			id: "231A5B7EC3E69815"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4663,6 +4720,7 @@
 			y: 0.0d
 		}
 		{
+			description: ["An ingredient. It makes the Judgment Limiter and the Universal Parallel Overlimiter."]
 			id: "1F46896FAFA7642A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4674,6 +4732,7 @@
 			y: 3.0d
 		}
 		{
+			description: ["An ingredient. It makes the Prelude to the End and the Universal Parallel Overlimiter."]
 			id: "6B33A2625C450D59"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4685,6 +4744,7 @@
 			y: 3.0d
 		}
 		{
+			description: ["An ingredient. It has one use: the Universal Parallel Overlimiter."]
 			id: "0DBBC6566C6AC386"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4871,6 +4931,7 @@
 		}
 		{
 			dependencies: ["450194F36C3B9835"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It makes most of the other modules."]
 			id: "0EA90706A30B14FF"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4909,6 +4970,7 @@
 		}
 		{
 			dependencies: ["75284E01C88675C4"]
+			description: ["It goes in the thread slot of an Omega Engine module: more parallel, and several different recipes at once. It is also needed for the next Fragment."]
 			id: "149AE52B9F53A44E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4921,6 +4983,7 @@
 		}
 		{
 			dependencies: ["689436044B8719EB"]
+			description: ["A better Worldline Fragment for the thread slot of an Omega Engine module. It is also needed for the next one."]
 			id: "09389B1F135DF1F1"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4933,6 +4996,7 @@
 		}
 		{
 			dependencies: ["62A6A3E4CB50DAA4"]
+			description: ["A better Worldline Fragment for the thread slot of an Omega Engine module. It is also needed for the next one."]
 			id: "1191851DE5F82986"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4945,6 +5009,7 @@
 		}
 		{
 			dependencies: ["6CE6CDCBD7E3A6D8"]
+			description: ["A better Worldline Fragment for the thread slot of an Omega Engine module. It is also needed for the next one."]
 			id: "34FED65FD6188380"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4985,7 +5050,7 @@
 			}]
 			x: 30.0d
 			y: 1.0d
-		}
+		}
 		{
 			dependencies: ["658D1CEC404603CF"]
 			id: "219983ECD7ADDCCA"
@@ -5012,6 +5077,8 @@
 				"&l&aThe supreme workshop that transcends spacetime, a legendary creation of the Great Being"
 				"Use a Data Module to bind the host and the module"
 				"&eIn this pack the modules use their normal EU. The Eye of Harmony module also needs the start-up EU, hydrogen and helium of the real Eye of Harmony"
+				"§fThe Workshop grows with §bGraviton Shards§f. It earns them as it works, from four milestones: power, recipes, fuel and structure."
+				"§fSpend them on its own screen: choose an upgrade with the arrows, then unlock it. There are §b31 upgrades§f: parallel, time, EU and fuel. You can also give one back."
 			]
 			id: "261CDE9558812BE0"
 			quest_enhance_disable_scroll_paging: false
@@ -5053,6 +5120,7 @@
 		}
 		{
 			dependencies: ["2D0BE813C8675556"]
+			description: ["A giant endgame machine. Alone it makes nothing: its modules do the work, and its upgrades make them stronger."]
 			id: "176B093F7C0985E2"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -5081,6 +5149,7 @@
 		}
 		{
 			dependencies: ["176B093F7C0985E2"]
+			description: ["A module of the Workshop, for Stellar Forge, Cosmos Simulation and Plasma Forge recipes. Bind it with a Data Module."]
 			id: "799610FEAE3DCDAD"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -5093,6 +5162,7 @@
 		}
 		{
 			dependencies: ["176B093F7C0985E2"]
+			description: ["A module of the Workshop, for Assembly Line, Suprachronal, Circuit and Component Assembly recipes. Bind it with a Data Module."]
 			id: "03CF3B5C2335C3DF"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -5264,6 +5334,7 @@
 		}
 		{
 			dependencies: ["6E7F6B0BF32056AF"]
+			description: ["Holds 108 ME storage cells in one block. Connect it to your ME network with a cable, like a drive."]
 			id: "12A31ADB3CC99082"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -5634,7 +5705,34 @@
 			y: -1.0d
 		}
 		{
+			description: [
+				"§fShanhai is an addon made of two things: a §bshop§f, and §bmachines that replace many others§f. Most of it is optional: take what helps you and leave the rest."
+				""
+				"§6The shop:§f open it with the Shanhai Wallet. Quests and First Light give you §bSparks§f to spend there."
+				"§6The Primordial Omega Engine:§f the machine to know. You install §bmodules§f in it, and each one does the work of a whole family of machines. It takes its EU from your wireless grid."
+				"§6Matter Modules:§f put one in each module. It works like the tier of a machine: a better one runs higher recipes, and more of them at once."
+				""
+				"§fYou do not have to look for them here: the chapters from ULV to MAX show each important Shanhai machine when it becomes useful."
+				"§7You can skip: the collections, the endings, and every item with a strange name that is only an ingredient. JEI asks for them when you need them."
+			]
+			icon: "gt_shanhai:primordial_omega_engine"
+			id: "5A1E0F5C0DE6008B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Read this first"
+			tasks: [{
+				id: "5A1E0F5C0DE6008C"
+				title: "Understood"
+				type: "checkmark"
+			}]
+			title: "Shanhai in short"
+			x: -14.5000d
+			y: -3.2500d
+		}
+		{
 			dependencies: ["125B7B0EC23119AD"]
+			description: ["A collection for players who want everything: 25 coins and currency items."]
 			id: "01BF1545B07E45FB"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -5780,6 +5878,7 @@
 		}
 		{
 			dependencies: ["125B7B0EC23119AD"]
+			description: ["A collection for players who want everything: 18 material coins."]
 			id: "55AC899B6E053A01"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -5908,6 +6007,7 @@
 		}
 		{
 			dependencies: ["125B7B0EC23119AD"]
+			description: ["A collection for players who want everything: 8 endgame items."]
 			id: "70E219B7464E060C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -5972,6 +6072,7 @@
 		}
 		{
 			dependencies: ["125B7B0EC23119AD"]
+			description: ["A collection for players who want everything: the 16 Worldline Boards."]
 			id: "576E10551D5D7525"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -6131,6 +6232,7 @@
 		}
 		{
 			dependencies: ["766599166A9C759E"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It replaces the chemical reactors, the distorters and the chemical baths."]
 			id: "4BBE8E6FBEE4B251"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6156,6 +6258,7 @@
 		}
 		{
 			dependencies: ["766599166A9C759E"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It does fusion and particle collisions."]
 			id: "5671342B7D2B6808"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6168,6 +6271,7 @@
 		}
 		{
 			dependencies: ["766599166A9C759E"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It does supercritical crafting and matter fabrication."]
 			id: "169F88B154115448"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6180,6 +6284,7 @@
 		}
 		{
 			dependencies: ["766599166A9C759E"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It does implosion and gravitation shockburst."]
 			id: "7F0758169C2161E0"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6192,6 +6297,7 @@
 		}
 		{
 			dependencies: ["766599166A9C759E"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It does the Suprachronal Assembly Line and Space Elevator assembly recipes."]
 			id: "186161CA8BB5A5ED"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6204,6 +6310,7 @@
 		}
 		{
 			dependencies: ["766599166A9C759E"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It replaces the stellar, plasma and ultimate material forges."]
 			id: "2506A5D4920B037E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6216,6 +6323,7 @@
 		}
 		{
 			dependencies: ["766599166A9C759E"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It does cosmic probes, decay, neutron activation, mana and bedrock drilling."]
 			id: "716A72B39F13495C"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6228,6 +6336,7 @@
 		}
 		{
 			dependencies: ["766599166A9C759E"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It does the quantum field, nano forge, PCB and mixing recipes."]
 			id: "62F7012254BFB6D4"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6240,6 +6349,7 @@
 		}
 		{
 			dependencies: ["766599166A9C759E"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It does exotic matter, nightmare crafting and voidflux reactions."]
 			id: "703B71E3DF806777"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6286,6 +6396,7 @@
 		}
 		{
 			dependencies: ["4F7C12D71833797C"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It does fuels, star fragments, cosmic probes and rare earths."]
 			id: "2DBDA3E8D48EDEBD"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6311,6 +6422,7 @@
 		}
 		{
 			dependencies: ["4F7C12D71833797C"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It does pyrolysis, cracking, coke and lava."]
 			id: "31CB24AEB1352A06"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6323,6 +6435,7 @@
 		}
 		{
 			dependencies: ["4F7C12D71833797C"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It does element copying, space drilling, gas collecting and the Door of Creation."]
 			id: "615CDA57B7E80EA4"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -6934,6 +7047,7 @@
 		}
 		{
 			dependencies: ["31E5A4B1E10F4A1A"]
+			description: ["Holds 108 ME storage cells in one block. Connect it to your ME network with a cable, like a drive."]
 			id: "2D65A59775E4BDEC"
 			optional: true
 			progression_mode: "linear"
@@ -7015,6 +7129,7 @@
 		}
 		{
 			dependencies: ["31E5A4B1E10F4A1A"]
+			description: ["An ME input hatch for items and fluids. It keeps the amounts you choose, and orders a craft when your network runs out."]
 			id: "41DA641D36F07660"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -7483,6 +7598,7 @@
 		}
 		{
 			dependencies: ["25255644BAF4A92F"]
+			description: ["A module for the §bPrimordial Omega Engine§r. It gives gases, fluids and ores."]
 			id: "2BFF7B4ADEA0CB10"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -7819,6 +7935,7 @@
 		}
 		{
 			dependencies: ["2D0BE813C8675556"]
+			description: ["A bigger host for the Omega Engine modules: they work in half the time in it. It also links to a Primordial Omega Engine."]
 			id: "5ECCDAA72B814437"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -7875,6 +7992,7 @@
 		}
 		{
 			dependencies: ["2D0BE813C8675556"]
+			description: ["Links Nyarlathotep's Tentacle to a Guixu Vision Core. This quest asks for both."]
 			id: "072BF66E72349C01"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -7892,6 +8010,7 @@
 		}
 		{
 			dependencies: ["072BF66E72349C01"]
+			description: ["The remote link, for Nyarlathotep's Echo. This quest asks for both."]
 			id: "678D260A4FFC0A54"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{

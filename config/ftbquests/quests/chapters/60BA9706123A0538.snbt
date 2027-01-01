@@ -2356,7 +2356,7 @@
 			dependencies: ["6653935113B23F52"]
 			description: [
 				"§fA charger covers §b11×11 chunks§f around itself and charges\n§floaded GT single-block machines of its tier or lower."
-				"§fIt draws power while idle, and the halo still spins without power;\n§frely on the monitor for actual charge."
+				"§fIt draws §b4 A§f of its tier even while idle (128 EU/t in LV), and the halo still spins without power;\n§frely on the monitor for actual charge."
 				"§fOne unit serves a whole cluster of same-tier machines; place it near the middle of the factory."
 			]
 			icon: "gtl_enhancedcore:lv_wireless_charger"

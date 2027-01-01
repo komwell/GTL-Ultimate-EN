@@ -22447,6 +22447,7 @@
 				"§fReplace the busiest process first with a machine tool, refinery, separation array or assembler."
 				"§fUse normal hatches for steady production. Fit a §bSuper Pattern Buffer§f for isolated orders."
 				"§fMissing pattern? Check the recipe type recorded when encoding it."
+				"§6In this pack, a Configurable Auto Maintenance Hatch shortens their recipes too, and lowers their EU as much."
 			]
 			icon: "gtl_enhancedcore:superconducting_fusion_assembler"
 			id: "1FACFECB6C5962E3"

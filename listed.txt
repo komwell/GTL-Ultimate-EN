@@ -201,6 +201,7 @@ kubejs/assets/ae2/ae2guide/items-blocks-machines/wireless_receiver.md
 kubejs/assets/ae2/ae2guide/items-blocks-machines/wireless_terminals.md
 kubejs/assets/ae2/ae2guide/items-blocks-machines/wrench.md
 kubejs/assets/ae2/ae2guide/tips-and-tricks.md
+kubejs/assets/gtceu/lang/en_us.json
 kubejs/assets/gtl_enhancedcore/lang/en_us.json
 kubejs/assets/gtl_enhancedcore/models/item/fusion_compressed_core_luv.json
 kubejs/assets/gtl_enhancedcore/models/item/fusion_compressed_core_uev.json
@@ -225,12 +226,15 @@ kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_ordinary_core_uev.png
 kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_ordinary_core_uhv.png
 kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_ordinary_core_uv.png
 kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_ordinary_core_zpm.png
+kubejs/assets/gtladditions/lang/en_us.json
 kubejs/assets/hk3gtl/lang/en_us.json
 kubejs/client_scripts/zz_ultimate_tooltips.js
 kubejs/client_scripts/zz_ultimate_v4.js
+kubejs/client_scripts/zz_ultimate_version.js
 kubejs/config/client.properties
 kubejs/config/english_texts.json
 kubejs/config/infinity_cells_shop.json
+kubejs/config/pack_version.json
 kubejs/data/gtl_ultimate/recipes/advanced_pattern_box.json
 kubejs/data/gtl_ultimate/recipes/aetherophasic_conduit.json
 kubejs/data/gtl_ultimate/recipes/aetherophasic_engine.json
@@ -241,6 +245,7 @@ kubejs/data/gtl_ultimate/recipes/primordial_universe_simulation_core.json
 kubejs/data/gtl_ultimate/recipes/shanhai_wallet.json
 kubejs/data/gtl_ultimate/recipes/spacetime_tiny_fluid_pipe.json
 kubejs/data/gtl_ultimate/recipes/star_matter_from_aetherophase.json
+kubejs/data/gtl_ultimate/recipes/stellar_vortex_space_station.json
 kubejs/data/gtl_ultimate/recipes/tier_2_rocket.json
 kubejs/data/gtl_ultimate/recipes/tier_3_rocket.json
 kubejs/data/gtl_ultimate/recipes/tier_4_rocket.json
@@ -250,6 +255,7 @@ kubejs/data/gtl_ultimate/recipes/tier_7_rocket.json
 kubejs/data/sda_uuid_store/1816ce90-4c81-4165-82ed-6d4ec657bfe8.json
 kubejs/data/sda_uuid_store/20f9f7b0-abc8-4475-8493-76943a1614c6.json
 kubejs/server_scripts/enhanced_ore_pack.js
+kubejs/server_scripts/z_shanhai_3_custom_content.js
 kubejs/server_scripts/z_shanhai_4_recipe_library.js
 kubejs/server_scripts/zz_ultimate_aetherophase.js
 kubejs/server_scripts/zz_ultimate_asteria.js
@@ -260,6 +266,8 @@ kubejs/server_scripts/zz_ultimate_sky.js
 kubejs/server_scripts/zz_ultimate_storm.js
 kubejs/server_scripts/zz_ultimate_twins.js
 kubejs/server_scripts/zz_ultimate_v4.js
+kubejs/server_scripts/zz_ultimate_version.js
+kubejs/server_scripts/zz_ultimate_vortex.js
 kubejs/startup_scripts/zz_ultimate_items.js
 mods/gtl-english-1.0.1.jar
 mods/gtl-ultimate-fixes-1.3.0.jar

@@ -1570,38 +1570,6 @@
 			y: 7.3876d
 		}
 		{
-			dependencies: ["11A7CCFCEAB722F3"]
-			description: [
-				"§fFit §b1 Stellar Source Hatch§f and at least one input bus in the six marked slots."
-				"§fFill unused slots with §bDimensionally Transcendent Machine Casings§f.\n§fSet circuit 1 on the regular input bus."
-				"§fThe placer powers the source. Put the target on the other machine."
-				"§fUse a GT data stick on both ends. Keep both loaded."
-				"§fSneak-use the target to unlink."
-				"§fBelow 64 arrays gain 10,000 threads. At 64, both threads and parallels are uncapped."
-			]
-			id: "63887031FAFEF7E7"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					icon: "dishanhai:star_spark"
-					id: "657A2468122214BC"
-					tags: ["sparks_100000000"]
-					title: "100,000,000 Sparks"
-					type: "custom"
-				}
-			]
-			shape: "hexagon"
-			size: 1.25d
-			subtitle: "Shining Stars · 1 A MAX continuously"
-			tasks: [{
-				id: "37BFBA1546E48167"
-				item: "gtl_enhancedcore:stellar_vortex_space_station"
-				type: "item"
-			}]
-			x: -4.7323d
-			y: 1.1753d
-		}
-		{
 			dependencies: ["2C3C46AC660CC54E"]
 			description: ["§fOptional. The Light Hunter Space Station and Nexus Satellite Factories MK-1 to MK-4\n§feach require MAX voltage and one Suprachronal Mainframe Complex."]
 			id: "04AAE00320F3AF3D"
