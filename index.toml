@@ -2,31 +2,63 @@ hash-format = "sha256"
 
 [[files]]
 file = "NOTE.md"
-hash = "c81581ed6fb530621808bcf0d9b0c19070b20cbdf07064b91c8b909a7f655afc"
+hash = "e1621c316fd2989f92ef7c52f9a87d2ac34be68462aa02b0337c754bbbc4c3c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/06D08E7D80EB667F.snbt"
-hash = "3fc5a3f5f8502b179915e63b240e6fb4559259ac49444cfbcd29e077bb03b2d3"
+hash = "62b3239290969cb8567ddddf8872fac6e705986754cfbf0fc18815d40bedefae"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/101C3C3848E97273.snbt"
-hash = "1a21ac582f9fc0e1a3aab98d1f7039fe3afed7f94c60b7f2f2b5c7037a2a801a"
+hash = "93ac5e617062249a8b330f5a0d90bf5165f2e3e30ec39432684319a75fcce8fe"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/1051E55CD6BF7E7B.snbt"
+hash = "2d679bab414c2d92974b79fa4835f1d611139a4606af6ba8b38c6f28141a94d7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/219401C56581188F.snbt"
+hash = "4bd241ee4fbe895e83f15fa43624d891b925f2a7dafd22c1507f14e1637479be"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/23041C2CD2A7311B.snbt"
+hash = "68ad23513e02b5d829e0294974ac8203b7f26db79299c2dd7a8c89619649e6d8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/2366BEB7A81C122D.snbt"
-hash = "abacebf3b327c860767d8fce89505f94b7a31e3282a30a6a285d82425fddef92"
+hash = "8b3bc4bd3bc7e2f48728522759dec9fee393fe27da6310ace1315b6d4907539c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/2FBFEED9D83F24B7.snbt"
+hash = "bdb5c5844b77f3bc9373d35e216c405f894eb0d3c8a8ef5d6232a25d3f5993b2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/396EC5E3BC3FE314.snbt"
-hash = "998d824f548b32f3ec92f8832b5f1025ed5420b9ae8423a8c65877d0d9b10d4c"
+hash = "7c87d6254b1b4d0dde6d16882276b0c50aa43d4f448ddafb1f7dca7cb832a2e7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/40507AA144BC3D21.snbt"
+hash = "8eedc99e4edcc4f75b6e08e429f70d3919c27c2c0d3898b90fa847afa438ca5b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/508EE47AA8D412FC.snbt"
+hash = "05ac8384faa83c7df343379cf8881d87601a210d6f54b694ef9589efc7b48cd3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/576CB57EB6B77F84.snbt"
+hash = "72040cef0f4fe23b8c26f31527ae4d06a94e87c7fb78c57c931d6d6a503ff81a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/5786819A13D84D25.snbt"
-hash = "20062b253e25c987dcfd04959d9d822322183d4d94b7ed892967c63a2beb3181"
+hash = "bb89d03d702ab0ef124de391c618a07266c3ab0295364efc8368b2f87cc25074"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/5BC229BEA6EC2A7A.snbt"
-hash = "6412ed3ad752d39b0b514087bd946d41325c2c75fb975f1efec1adbd56d8d65a"
+hash = "338cb076f1ee6222cdfb6ac761380f8d45f631be2a6bd2223a200de7e5fffb76"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/5BE61467767CD2D5.snbt"
+hash = "1eaee139d1d23f36c72ebf3173f5439e72cc122441cbd6dc74d7f90d0be10f91"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/606A554994C6B31D.snbt"
@@ -34,23 +66,115 @@ hash = "420726e178461e34fc293247ab2a93635945ea41656475696b1dd31f9b68f733"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/60BA9706123A0538.snbt"
-hash = "671a0e9e1ad2337594a570565baee98c18e95379be851f5cfa4f76ef71e0a4e3"
+hash = "fc17ef2c3548758f05ca7c4474e4b12459a2467cdb0c0564174c5616850445ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/65B7D8575F62632F.snbt"
-hash = "37d9f0f6561b0729c66fe340281ad1ee1ba97dc6e82a5f6798a11a5547377819"
+hash = "231a01398478d9407dbec0a0392bc6cdfec623611aa6706445844d5ac84ec370"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/788FB2D4EABACF18.snbt"
-hash = "9ef3c8943ad998d527c9f83c6e7b7e556f9de2eca2fd064ea64383d742392d9c"
+hash = "271384192cd36df5bd0ae0cdb2d81f561c672b58af069dbd1bdba2e88d1aa5b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dishanhai_ftb.snbt"
-hash = "b348f1d165a94734cececcd57a5e17cb60ca7f7ca9f3689aa68ec4da5ddcec1d"
+hash = "9d50cd92cbabf89d92eec73694e778c3a6d7b21082427ad8840580f5f1dbd058"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gtlel.snbt"
+hash = "565dcbc36d1162d3a5988d59be3bc22621a2ec9115e533f7933733a5c939a4a4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_multiblock_patterns.snbt"
+hash = "85301dd1c915871d3e89dad8ad359ad4965e2be4ee282fee4a831c6200e3bc0b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_reactors.snbt"
+hash = "316e4589f1ae80e62d7472748507de152851948dd54d67c12482f8aae768f30e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_start.snbt"
+hash = "2a232c5e9225732dbd824339ef4429da29a81bac6eb76b71ed370a9920491c83"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_01.snbt"
+hash = "02b1358eb28cbfd971d463364439045c2ea02c8ca24fe5e5cbededbd1f503d86"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_02.snbt"
+hash = "9519a123d1d7670436599f3e2b29618ef4da5eecef1d62441ab66b3cb7327665"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_03.snbt"
+hash = "002f212c502ffdf892433aa64e6ad764843f0789086af729ea10313627170043"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_04.snbt"
+hash = "44c3c9a7a0dcb08ad3d4228f75d180cf67e73a4f05c29e845eb06b1199ebe227"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_05.snbt"
+hash = "78cb306bd753cf9a948029a80730beb3ad8e30c3a394dec1f113fb63f7607542"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_06.snbt"
+hash = "37642177b9129d1210de1d4ff0c71de964e78f21c2480ce33567a013685caed2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_07.snbt"
+hash = "d852de846989eca03334c6bb6dd95a283189d7e8dc0413252d1d8281033dd9b3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_08.snbt"
+hash = "d326d42e627ce6d26a8f5e01b4a36cd207c630dead1a7b6226f2fef73eaaef66"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_09.snbt"
+hash = "2fe595c80f1cf43321df294b334a7099de29625a7540a9a59f46fcdec08bad70"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_10.snbt"
+hash = "8d8728171e47a446d03d37bd106c4fc992d462ea9e2db697aa317bfd0a9d8aed"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_11.snbt"
+hash = "d85180416a501f1a42fdf6413f12b967d26136e22ed58fa5e736ab1215e2c673"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_12.snbt"
+hash = "74a7df7b48a0b9c0bbad625cf1998b08f2234d4e15c2541efc69379194def2e1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_13.snbt"
+hash = "c1e6040d689f096a00cffa8ef08fd20000577e83cd179b7ca70991249235dfd1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_14.snbt"
+hash = "d5c1057e5d2c740f322d3a78fbee85716563f0da03c457590211f774060ebc9a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_15.snbt"
+hash = "f7e459f4d4e69a8f60293e50d3fac7314c4d86aa7c307e2ff984767299beec38"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_voltage_16.snbt"
+hash = "04e631c9c32f71c6890f3d1aa332b7165d9a45c36784a0490f6087f00692f4b5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/hk3_wonders.snbt"
+hash = "c13e141d9e43f812083dbd7f51ea515087204132ca2790699162d39642c0f376"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/stargate.snbt"
+hash = "013a8c75efa931c6220befc6c62285ef07d38bf1d4080be970d5c9ffac284270"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ziyuan.snbt"
-hash = "0f5f9ecaae775c9c7103a452d8907e6dead6df8699532b1e31f854961110af78"
+hash = "52903e0682c574bacd20b5ae24678893dd64f15b753d955e44a91d1f26193b56"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/zpm.snbt"
+hash = "78f17295f0c8b548e191da7dbf1b84848befd0df4094665241f70b21d304fb96"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5663b9afadbde9f2.snbt"
@@ -113,24 +237,740 @@ file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6317.snbt"
 hash = "6990bd69f9480929123e310a5207780718b4e944639a13cb3663a0630c406365"
 
 [[files]]
+file = "config/ftbquests/quests/reward_tables/5a7c1e93d04b6360.snbt"
+hash = "03d02c323fdbd6f690140e034b54a9f3a95e4f3001c609999152a24b3de982fd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/60451ca31f0346d8.snbt"
+hash = "627aa73bb6bd25b0530861f5c2412a4a86a6af9dac8917dd1cdb92e0accd3f48"
+
+[[files]]
 file = "config/ftbquests/quests/reward_tables/7b4e95fd45262e35.snbt"
 hash = "7076dd8930608d39588435833019f858a1d928dec8a3e46de18d00fea21b9102"
 
 [[files]]
+file = "config/gt_shanhai/gt_shanhai-common.toml"
+hash = "6d0ec63fa49e39e8517958634e66139dba76632aee99b821ef3ce059d7126610"
+
+[[files]]
+file = "config/gt_shanhai/recipe/strip_rules.json"
+hash = "6705506e2da41ea9484414ae37d29add34979da64d76cbfc7082e6aff594bc56"
+
+[[files]]
+file = "config/gt_shanhai/shop/currency/currency_rates.json"
+hash = "339f8988caa2f913bf2df0686bfe3366c4f8e3688fcab065bd44dfe13e01b2e6"
+
+[[files]]
+file = "config/gt_shanhai/shop/exchanges.json"
+hash = "521d8038320f4d544291bf87a88d62ebf925b73d5293413c9480cbb8e238f95f"
+
+[[files]]
 file = "config/gt_shanhai/shop/shop.json"
-hash = "02199e8ed8789d16f97ae1885c783cbb60f4cdf021e5faa79db822d7c83dacad"
+hash = "808ff3682ab3473efef4cf3825a43c08b3400bf04e39bd83e83be6cd6db22a49"
 
 [[files]]
 file = "config/gt_shanhai/shop/shop_quest_links.json"
-hash = "c2b0c55b6fb7abd5c28ca244c4b8451560b792364a2555a3a7f061ccd5248953"
+hash = "3be076efa756c95c12327abafe18197fb46e00c11e32f18ddfdaabf35afdec3d"
+
+[[files]]
+file = "config/observable.json"
+hash = "442b6a58addeb378a274dae28ff20510563e69e3c997df5bc113aca0350ce85d"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/ae2-mechanics-index.md"
+hash = "1ebdc23b37b701914bdf7bdd565d8b1170cce50efd931661e5253c3effe13ac9"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/autocrafting.md"
+hash = "d12f224dd18ce3bf0662898268d281873f0792c8a409440f10c0e8d9a3229cc6"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/bytes-and-types.md"
+hash = "a5e5cae7ac74855e2500cc5b7dca293d095ebdaf477456fbeaec6cda3ed6d30b"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/cable-subparts.md"
+hash = "3ddf654ff09836d7c3d03523a7f6e4782c0ea825d0b5f586029157ac8d51edd1"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/certus-growth.md"
+hash = "e11529561d24f7c664156e06ea7649128c42e2b610941ebef5c46ab791571b0e"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/channels.md"
+hash = "36faba31b218abe4146750ae2ca2c3fe8ffed12cc03fadc5215e7b113a33d63d"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/devices.md"
+hash = "f0a7b8497e86fc709c684dd3cce0fb4ab6ade1c5a5e1f71c270780777f3c56cb"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/energy.md"
+hash = "ccaaa9685ed536bd02d8529f76acdfe8b3430453491868331e996e945a439fd8"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/import-export-storage.md"
+hash = "67c9faf520df874677f580f485fed5992756f76e7ec3d688ea8e4a60f0c12eee"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/me-network-connections.md"
+hash = "ca05a44db8d7b273a8c362c9a1220cba224e96e7243f33bfa93b469e2d57359b"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/meteorites.md"
+hash = "3e3038a9e864a5c6fc9a020e43a19747f3228d52008344c4447819412cbd34dd"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/p2p-tunnels.md"
+hash = "70b6536e93dd59a84042ec241a48c4036d7d1e44ed09706dc4e27f314b67e8d6"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/quantum-bridge.md"
+hash = "ddf0b0f7736ebed40aaa85a993ac492684c17fbf7852d568bb11848fcef85136"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/spatial-io.md"
+hash = "e49aa500ea1c7e0f35691c0dc4e0b7e89411acb965bca6bb9a2e427f474d2d49"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/ae2-mechanics/subnetworks.md"
+hash = "8c9088485af7e3dc3c8cc84ef57d546f4a9ab3fe3e1486aca04208251a3396e5"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/assets/assemblies/machine_automation_1.snbt"
+hash = "bb5c94d981605a6bb541b4f3d7dc17ecc4ab262654042f40a8f8596febecbd5c"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/assets/assemblies/machine_automation_2.snbt"
+hash = "8d5e05cd2f16bb641353b5394f92776dbe4876a0a9abf443235d1b4aa0507b6d"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/assets/assemblies/metallurgic_infuser_automation.snbt"
+hash = "28b30e8e2645f55d80cc2e691662a7814493ab81c98b3d9ed819c7d25cb6f623"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/assets/assemblies/provider_misconception_1.snbt"
+hash = "4a52b9f0c7ec5dd419935e3eb7943f98e9ba72a4bd34e2015246ac751cb87c44"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/assets/assemblies/provider_misconception_2.snbt"
+hash = "5f82bf2d966ab433b05221cc6619bb71d883c8809da85050bcc727269ea92141"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/assets/assemblies/provider_misconception_3.snbt"
+hash = "65d98a0e63f011098e3b52e048b157dc465bf28c45fb1c0b0f9d8eb7e1452825"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/assets/assemblies/treelike_network_structure.snbt"
+hash = "7594220e191f025a611b1f15b9e8131f87ec18728718bce1ae2f6d7dbbfaaf9c"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/assets/diagrams/1_type_cell.png"
+hash = "0ee090f4ce8e0d417a467bd9470a783468051f60fd86389044147cc15b0f6dd8"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/assets/diagrams/63_type_cell.png"
+hash = "d1022c38df1fe483e1923fbdf048769d4e44e1beebe23b02ae21dc7043e17f9c"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/assets/diagrams/p2p_quantum_network.png"
+hash = "e4851859ffde3eece002324f42b6f442b7b995d58957a5f4bf2a137bea63bd2e"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/assets/diagrams/processor_flow_diagram.png"
+hash = "76c9b444c4e39c68ea9752208509bb9babc257257e041961eb572a48500582ef"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/advanced-certus-farm.md"
+hash = "93092463b8dc46554ab65731e9260df14118d54f80093d80ae5817c876a849b5"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/amethyst-farm.md"
+hash = "f204af586024692acfad6cefbf17082d1d9823f0ad208f67581ebe562725e074"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/bucket-emptier.md"
+hash = "09a40fb2c75711f101b08e36915617d9f5e355f0abda1a4263e4fdacc22c7ceb"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/bucket-filler.md"
+hash = "041a825c7abf038d471fc4c197b40867bcdf4595aec355c61599ef4afce95345"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/cell-dumper-filler.md"
+hash = "826751ce3c1c3fee5b417fe0de65fb542bf5d64586635f1525e3039ec1ae50cc"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/charger-automation.md"
+hash = "baaf64a5539c7fbb703f16b1b2da04c1c9dfae3e0f71036c95dbc7f6d245641e"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/example-setups-index.md"
+hash = "ffb5048bc20756e3ce5e589d9fffb07b27bbf8414c600c19fe583659a3680409"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/furnace-automation.md"
+hash = "0db0703b26310ceafb7ccf419eb598a66a9b127fa832f6b352efab6f5b472155"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/interface-autostocking.md"
+hash = "2b5de5047e39b4829ac7a17d6c7f09b908f32347332ec806bc33085a8ba6732f"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/level-emitter-autostocking.md"
+hash = "6f53ff035d9845d6054eb31e530deaa9520d227c83370cdc250405e9c525a6c2"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/main-network.md"
+hash = "fa83b309a1f7f69dd673266f8243859db65d76fa329870971718d1d22c3680fc"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/ore-fortuner.md"
+hash = "7401530c1596671aca9b76eb917285b1823b580588e5d87d3d9fce2fa28e9e12"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/pipe-subnet.md"
+hash = "6341b047742a104fadc260a9e5370a9a1ad151e07290f72a8ebb6921604de8b7"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/processor-automation.md"
+hash = "997c64f735c0415294ef4e906036eb3c2a1dfae9622d4267b81d9f1308b76bd0"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/recursive-crafting-setup.md"
+hash = "6b38e24ad1233dba5e7fc02d95a59f32620ecbac6f33a0ababc966bc9170375a"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/regulated-cobble-gen.md"
+hash = "cad3b10a4e951f0bfcea522fcd79b7314d3e2b2533455f6f889525843f0a5eec"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/semiauto-certus-farm.md"
+hash = "de89d9df07ac278d8acf70d1ff171e067366cfd39fab6d877547a0ede75da0d3"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/simple-certus-farm.md"
+hash = "f47cec102cf7e72001fcc27f6c96d3608dc66ec22296b438a152b74898492b78"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/specialized-local-storage.md"
+hash = "e70b9191ac000c8dc8609624b769bc4b11a49880e508a15ae1600eef8d492f2e"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/example-setups/throw-in-water-automation.md"
+hash = "e2e33427dda495c51c128d2d64a3979f9a7e0e86c41328ca8ca8baa1c6617e3b"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/getting-started.md"
+hash = "7f9d6f07590a8306cf0caea43c7079db2fcd453e5f5807a1d101bd56da3c392d"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/index.md"
+hash = "ba8ded7bbb8259b9b02c71c55655c39f76daf22c73e3c19f3e4cf050662a48b5"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/annihilation_plane.md"
+hash = "ef11f1f92e8157ffec77b2482829a718768f7f37109550f3ae495b7d9e2ceef8"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/budding_certus.md"
+hash = "5cd55897c71b401dc31dad297cb89ccc5fdaa4166358871a6ac8c7e1bb9dd7b5"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/cable_anchor.md"
+hash = "cf04fe96af1c240f3127278878ebd2f3cc38057b8ce977abc89bb0f9f777aaee"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/cables.md"
+hash = "ef2a9ce7dc51d414f26f355e904766d5fb209abd9d94b18052614fcfe265a83d"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/cell_workbench.md"
+hash = "1ba0306bd66531dd2a0bde8a174d10d26aad90bde33e66a8e50203a89d73d3c6"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_crystal.md"
+hash = "3c652f12df9acf5b2bf2d3bc15616d894017ecc0e8fbd750785dcb3cdf45368e"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_crystal_charged.md"
+hash = "49a6b1e1b34440b7bacb81605adcd60789471f5640c70bb6b8546692cd338926"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_dust.md"
+hash = "f10e995858e2a6cf50bac51c055e17a0632bd230fa75a3f1af972415eae77f9a"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/charged_staff.md"
+hash = "9ee39d70ed20f06ee4fa1f54ade70a8a05be676a987bd6645105b907e22caefa"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/charger.md"
+hash = "16a8fadd0d8e6ff2a472c443b913619affdea6fe03f0c0e3311c41527bf94ea6"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/chest.md"
+hash = "a98df789e903b2b184f966d0db63010d3e606374267d2c0122b6884734b400a1"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/color_applicator.md"
+hash = "110e875c7d8695f6ec836d6e9a057e43f2f6e2a98028b8665324add1f6d0a2c5"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/condenser.md"
+hash = "0724b38f9b9749860d65f09a5124dcc70db5538867d7d87c6a4e7425ae14d94b"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/controller.md"
+hash = "1555734621b7e8548aacc626a4e81a3285a7187ae0b68e38e1a3cef1f91d03e5"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/crafting_cpu_multiblock.md"
+hash = "d08632fa626bb37d2c8400dd0b9e23fcbf49bd3f5710ee3cb54c4cbda0a8f454"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/crank.md"
+hash = "9751b9090327021b5e512c82cf98459c1df77f457714ad000b62f235d4aa1b94"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/cutting_knives.md"
+hash = "ba0d4b601a23edf40587d4e43b764f884a5dd9ef73da0fa9f8ed84e4e651a5fb"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/decorative_certus.md"
+hash = "aac36a98b635c88da7253288366709026df5d2517ab5916256f4011740525872"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/decorative_fluix.md"
+hash = "eb6bdfddcd2ba6a069281bbef0c873e241a9f45dac7fc7622d0405cad0733459"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/decorative_sky_stone.md"
+hash = "880b660f7f5b7983efc2d4e89cf9979f3f475d19f1e2940d8e57728b98c68b93"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/drive.md"
+hash = "16f7f98a80c000793b0f054f735c3d1277bcd6499809383c479103d094551448"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/ender_dust.md"
+hash = "6e57c00ad6172b78d28d88c5e94d0f1c7a639e1f9251e62fec2a4fa0131b78ce"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/energy_acceptor.md"
+hash = "545c9dd49e419751eb71246344293643cecd423cb5fc637de0162adc0ab2b617"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/energy_cells.md"
+hash = "3cb64172eb3085797eb564be14e68475dc7e4ce530abd0fa5684b76e7706e237"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/entropy_manipulator.md"
+hash = "cf51b84355a9b72562b5c34dd83c19f372242a79d12179404894b1dc36becf12"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/export_bus.md"
+hash = "e2f38cc76eaa0dedfb864b617d4753e77a840263b245c1dc5e3f2b1b62202e24"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/facades.md"
+hash = "132423833b506ef0d42db7760e2c34026e6fe977ee3b9e15a3c6d7d6b92cb133"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/fluix_block.md"
+hash = "2d2d71c4b264b5d498ce8be88f24c65242d55b21d019d26fa10036f2e99af6d7"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/fluix_crystal.md"
+hash = "319790023416a3ac17f9a11122e831aabb50b657a38008bcdcea1dd530098f13"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/fluix_dust.md"
+hash = "9b8a265a7ac43cde17f14a0b5a02cda35de8d5ddb96db9a5747213c17a1db672"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/fluix_pearl.md"
+hash = "876becc287b06ad1e9cfde8c82c5f855ba16875d42203c43d2e407ebc7cec3aa"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/fluix_researcher.md"
+hash = "979ee5f038c87f3a6831ba44ea92bb4e57ba8f54ca9cf156f6ace8084dec7e59"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/fluix_tools.md"
+hash = "a788e589329fed5b505f88e8253fab0002cd832d8e65b5faa3b60353aff073bc"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/fluix_upgrade_smithing_template.md"
+hash = "c51bd06fe31818fcee35fa60755b9b7ab5cf051d28210b5f3ac2a945ae4f6318"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/formation_annihilation_core.md"
+hash = "d0cf5755d0ef08ec63237f31166123cdd37864c4f4721a275542f234cf0d83fb"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/formation_plane.md"
+hash = "3a6018075567a54ca33d181f7b831265de0a02a886f4ed99084047a391051d29"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/growth_accelerator.md"
+hash = "e599f782e696faa924dbecbe9ffcc50d8ca72dc79705cf659094185953056610"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/guide.md"
+hash = "8ca8a9f82e3833a6b0003c5156eb2ea4a59e1ad16adea5d1e67d824d2b1bd8ce"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/illuminated_panels.md"
+hash = "1804a380faf961056a5f83ab43647e8eb1a1ddce3d4283f025d376dba559eaaa"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/import_bus.md"
+hash = "adb2eb8527a9d57c4cf9a4da95c6a4dfce8a9b262e68117e01e7dd8a2156bdb1"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/inscriber.md"
+hash = "6e8508c929efc5eea1fd7eda35c804cc7be2fb6293c9b80400445f7300d59c19"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/interface.md"
+hash = "439d34589a042a62ea36d61fb1f2b9376d2b015d3b6b9ff359e1e9cd1e0ea66c"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/io_port.md"
+hash = "ab8cb479356290151c33c013e8c6b81956f25180a2f6eef9032f90de89b932f5"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/items-blocks-machines-index.md"
+hash = "b45ffcca6c1f879b946f28290a1129770bf01a778117b452b1795c75f2db79fe"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/level_emitter.md"
+hash = "21b54bda62cf7cb2c919225aebbe44ea1f79f9b86e0ee68c4bc3601c10b66a74"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/matter_ball.md"
+hash = "2ed493892def3137b67ce8a7d4ac510cf125a8144557f4f97f1d0f0f91fd4080"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/matter_cannon.md"
+hash = "1e43ab959052026c463c870d8747940af57626bf54d4e8d75a5fbaf66dd1a774"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/memory_card.md"
+hash = "a43e18cbec6ec50f7bb69fd87ab47ec82ff35186f0b272cd7a803d4712299ab4"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/meteorite_compass.md"
+hash = "a8012114740eff42f34f81846afa6089ee6100a5a50afc682736bdf1fd5b9f91"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/molecular_assembler.md"
+hash = "9b57a5bd1defc301a40bd8813f8e5e22bf4f874fadba1914a8288e0cc8241532"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/monitors.md"
+hash = "60e20f0e6ebd5357980b3f292d56669e7a00199254660fc028d6bc6ebfbbd676"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/mysterious_cube.md"
+hash = "af9cf9e9f377de2d3b5f0e80548cde82a95bae34a9a8596ea6b612636d390907"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/network_tool.md"
+hash = "6e63be32fada6ec8f23cd0f5f1dbda405c767e43600e5270d55d860b2d3fc1fb"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/p2p_tunnels.md"
+hash = "7b6a66e5cd256b8ffd838b15be7f3a65ff8b54bdb58720ea8f5a64dc0775ab45"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/paintballs.md"
+hash = "c03056df76260b9bf39c35ea73c9ea51112dcb7868445fe25790ff9e3fa2873e"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/pattern_provider.md"
+hash = "34eb7dff70bf44a3d5047542fd1458f369cb002f676824ce28fb54f7bc897884"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/patterns.md"
+hash = "510873c1ee85b58343663c181bb638161a446ec81cab412237fea80b0a26b0af"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/presses.md"
+hash = "be83ca36d7eb64d8ee2240e88ae323e16177b099b5318981cb7f140400ded95d"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/processors.md"
+hash = "0ee1c45340a505ee38beb914ec42fa77405a90c9f002109677364a2a0ba77d4b"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/quantum_bridge.md"
+hash = "64d2080ec2659d5fad0189bf78dfb884770ba88ac0d3bbdc535139191a2c6605"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/quartz_block.md"
+hash = "c037e5cae93a507873c930371b0f1f3c903123d8c2d25e9a2a405e028bff17b7"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/quartz_fiber.md"
+hash = "0df9a9dc2cd93d9962960ef708df984eaad033b771786dd27d80c3ffbd38fc8b"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/quartz_fixture.md"
+hash = "4fcb794ab4cd3b883394ab7cd67d4cb6ca3d2083cadcd65f90817c0e35edcd46"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/quartz_glass.md"
+hash = "5a7d59fd17eb391f378dc33f6b3004a2fb19b7a94c4deb26764d06c2377bbd5e"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/quartz_tools.md"
+hash = "b650f894c4951acb39dc6ba7b450c1df41aca4897f7d17b3c0a67e929a4e0d12"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/singularities.md"
+hash = "9474023ccccd6c65f5a05190363a3c5aedb988c27e6a710d0ba78b81eabec967"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/sky_dust.md"
+hash = "00a1aea1e3d55d03b8db1f430f682627c63691e038575bcb78d27b979dcf2f38"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/sky_stone.md"
+hash = "714c851a1282943a02467b33f57458e1cc790a5d626de5d9eb4f21b4dfb9b22a"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/sky_stone_tank.md"
+hash = "bf41e133d22a15bf0317bac2c39fc6f191d69ca9198297c6e8ae545484c84538"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/spatial_anchor.md"
+hash = "abbe604a700e9d2ef2094f33cd155e0209418d6283356f0487bffa3b031f176c"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/spatial_cells.md"
+hash = "eec072c1e7fc4fe6e224a7f0929d5c774d1ee12cc36f811402c88b0ed35c3baa"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/spatial_io_port.md"
+hash = "70873cff845fa6a43caf52265eb671e738de32ef7f4d43ed970cb75e45f35364"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/spatial_pylon.md"
+hash = "4cf7637fb896850abbe277bc7506e92edc6d93740c521301a1e3343c45efa211"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/storage_bus.md"
+hash = "b7ef32d42c03f5500efda83028ef5b6677f42786d25a32347bce62851bb02188"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/storage_cells.md"
+hash = "dcd4c7776954a0b2e5b49b45c52b5a1de8510f7059c44d0b8d02c3d2a3b3da79"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/terminals.md"
+hash = "77ba209a604330abb59a88f6f1c16fc61fb24391ff49bfce2bfe80f367295511"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/tiny_tnt.md"
+hash = "722bb13801e73bd82b2624c6ae957493b66cd8e054de183fabe0346c03d1fb17"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/toggle_bus.md"
+hash = "d19076b5def960229a2e198512dd3209166c379fee4148fc83df55d0d8f9d800"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/upgrade_cards.md"
+hash = "84e22939fa4675613a928f183dff19962ac1c4ee678901d6387c5062e5bc4561"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/vibration_chamber.md"
+hash = "ff5db046ac10edb2140d4fbb5261505c5fe5572edaedc64a62789ee1fb4e1587"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/view_cell.md"
+hash = "c966855daf241fd2210e6aa20e192a4cb5a2e6998c81d5737b86acb319845ecd"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/wireless_access_point.md"
+hash = "0e027418e30dcbdc5e68cee59002d758a905201ef2207414d07b402c928a6409"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/wireless_receiver.md"
+hash = "2bfdb03893c3418336dd728e2f0bf1b88beaab3c6e330abf100c39ed4caeecc1"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/wireless_terminals.md"
+hash = "f56c14d97752d31936fec69e15846cfccc9e1936b0bc87f46c11ba2b9d139eba"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/items-blocks-machines/wrench.md"
+hash = "2cbf0ad10617445b753e61a1d0a005c6bdd545e0b27a4b680b1e8284c9c79923"
+
+[[files]]
+file = "kubejs/assets/ae2/ae2guide/tips-and-tricks.md"
+hash = "c485afb0d1b8145aec29bdf01d4f26d59e85bdd9b3450d78b84a4790ce7b677d"
+
+[[files]]
+file = "kubejs/assets/gtl_enhancedcore/lang/en_us.json"
+hash = "e662d5fd6061f153ff00058da5f26d069cac67adc551e0f3a260f7f2c21f900f"
+
+[[files]]
+file = "kubejs/assets/gtl_enhancedcore/models/item/fusion_compressed_core_luv.json"
+hash = "72ffa96c1f8f993ed6c0407a620dd8d01ecc5076411234389440f32fdf84b7a6"
+
+[[files]]
+file = "kubejs/assets/gtl_enhancedcore/models/item/fusion_compressed_core_uev.json"
+hash = "fa92a8c3d2f30c24033ff7fea102fd559499d712c07cd970d7cd4450a91adedc"
+
+[[files]]
+file = "kubejs/assets/gtl_enhancedcore/models/item/fusion_compressed_core_uhv.json"
+hash = "fec43beffbcbd214b61fe27409abe6d0084ab73a278b68706d3262e6bf52ff6b"
+
+[[files]]
+file = "kubejs/assets/gtl_enhancedcore/models/item/fusion_compressed_core_uv.json"
+hash = "ae9222bfbf091ffa7d1c96d4e9733a7591b4a447603df6f2d96f2c63a379031e"
+
+[[files]]
+file = "kubejs/assets/gtl_enhancedcore/models/item/fusion_compressed_core_zpm.json"
+hash = "e25eca3c957226d3c1970ee0ab3eb4948b320ed6f4b6a1bb9910bf51f9ed2b59"
+
+[[files]]
+file = "kubejs/assets/gtl_enhancedcore/models/item/fusion_ordinary_core_luv.json"
+hash = "5ec77592b171b086fe52b3dc542fec85ca9e30d9ef126cf85331e2b71b1f9d62"
+
+[[files]]
+file = "kubejs/assets/gtl_enhancedcore/models/item/fusion_ordinary_core_uev.json"
+hash = "24415398787a6baa3e47bb78a781e8051a0dc7b9606fd2b09830dbdca7a8b0a7"
+
+[[files]]
+file = "kubejs/assets/gtl_enhancedcore/models/item/fusion_ordinary_core_uhv.json"
+hash = "083ffd6f6d29d29864befc9e69ad5162641773d58c82fb98d602b5cc45250ef6"
+
+[[files]]
+file = "kubejs/assets/gtl_enhancedcore/models/item/fusion_ordinary_core_uv.json"
+hash = "eed247aa68c7f6caf8e6d4a83ff7f687457e4d84bd9622e2954a5f1ede0f1f87"
+
+[[files]]
+file = "kubejs/assets/gtl_enhancedcore/models/item/fusion_ordinary_core_zpm.json"
+hash = "79a5bc3bc95059b0cdd808d6aacd48317943fc619311327569f67a9f22a5177f"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/clear_sky.png"
+hash = "176d6cef1a2ebc2e5de00c8284312210d97fd036d7200e88e109a289e72539eb"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/eternal_midnight.png"
+hash = "f9c3267b8b90a092ab4ae6c29805cc8c23af06533701c43d57ceccee5b0f3e6b"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/eternal_noon.png"
+hash = "0b4b0702d9b9c9be1ea36f8d101600c318e5e245cafe176a0c0b09edc0377347"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_compressed_core_luv.png"
+hash = "83309c3e8f5a6e043a2283f5aa0891d4da33df6559e2d2cfb8eeab1ff49415c7"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_compressed_core_uev.png"
+hash = "3f3be61ee9dc6f4f385153564bce99e79fdee9f51af7afd9096667cabf1e6f28"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_compressed_core_uhv.png"
+hash = "c9175685cf4d6c732680888e739d2bfc731bd5479b406c2d5b72a3377f6425f6"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_compressed_core_uv.png"
+hash = "c5d51291cf3563b7bcbb459c8f5d93d2d9bb9162421a0fcf7f595e0f2ccdd866"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_compressed_core_zpm.png"
+hash = "71967505d9e4a404da28263552c72c901d5a6d97ea498aedd7aa022d340c91c3"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_ordinary_core_luv.png"
+hash = "302acfffcb79f770b18e0c93b6038c837373befa7c8d20a316eb3299b740c9a1"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_ordinary_core_uev.png"
+hash = "46da0d7304bb7a0c289345cd25d967c3aeee94eea75c209e94dc7c338f7317f4"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_ordinary_core_uhv.png"
+hash = "722fbce81cae7c96bf7af30dc1b9c2827c71e75ce35294c88e5030010eac1c2f"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_ordinary_core_uv.png"
+hash = "943f1c12c8c97578ac19b38540c01f3feca311dc338110b7e8b5c214fc2ad691"
+
+[[files]]
+file = "kubejs/assets/gtl_ultimate/textures/item/fusion/fusion_ordinary_core_zpm.png"
+hash = "4851f8f6bf5153423765dc87fa7383a79e71c7f152ddd41859ccaf9b877eb3ce"
+
+[[files]]
+file = "kubejs/assets/hk3gtl/lang/en_us.json"
+hash = "d1d5a83c36fd7a9abf9c64b06fb35203f8176aa49f5dc9420ced2d6867dbc5ab"
+
+[[files]]
+file = "kubejs/client_scripts/zz_ultimate_tooltips.js"
+hash = "5fbf1866683595709797a8e50a00f963bb60b73df57af6fa52a59478c138e3aa"
+
+[[files]]
+file = "kubejs/client_scripts/zz_ultimate_v4.js"
+hash = "ce2c1988f0fe483c99574877c3287eb83cafc08f2578a0733d0e96e3678f39d9"
+
+[[files]]
+file = "kubejs/config/client.properties"
+hash = "eebc0e868e74703383748f77fe75858f75e1c150f9d79571976aeb425bd09475"
+
+[[files]]
+file = "kubejs/config/english_texts.json"
+hash = "897a8ec4356586a44017e31b73b0bea47c5f4d23977594c52f89f19751469c02"
 
 [[files]]
 file = "kubejs/config/infinity_cells_shop.json"
 hash = "35e8a579ac91ff56097133b38ec340213ccd6269fd9431a912acc41712a76fa6"
 
 [[files]]
+file = "kubejs/data/gtl_ultimate/recipes/advanced_pattern_box.json"
+hash = "2dd72615cf9982e672ed495525b1b89b9afb4b0524db0da0027a480209de1588"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/aetherophasic_conduit.json"
+hash = "778b63a11e538ec114c4184454f1d96d976bf76b3cbbb386ac4465fed63bc8e7"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/aetherophasic_engine.json"
+hash = "6679fd714b1ea435055073833a0a18db2212a933948941453b8c6928601e226f"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/me_stellar_stock_part_machine.json"
+hash = "525672ea8e2c5edd7b5b73ad55d9626c05e66cb398fb56d7b6ad456d0e170df0"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/pattern_buffer_toolkit.json"
+hash = "b110eaa92faa054210d92d40c43164c72decec4eee584ba4877e362be275eefd"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/primordial_molecular_assembler_module.json"
+hash = "eda1e1fdcd0e06152b89c1656107e3ae3c7f0f50f0d6414b699220bec4124e19"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/primordial_universe_simulation_core.json"
+hash = "0bce516db378374d05dd6e0a3effbfdb26bccdab865270289589552ca1b9e28e"
+
+[[files]]
 file = "kubejs/data/gtl_ultimate/recipes/shanhai_wallet.json"
 hash = "27d6edc58ddac201f03ea4c6c6f6edd775add9a54cdaa4885c0366ef0687f7eb"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/spacetime_tiny_fluid_pipe.json"
+hash = "093476546ef425d07a360d5cf0aded64a53acca654bd546689e43f597eff6619"
+
+[[files]]
+file = "kubejs/data/gtl_ultimate/recipes/star_matter_from_aetherophase.json"
+hash = "56d0e5ecaede939f908cf733adbb5279b1cd600a58b686b4676f93b75bb19466"
 
 [[files]]
 file = "kubejs/data/gtl_ultimate/recipes/tier_2_rocket.json"
@@ -157,17 +997,73 @@ file = "kubejs/data/gtl_ultimate/recipes/tier_7_rocket.json"
 hash = "efe3c67ce3f6da4a9ce6eb04d3683cc3907e0c5a9390d5593dd5c8d3f0605275"
 
 [[files]]
+file = "kubejs/data/sda_uuid_store/1816ce90-4c81-4165-82ed-6d4ec657bfe8.json"
+hash = "62a064fb90b7f3c5fda084199724636facd135a18ba971d2ef3f12284b654392"
+
+[[files]]
 file = "kubejs/data/sda_uuid_store/20f9f7b0-abc8-4475-8493-76943a1614c6.json"
 hash = "f237481d1374c59b6c54d8fb83cd1d96d8de61628d262a5b1d9f8e467c0c692d"
+
+[[files]]
+file = "kubejs/server_scripts/enhanced_ore_pack.js"
+hash = "ff8c7dcf76c61590abe6688eef0c73d0ba3f5b14081a99d4b49109ee679b7e41"
+
+[[files]]
+file = "kubejs/server_scripts/z_shanhai_4_recipe_library.js"
+hash = "8e50b775f4ed0309309a8d41df6985ca6238cfad0d26abad88ac5c1daa7e87a2"
+
+[[files]]
+file = "kubejs/server_scripts/zz_ultimate_aetherophase.js"
+hash = "33cf5843a55ed9f4c323d78b06375cd18bfefcb2f285d877c031685c1b48e5dc"
+
+[[files]]
+file = "kubejs/server_scripts/zz_ultimate_asteria.js"
+hash = "86067260c086bb1851f2ab577b658a1af258f3aea190ac02c824c4e9dc0baa6e"
+
+[[files]]
+file = "kubejs/server_scripts/zz_ultimate_hk3_quests.js"
+hash = "6b7781f04f0758c283eeec56067ba8b615fb75ae63897113aa969b6ebb84a002"
+
+[[files]]
+file = "kubejs/server_scripts/zz_ultimate_platform.js"
+hash = "cad66069a62d4af512bce8ec7f5f3d7a014b90ff7bf7ac96404c2a96a232615e"
 
 [[files]]
 file = "kubejs/server_scripts/zz_ultimate_playtime.js"
 hash = "5ee2b3f742159b7f9b1f00dddf64d1a50f535a404a60a938081cf79f6a8bd11f"
 
 [[files]]
+file = "kubejs/server_scripts/zz_ultimate_sky.js"
+hash = "f9cee160cad3ffeb53151db5b5b93bb8894c0d2a5dbf67fb0b6131efd61432f6"
+
+[[files]]
+file = "kubejs/server_scripts/zz_ultimate_storm.js"
+hash = "56ae47f677b1cd06310a3abc2261393764ffa5045a85ece8091451da8e5e43c1"
+
+[[files]]
+file = "kubejs/server_scripts/zz_ultimate_twins.js"
+hash = "c4828710cfc2aef20075d74a90cb217964419bcb83d783fec91ba7c5a997f775"
+
+[[files]]
 file = "kubejs/server_scripts/zz_ultimate_v4.js"
-hash = "27af7f96ae8ce1a4456b50ba35720511328fdb4b6975ad8911ee4e47be5ecac2"
+hash = "ff64388b479e92be8fe5afa3344119834ed9d8dbf383d9362968d3e0088eee31"
+
+[[files]]
+file = "kubejs/startup_scripts/zz_ultimate_items.js"
+hash = "ac816d69a370145fb5a5c4572e04a7bbbc4c8a10e887f936f99f2a1e5f27db13"
+
+[[files]]
+file = "mods/gtl-english-1.0.1.jar"
+hash = "7dd5e0c99cff88d614fd7aee27d43f1f05f5452fe2785bd6e7db959aae07e7e5"
 
 [[files]]
 file = "mods/gtl-ultimate-fixes-1.3.0.jar"
-hash = "16796ac9e078b9f43df13f1f321dbdbf2d0554a6033139cab40e029538ec2b1e"
+hash = "56254db5ca380036a208d12479c74a6283e7c58b51c61c7e5425f5891f100ab2"
+
+[[files]]
+file = "mods/observable-4.4.2.jar"
+hash = "009958985786081dad4007f8b4a5899b7aa82951b194d81ec48076d68950a4e8"
+
+[[files]]
+file = "mods/spark-1.10.53-forge.jar"
+hash = "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed"

@@ -1,0 +1,1348 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_03"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_hrv"
+	id: "4B5ACE4E99B04D5C"
+	images: [
+		{
+			height: 13.10d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 33.93d
+			x: 13.00d
+			y: -0.20d
+		}
+		{
+			height: 1.61d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 13.00d
+			y: -6.60d
+		}
+		{
+			height: 8.19d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.59d
+			x: 33.00d
+			y: 0.10d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 33.00d
+			y: -4.20d
+		}
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 41.50d
+			y: 0.00d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 41.50d
+			y: -3.40d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 11.23d
+			x: 3.30d
+			y: 9.20d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 3.30d
+			y: 7.00d
+		}
+	]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4B517B796028B0E3"]
+			description: [
+				"In this chapter you coat the nano swarms, then use them to make real Soulium ingots. Soulium and the new lattice make the HRV Machine Casing."
+				"§6Casings to prepare:§r 5,907 HDV, 500 HCV and 34 CIV Machine Casings for three machines. The quest Initial HDV Casing Recipe shows how to make them with MAX power."
+				"The coating, casting and annealing machines also use HW."
+				""
+				"§8Needs quests of other chapters: HCV Machine Casing (HCV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_hcv"
+			id: "4B51EEA9FC0829EF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Soulium polymerization, annealing, and precision machining"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B54BBF74370B91C"
+					item: "hk3gtl:voltage_machine_casing_hcv"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:coated_nano_swarm"
+					id: "4B553E01794C87A6"
+					tags: ["hk3gtl_quest_hrv_start"]
+					title: "Complete Honkai-Resistant Cladding Research"
+					type: "custom"
+				}
+			]
+			title: "From HCV to HRV"
+			x: 0.00d
+			y: -4.00d
+		}
+		{
+			dependencies: [
+				"4B51EEA9FC0829EF"
+			]
+			description: [
+				"§bCeramic Drilled Interposer§r: Laser Engraver · HBV Power"
+				"Stays in the machine: Circuit Lithography Mask."
+				"§bCeramic Feedthrough Array§r: Chemical Bath · HBV Power"
+				"Also gives: Spent Honkai Interface Carrier, Spent Circuit Growth Medium."
+			]
+			icon: "hk3gtl:ceramic_feedthrough_array"
+			id: "4B5DA21B24CF30E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D0AA08E3BA1F7"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Pass the line through the isolation layer"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5961F6D5E2C36A"
+					item: "hk3gtl:ceramic_drilled_interposer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5176191F95E7A9"
+					item: "hk3gtl:ceramic_feedthrough_array"
+					type: "item"
+				}
+			]
+			title: "Ceramic Feedthrough Array"
+			x: 2.60d
+			y: -4.00d
+		}
+		{
+			dependencies: [
+				"4B5DA21B24CF30E1"
+			]
+			description: [
+				"Made in: Precision Assembler · HBV Power"
+				"Used for: Soulium Lattice Processor Assembly, Rhythmic Coupling Processor, Electric Pump (HCV), Sensor (HCV) and 20 more."
+			]
+			icon: "hk3gtl:microchannel_circuit_cold_plate"
+			id: "4B5E6A657C280B07"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Connect cooling to high-energy circuits"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B536E106493761C"
+					item: "hk3gtl:microchannel_circuit_cold_plate"
+					type: "item"
+				}
+			]
+			title: "Microchannel Circuit Cold Plate"
+			x: 30.40d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5DA21B24CF30E1"
+			]
+			description: [
+				"Made in: Suprachronal Assembly Line · HBV Power"
+				"Used for: Soulium Lattice Processor Assembly, Rhythmic Coupling Processor, Robot Arm (HCV), Sensor (HCV) and 19 more."
+			]
+			icon: "hk3gtl:constraint_compensated_clock_module"
+			id: "4B5ECB02D25F251F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Align the timing of each work domain"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "4B506E2896E47D3E"
+					item: "hk3gtl:constraint_compensated_clock_module"
+					type: "item"
+				}
+			]
+			title: "Constraint Compensated Clock Module"
+			x: 5.20d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B51EEA9FC0829EF"
+				"4B54033589D40821"
+			]
+			description: [
+				"Made in: Precision Assembler · HBV Power"
+				"Also gives: Spent Honkai Interface Carrier."
+				"Used for: Electric Motor (HCV), Electric Piston (HCV), Conveyor Module (HCV), Robot Arm (HCV) and 9 more."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · HBV (HCV)"
+			]
+			icon: "hk3gtl:ceramic_magnetic_bearing"
+			id: "4B52CFD71DFDD8B7"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Provide solid support for moving parts"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B56AF3A63A6F874"
+					item: "hk3gtl:ceramic_magnetic_bearing"
+					type: "item"
+				}
+			]
+			title: "Ceramic Magnetic Bearing"
+			x: 2.60d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B51EEA9FC0829EF"
+			]
+			description: [
+				"Made in: Forming Press · HBV Power"
+				"Used for: Electric Piston (HCV), Electric Pump (HCV), Conveyor Module (HCV), Pulsation Buffer Valve Group and 7 more."
+			]
+			icon: "hk3gtl:ceramic_bellows_seal"
+			id: "4B598D3600DC6623"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Seal the fluid path and moving boundary together"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5704290F9D88F1"
+					item: "hk3gtl:ceramic_bellows_seal"
+					type: "item"
+				}
+			]
+			title: "Ceramic Bellows Seal"
+			x: 2.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5ECB02D25F251F"
+				"4B5E6A657C280B07"
+				"4B54033589D40821"
+			]
+			description: [
+				"§bSoulium Lattice Processor Assembly§r: Suprachronal Assembly Line · HBV Power"
+				"Used for: Reactor Stabilizer, Resonance Texture Seed, Honkai Fuel Rod Encapsulation Array, Small Honkai Reactor, Resonance Oriented Lattice Process Intermediate 3 and 13 more."
+				"§bRhythmic Coupling Processor§r: Suprachronal Assembly Line · HBV Power"
+				"Used for: Rhythmic Coupling Processor Assembly."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · HBV (HCV)"
+			]
+			icon: "hk3gtl:rhythmic_coupling_processor"
+			id: "4B59FADA795D826B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D80693CF235D8"
+					item: "hk3gtl:hcv_assembly"
+					type: "item"
+				}
+				{
+					id: "5A7D6288A3FE165D"
+					item: "hk3gtl:rhythmic_coupling_processor"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "Two circuits, made with HBV power"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5022BF903893CC"
+					item: "hk3gtl:hcv_assembly"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5C6EA681D62F5A"
+					item: "hk3gtl:rhythmic_coupling_processor"
+					type: "item"
+				}
+			]
+			title: "Circuits · HRV"
+			x: 40.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B59FADA795D826B"
+				"4B52CFD71DFDD8B7"
+				"4B598D3600DC6623"
+				"4B572F33396E5162"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (HCV)§r: Suprachronal Assembly Line · HBV Power"
+				"Used for: Electric Motor (HRV), Conveyor Module (HCV), Electric Pump (HCV), Electric Piston (HCV), Robot Arm (HCV)."
+				"§bElectric Piston (HCV)§r: Suprachronal Assembly Line · HBV Power"
+				"Used for: Electric Piston (HRV), Robot Arm (HCV)."
+				"§bElectric Pump (HCV)§r: Suprachronal Assembly Line · HBV Power"
+				"Used for: Honkai Fuel Rod Encapsulation Array, Small Honkai Reactor, Electric Pump (HRV)."
+				"§bConveyor Module (HCV)§r: Suprachronal Assembly Line · HBV Power"
+				"Used for: Conveyor Module (HRV)."
+				"§bRobot Arm (HCV)§r: Suprachronal Assembly Line · HBV Power"
+				"Used for: Honkai Fuel Rod Encapsulation Array, Robot Arm (HRV)."
+				""
+				"§8Needs quests of other chapters: The five parts · HBV (HCV)"
+			]
+			icon: "hk3gtl:robot_arm_hcv"
+			id: "4B57DD0F01E336D7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DDD93A36A20D2"
+					item: "hk3gtl:electric_motor_hcv"
+					type: "item"
+				}
+				{
+					id: "5A7D7CEC2A83B48D"
+					item: "hk3gtl:electric_piston_hcv"
+					type: "item"
+				}
+				{
+					id: "5A7D21DF4DD38872"
+					item: "hk3gtl:electric_pump_hcv"
+					type: "item"
+				}
+				{
+					id: "5A7DBB1DC05028E9"
+					item: "hk3gtl:conveyor_module_hcv"
+					type: "item"
+				}
+				{
+					id: "5A7D076852AB7320"
+					item: "hk3gtl:robot_arm_hcv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5E29CF7AD53EE1"
+					item: "hk3gtl:electric_motor_hcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B573DCB436B6A60"
+					item: "hk3gtl:electric_piston_hcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B53B7AE64005EBB"
+					item: "hk3gtl:electric_pump_hcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5C12EFE98B707D"
+					item: "hk3gtl:conveyor_module_hcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B52D1E5F9CA1460"
+					item: "hk3gtl:robot_arm_hcv"
+					type: "item"
+				}
+			]
+			title: "The five parts · HCV"
+			x: 42.60d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B59FADA795D826B"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (HCV)§r: Suprachronal Assembly Line · HBV Power"
+				"Used for: Reactor Stabilizer, Rhythmic Coupling Supercomputer, HIP Pressure Reference Fixture, Honkai Fuel Rod Encapsulation Array, Small Honkai Reactor and 4 more."
+				"§bEmitter (HCV)§r: Suprachronal Assembly Line · HBV Power"
+				"Used for: Rhythmic Coupling Supercomputer, Emitter (HRV), Rhythmic Coupling Processor Assembly, Field Generator (HCV)."
+				"§bField Generator (HCV)§r: Suprachronal Assembly Line · HBV Power"
+				"Used for: Reactor Stabilizer, Rhythmic Coupling Supercomputer, Field Generator (HRV), Rhythmic Coupling Processor Assembly."
+			]
+			icon: "hk3gtl:field_generator_hcv"
+			id: "4B523DAF3EE00C05"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D2C9A7F76A39B"
+					item: "hk3gtl:sensor_hcv"
+					type: "item"
+				}
+				{
+					id: "5A7D3480FDE9D150"
+					item: "hk3gtl:emitter_hcv"
+					type: "item"
+				}
+				{
+					id: "5A7DA325EBD0C3EB"
+					item: "hk3gtl:field_generator_hcv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5152F0AD3EEEAE"
+					item: "hk3gtl:sensor_hcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B558E94C872503D"
+					item: "hk3gtl:emitter_hcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5E05080AD54A36"
+					item: "hk3gtl:field_generator_hcv"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · HCV"
+			x: 42.60d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B51EEA9FC0829EF"
+			]
+			description: [
+				"Put in: 1 Controlled Nano Swarm and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"Then finish the topic in the Research Institute. It unlocks a second recipe for the Honkai Adapted Circuit Substrate, in the nano machine. The Multilayer Circuit Etching research of the QSV chapter needs a batch of it."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:honkai_adapted_circuit_substrate"
+			id: "4B52023452A874DC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Honkai Sample Spectrum Analysis Array · Programmed Circuit #19 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_adapted_circuit_substrate"
+					id: "4B521DE153D126EE"
+					tags: ["hk3gtl_quest_rn_cbs"]
+					title: "Complete Adapted Substrate Nano-Growth Research"
+					type: "custom"
+				}
+			]
+			title: "Adapted Substrate Nano-Growth Research"
+			x: 0.00d
+			y: 9.20d
+		}
+		{
+			dependencies: [
+				"4B52023452A874DC"
+			]
+			description: [
+				"Made in: Nano Self-Organization Programming Chamber · Programmed Circuit 2 · HCV Power"
+				"Also gives: Spent Circuit Growth Medium. Stays in the machine: Controlled Nano Swarm, Soulium Lattice Processor. Uses 32 HW/t."
+				"The same substrate as before, grown by a nano swarm. Make one batch this way: a research of the QSV chapter asks for it."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:honkai_adapted_circuit_substrate"
+			id: "4B5DFFE8E43A3568"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Uses HW from your account"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B58FD1FA7AC60B8"
+					item: "hk3gtl:honkai_adapted_circuit_substrate"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_hrv_substrate_growth"]
+					type: "item"
+				}
+			]
+			title: "Nanotemplate Directional Growth Substrate"
+			x: 2.20d
+			y: 9.20d
+		}
+		{
+			dependencies: [
+				"4B5DA21B24CF30E1"
+			]
+			description: [
+				"Run 4 calibration batches in the Precision Detector Calibration Bench with Programmed Circuit 1 (not consumed): this detector uses up 4 calibration reports."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:liquid_honkai_detector"
+			id: "4B57DC4F6BB9CE55"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "First finish the research Detector Calibration"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B58CED555EA9F9A"
+					item: "hk3gtl:liquid_honkai_detector"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:liquid_honkai_detector"
+					id: "4B5B7C947B5E5CF8"
+					tags: ["hk3gtl_quest_hrv_detector"]
+					title: "Complete Detector Calibration Research"
+					type: "custom"
+				}
+			]
+			title: "Liquid Honkai Detector"
+			x: 4.40d
+			y: 9.20d
+		}
+		{
+			dependencies: [
+				"4B51EEA9FC0829EF"
+				"4B5B003300000001"
+			]
+			description: [
+				"Made in: Suprachronal Assembly Line · HCV Power"
+				"The structure needs 1,928 HDV Machine Casings. First assemble HRV casings using Programmed Circuit 1, then switch to Circuit 2: 2 HRV casings plus supporting materials make 1 HDV casing."
+				"After the array is formed, apply the coating to the controlled nano swarm."
+			]
+			icon: "hk3gtl:i13_honkai_resistant_coating_array"
+			id: "4B5F6190B5873F19"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DE66BFA394AF3"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "First build the Honkai-Resistant Coating Array"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B51D586FE4D80F4"
+					item: "hk3gtl:i13_honkai_resistant_coating_array"
+					type: "item"
+				}
+			]
+			title: "Honkai-Resistant Coating Array"
+			x: 2.60d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B51EEA9FC0829EF"
+			]
+			description: [
+				"§bNano-Barrier Ceramic Dispersion§r: Connect fresh dispersion first"
+				"Prepare the dispersion liquid in the Soulium Precursor Preparation Vessel for resistant coatings and later resonant precursors. Start the first batch straight from fresh materials."
+				"§bFresh Honkai-Resistant Coating§r: Independent supply of covered wire"
+				"Mix the ceramic dispersion with the remaining film-forming materials to create the coating. Collect the spent coating separately for later regeneration."
+			]
+			icon: "hk3gtl:coated_nano_swarm"
+			id: "4B5E921AB4D9FB4C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Independent supply of covered wire"
+			tasks: [
+				{
+					icon: "hk3gtl:nano_ceramic"
+					id: "4B57415AF5D1FC85"
+					tags: ["hk3gtl_quest_hrv_dispersion"]
+					title: "Complete one batch: Nano-Barrier Ceramic Dispersion"
+					type: "custom"
+				}
+				{
+					icon: "hk3gtl:coated_nano_swarm"
+					id: "4B53C191EA06BF30"
+					tags: ["hk3gtl_quest_hrv_coating"]
+					title: "Complete one batch: Fresh Honkai-Resistant Coating"
+					type: "custom"
+				}
+			]
+			title: "Fresh Honkai-Resistant Coating"
+			x: 2.60d
+			y: 4.00d
+		}
+		{
+			dependencies: [
+				"4B5F6190B5873F19"
+				"4B5E921AB4D9FB4C"
+			]
+			description: [
+				"§bCoated Nano Swarm§r: Honkai-Resistant Coating Array · Programmed Circuit 1 · HCV Power"
+				"Also gives: Spent Resistant Coating, Spent Honkai Interface Carrier. Uses 64 HW/t."
+				"§bResearch Soulium Polymer Die-Casting§r: Honkai Sample Spectrum Analysis Array · Programmed Circuit 20."
+				"Put in: 1 Coated Nano Swarm, 8 Paper and 32 Graphene Foil. Also leave 1 Honkai Reference Sample in the machine. Only the Paper and Graphene Foil are used up."
+				"It unlocks the Soulium Polymerization Die Caster."
+			]
+			icon: "hk3gtl:soulium_proto_mass"
+			id: "4B5D35B3254D971A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Honkai Sample Spectrum Analysis Array · Programmed Circuit 20 (not consumed)"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5E9B5E3CAB2D65"
+					item: "hk3gtl:coated_nano_swarm"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:soulium_proto_mass"
+					id: "4B5889300E76E375"
+					tags: ["hk3gtl_quest_rn_spc"]
+					title: "Complete Soulium Polymer Die-Casting Research"
+					type: "custom"
+				}
+			]
+			title: "Soulium Polymer Die-Casting Research"
+			x: 5.20d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5D35B3254D971A"
+			]
+			description: [
+				"Made in: Suprachronal Assembly Line · HCV Power"
+				"The controller uses HCV Casings, but the structure needs 500 HCV and §b34 CIV Machine Casings§r. A MAX Assembler can already make them: put 2 HDV Casings and the other parts in, with Programmed Circuit 3."
+				"§6This is a big step.§r The 34 CIV Casings take 68 HDV, 136 HRV and 272 HBV Casings, and about 15,000 Abyss Impregnated Soulium Plates. Automate the plates first."
+				"You can prepare the machine, the molds and the grain-boundary particles at the same time."
+			]
+			icon: "hk3gtl:soulium_polymerization_die_caster"
+			id: "4B50B01F95E6AD33"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D6533A46864D5"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Build a Soulium Polymerization Die Caster for the first batch of rough blanks"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B589C3C51E0D973"
+					item: "hk3gtl:soulium_polymerization_die_caster"
+					type: "item"
+				}
+			]
+			title: "Soulium Polymerization Die Caster"
+			x: 7.80d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5D35B3254D971A"
+			]
+			description: [
+				"Made in: Soulium Precursor Preparation Vessel · HCV Power"
+				"Also gives: Spent Soulium Solvent."
+				"Used for: Resonance Growth Solution, Resonance Oriented Lattice Process Intermediate 1, Soulium Proto Mass, Ultradense Loadbearing Soulium Process Intermediate 2 and 9 more."
+			]
+			icon: "hk3gtl:soulium_grain_boundary_inoculant"
+			id: "4B56BB6F4C8B7001"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Preparation of grain boundary components from fresh raw materials"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B56C42F51D02883"
+					item: "hk3gtl:soulium_grain_boundary_inoculant"
+					type: "item"
+				}
+			]
+			title: "Soulium Grain Boundary Inoculant"
+			x: 7.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B50B01F95E6AD33"
+				"4B56BB6F4C8B7001"
+			]
+			description: [
+				"Made in: Soulium Polymerization Die Caster · circuit in JEI · HCV Power"
+				"Uses 96 HW/t."
+				"It takes Coated Nano Swarms and Soulium Grain Boundary Inoculant, and gives the first raw Soulium."
+			]
+			icon: "hk3gtl:soulium_proto_mass"
+			id: "4B514F6965902A9B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Uses HW from your account"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5DC8770536C79A"
+					item: "hk3gtl:soulium_proto_mass"
+					type: "item"
+				}
+			]
+			title: "Controlled Soulium Polymer Die-Casting"
+			x: 10.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B514F6965902A9B"
+			]
+			description: [
+				"§b1. The research Soulium Reconstruction Annealing§r: Honkai Sample Spectrum Analysis Array · Programmed Circuit 20."
+				"Put in: 1 Soulium Proto Mass, 8 Paper and 32 Graphene Foil. Also leave 1 Honkai Reference Sample in the machine. Only the Paper and Graphene Foil are used up."
+				"§b2. The machine§r: Suprachronal Assembly Line · HCV Power. Connect stabilization medium, coolant and gas."
+				"It heats the raw Soulium again to make it stable."
+			]
+			icon: "hk3gtl:soulium_reconstruction_annealing_furnace"
+			id: "4B5D30E1AA5674F6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D0465FED9F030"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Connect the Soulium Reconstruction Annealing Furnace to the rough blank output"
+			tasks: [
+				{
+					icon: "hk3gtl:stabilized_soulium_proto_mass"
+					id: "4B541C230419FAD8"
+					tags: ["hk3gtl_quest_rn_sra"]
+					title: "Complete Soulium Reconstruction Annealing Research"
+					type: "custom"
+				}
+				{
+					consume_items: false
+					id: "4B5B285FD26E52EA"
+					item: "hk3gtl:soulium_reconstruction_annealing_furnace"
+					type: "item"
+				}
+			]
+			title: "Soulium Reconstruction Annealing Furnace"
+			x: 13.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5D30E1AA5674F6"
+			]
+			description: [
+				"§bStabilized Soulium Proto Mass§r: Soulium Reconstruction Annealing Furnace · Programmed Circuit 1 · HCV Power"
+				"Also gives: Spent Honkai Stabilization Medium, Hot Honkai Coolant. Uses 96 HW/t."
+				"§bResearch Soulium Precision Machining§r: Honkai Sample Spectrum Analysis Array · Programmed Circuit 20."
+				"Put in: 1 Stabilized Soulium Proto Mass, 8 Paper and 32 Graphene Foil. Also leave 1 Honkai Reference Sample in the machine. Only the Paper and Graphene Foil are used up."
+				"It unlocks the Soulium Precision Processing Center, the most used machine of HK3."
+			]
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B560A45C8B1AB68"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Honkai Sample Spectrum Analysis Array · Programmed Circuit 20 (not consumed)"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B55402732E49C27"
+					item: "hk3gtl:stabilized_soulium_proto_mass"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:soulium_data_substrate"
+					id: "4B58E80CB999F893"
+					tags: ["hk3gtl_quest_rn_spm"]
+					title: "Complete Soulium Precision Machining Research"
+					type: "custom"
+				}
+			]
+			title: "Soulium Precision Machining Research"
+			x: 15.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B560A45C8B1AB68"
+				"4B5B003300000001"
+			]
+			description: [
+				"Made in: Suprachronal Assembly Line · HCV Power"
+				"The controller uses HCV and MAX materials. The structure needs 3,979 HDV Machine Casings: use the initial HDV recipe."
+			]
+			icon: "hk3gtl:soulium_precision_processing_center"
+			id: "4B500587A0E150CD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D228B63D91ED6"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "The Soulium Precision Processing Center is built from existing materials"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5B4F75A20CA6A8"
+					item: "hk3gtl:soulium_precision_processing_center"
+					type: "item"
+				}
+			]
+			title: "Soulium Precision Processing Center"
+			x: 18.20d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B500587A0E150CD"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · HCV Power"
+				"Also gives: Soulium Swarf, Hot Honkai Coolant."
+				"§bFaster way:§r with HRV power, the Processing Center does the annealing and the cutting in one step."
+			]
+			icon: "hk3gtl:soulium_ingot"
+			id: "4B5748036139BD2F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "First batch of official Soulium ingots"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B51733C6F3A9981"
+					item: "hk3gtl:soulium_ingot"
+					type: "item"
+				}
+			]
+			title: "Soulium Ingot"
+			x: 20.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5748036139BD2F"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · Programmed Circuit 1 · HCV Power"
+				"Also gives: Hot Honkai Coolant."
+				"Used for: Dense Honkai Fuel Rod, Soulium Foil, Abyss Reactor Core, HIP Pressure Reference Fixture and 9 more."
+			]
+			icon: "hk3gtl:soulium_plate"
+			id: "4B51CE2915C66F8C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "The substrate, surface layer and prepreg are processed together"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B51A8DB0E8F76DD"
+					item: "hk3gtl:soulium_plate"
+					type: "item"
+				}
+			]
+			title: "Soulium Plate"
+			x: 30.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5748036139BD2F"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · Programmed Circuit 2 · HCV Power"
+				"Also gives: Hot Honkai Coolant."
+				"Used for: Soulium Data Substrate."
+			]
+			icon: "hk3gtl:fine_soulium_wire"
+			id: "4B5A3460FEB6E1C7"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Conductive core and insulating layer are available at the same time"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5E84778EAF981A"
+					item: "hk3gtl:fine_soulium_wire"
+					type: "item"
+				}
+			]
+			title: "Fine Soulium Wire"
+			x: 23.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B59FADA795D826B"
+				"4B51CE2915C66F8C"
+				"4B5A3460FEB6E1C7"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · Programmed Circuit 3 · HCV Power"
+				"Also gives: Hot Honkai Coolant. Uses 32 HW/t."
+				"Used for: Soulium Proto Mass, Spatial Calibration Module, Imitation Hyperion Blueprint, Divine Key Housing and 19 more."
+			]
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B5CBD6067065B87"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Uses HW from your account"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5642713A6CBDE3"
+					item: "hk3gtl:soulium_data_substrate"
+					type: "item"
+				}
+			]
+			title: "Soulium Data Substrate"
+			x: 26.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B560A45C8B1AB68"
+			]
+			description: [
+				"Mix the growth solution in the Soulium Precursor Preparation Vessel to maintain a steady supply for directional growth. Collect spent growth solution centrally; regeneration comes online afterward."
+			]
+			icon: "hk3gtl:soulium_grain_boundary_inoculant"
+			id: "4B5C3F0875E3F9DA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Lattice growth starts with new materials"
+			tasks: [
+				{
+					icon: "hk3gtl:soulium_grain_boundary_inoculant"
+					id: "4B5CD7570C3C6756"
+					tags: ["hk3gtl_quest_hrv_growth_liquid"]
+					title: "Complete one batch: Fresh Resonant Lattice Growth Solution"
+					type: "custom"
+				}
+			]
+			title: "Resonance Growth Solution"
+			x: 18.20d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B51CE2915C66F8C"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · HCV Power"
+				"Also gives: Spent Honkai Interface Carrier."
+				"Used for: Resonance Oriented Lattice Frame Component, HRV Machine Casing, Resonance Oriented Lattice Process Intermediate 2, Resonance Oriented Lattice Process Intermediate 3 and 22 more."
+			]
+			icon: "hk3gtl:resonance_damping_interlayer"
+			id: "4B5F5CD57F09E906"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Prepare interlayer materials for growth zones and structural parts"
+			tasks: [
+				{
+					consume_items: false
+					count: 64L
+					id: "4B5BC1685B79D946"
+					item: "hk3gtl:resonance_damping_interlayer"
+					type: "item"
+				}
+			]
+			title: "Resonance Damping Interlayer"
+			x: 0.00d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B59FADA795D826B"
+				"4B51CE2915C66F8C"
+			]
+			description: [
+				"Made in: Assembler · HCV Power"
+				"Used for: Resonance Oriented Lattice Process Intermediate 2, Resonance Oriented Lattice Billet."
+			]
+			icon: "hk3gtl:resonance_texture_seed"
+			id: "4B5C4F3D0D0BBA6B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Reusable tooling for directional growth"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B57BB11EAD7A1C0"
+					item: "hk3gtl:resonance_texture_seed"
+					type: "item"
+				}
+			]
+			title: "Resonance Texture Seed"
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5F5CD57F09E906"
+				"4B5C3F0875E3F9DA"
+				"4B5C4F3D0D0BBA6B"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bResonance Oriented Lattice Process Intermediate 1§r: Honkai-Resistant Coating Array · HCV Power"
+				"Also gives: Spent Honkai Interface Carrier. Uses 96 HW/t."
+				"§bResonance Oriented Lattice Process Intermediate 2§r: Soulium Reconstruction Annealing Furnace · HCV Power"
+				"Also gives: Spent Resonance Growth Solution. Stays in the machine: Resonance Texture Seed. Uses 128 HW/t."
+				"§bResonance Oriented Lattice Process Intermediate 3§r: Soulium Precision Processing Center · HCV Power"
+				"Also gives: Hot Honkai Coolant. Uses 128 HW/t."
+				"§bResonance Oriented Lattice Billet§r: Honkai-Resistant Coating Array · HCV Power"
+				"Uses 64 HW/t."
+				"§bFaster way:§r with HRV power, the Processing Center does the growth, the shaping and the finishing in one step."
+			]
+			icon: "hk3gtl:resonance_oriented_lattice_billet"
+			id: "4B556A1CCAFC2BA0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7DDEE58631C153"
+					item: "hk3gtl:resonance_oriented_lattice_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5BFFC2B32747AA"
+					item: "hk3gtl:resonance_oriented_lattice_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B547DABCBFAE621"
+					item: "hk3gtl:resonance_oriented_lattice_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B565053C51CD1D9"
+					item: "hk3gtl:resonance_oriented_lattice_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5F7A3323B7FD4D"
+					item: "hk3gtl:resonance_oriented_lattice_billet"
+					type: "item"
+				}
+			]
+			title: "Resonance Oriented Lattice Billet"
+			x: 30.40d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B556A1CCAFC2BA0"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bResonance Oriented Lattice: Plate, Rod§r: Soulium Precision Processing Center · HCV Power"
+				"§bResonance Oriented Lattice Frame Component§r: Assembler · HCV Power"
+				"§bResonance Oriented Lattice: Ring, Foil, Composite Fine Wire§r: Soulium Precision Processing Center · HCV Power"
+			]
+			icon: "hk3gtl:resonance_oriented_lattice_fine_wire"
+			id: "4B549F63C308765B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B542E31462B5C69"
+					item: "hk3gtl:resonance_oriented_lattice_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5CB3AB43B74A9C"
+					item: "hk3gtl:resonance_oriented_lattice_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B503F02CBA4973F"
+					item: "hk3gtl:resonance_oriented_lattice_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5076867BAA270B"
+					item: "hk3gtl:resonance_oriented_lattice_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5894410743D750"
+					item: "hk3gtl:resonance_oriented_lattice_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5B56CDF63F8C28"
+					item: "hk3gtl:resonance_oriented_lattice_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Resonance Oriented Lattice · all shapes"
+			x: 33.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B549F63C308765B"
+			]
+			description: [
+				"After the \"Nano Self-Organizing Programming\" and \"Soulium Precision Machining\" research, switch to the HCV recipe. It needs 1 HCV Casing instead of 2 HBV Casings, and far fewer Soulium parts."
+				"The MAX recipe with circuit 1 is only for the first casings. Remember to update your AE patterns when you switch."
+				"The Wonder W04 alone takes 490,840 of them, so keep the HCV recipe running."
+			]
+			icon: "hk3gtl:voltage_machine_casing_hrv"
+			id: "4B537C1393006CC9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "575B6FEBDDE4D415"
+					item: "hk3gtl:voltage_machine_casing_hrv"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Mass production uses HCV power; initial build uses MAX power"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5C1EDE568BCDDD"
+					item: "hk3gtl:voltage_machine_casing_hrv"
+					type: "item"
+				}
+			]
+			title: "HRV Machine Casing"
+			x: 35.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B537C1393006CC9"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 HRV Machine Casing gives back 1 HCV Machine Casing, 8 plates, 1 frame component, 8 rings and 14 Resonance Oriented Lattice Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 32 scrap become 192 Recovered Fraction and 64 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Precursor Preparation Vessel, 32 Recovered Fraction and fresh material make 8 Resonance Oriented Lattice Process Intermediate 1. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Honkai Centrifugal Separation Center turns 64 tailings into 8 Ashes."
+				"§bSpent fluids.§r The Regeneration Tower gives back half of a spent Honkai-resistant coating. The Separation Center gives back three quarters of a spent resonance growth solution."
+				"§bSoulium leftovers.§r The Die Caster turns Soulium Swarf back into Soulium Proto Mass. The Preparation Vessel turns Polymerization Residue into Grain Boundary Inoculant."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:resonance_oriented_lattice_classified_scrap"
+			id: "4B56E0A8546920BC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "58E7D4419666CBD0"
+					item: "hk3gtl:resonance_oriented_lattice_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "HRV Recycling"
+			x: 6.60d
+			y: 9.20d
+		}
+		{
+			dependencies: [
+				"4B537C1393006CC9"
+			]
+			description: ["Keep the Soulium and lattice lines running: the next chapter uses both for the HDV Machine Casing."]
+			icon: "hk3gtl:voltage_machine_casing_hrv"
+			id: "4B51372F71E2A4E1"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Soulium and oriented lattices must remain in production"
+			tasks: [
+				{
+					id: "4B538A2E499D9EA7"
+					tags: ["hk3gtl_quest_hrv_foundation"]
+					title: "Read the casing material hint"
+					type: "checkmark"
+				}
+			]
+			title: "First Batch of Resonance Voltage Casings"
+			x: 0.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5BE03D48DB244E"
+			]
+			description: [
+				"After completing \"Liquid Honkai Energy Stabilization\", use a MAX Assembler with Programmed Circuit 1 to assemble 2 HBV casings and supporting materials into 1 HRV casing."
+				"Switch to Programmed Circuit #2 and combine 2 HRV casings with supporting materials to craft 1 HDV casing. Both steps require Abyss Impregnated Soulium parts; check JEI for exact quantities."
+				"After unlocking the standard recipes in the HDV chapter, switch to HRV-powered recipes for mass production."
+				""
+				"§8Needs quests of other chapters: Liquid Honkai Energy Stabilization (HBV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_hdv"
+			id: "4B5B003300000001"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Initial Casings for the Soulium Precision Processing Center"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5B003300000002"
+					item: "hk3gtl:voltage_machine_casing_hdv"
+					only_from_crafting: false
+					type: "item"
+				}
+			]
+			title: "Initial HDV Casing Recipe"
+			x: 0.00d
+			y: 4.00d
+		}
+	]
+	subtitle: ["Voltage 3 of 16 after MAX"]
+	title: "HRV · Resonance Voltage"
+}

@@ -1,0 +1,1662 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "40507AA144BC3D21"
+	group: "68CBF1606D696C68"
+	icon: "gtceu:opv_electric_motor"
+	id: "40507AA144BC3D21"
+	images: [
+		{
+			click: "#63D47FFCCD8CE12E"
+			height: 5.68d
+			hover: ["quest.gtl_enhancedcore.guide.model.opv"]
+			image: "item:gtceu:space_cosmic_probe_receivers"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 5.68d
+			x: 7.8261d
+			y: -3.8443d
+		}
+		{
+			click: "#3E5EBC2B23A503C1"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.3e5ebc2b23a503c1"]
+			image: "item:gtceu:eye_of_harmony"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 2.93d
+			x: -7.7363d
+			y: -4.96d
+		}
+		{
+			click: "#63998161D9D731E7"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.63998161d9d731e7"]
+			image: "item:gtceu:transcendentmetal_ingot"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 2.92d
+			x: -1.6963d
+			y: -4.96d
+		}
+		{
+			click: "#63D47FFCCD8CE12E"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.63d47ffccd8ce12e"]
+			image: "item:gtceu:space_cosmic_probe_receivers"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.85d
+			x: 7.8261d
+			y: -7.6001d
+		}
+		{
+			click: "#3FBFE193579C28E3"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.3fbfe193579c28e3"]
+			image: "item:gtceu:dimensionallytranscendentstellarcatalyst_bucket"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.85d
+			x: -10.6563d
+			y: 3.27d
+		}
+		{
+			click: "#04420B8E0278D7AD"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.04420b8e0278d7ad"]
+			image: "item:gtceu:eternity_ingot"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.0d
+			x: 3.8237d
+			y: 1.18d
+		}
+		{
+			click: "#296DE95F3BE7DC54"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.296de95f3be7dc54"]
+			image: "item:gtceu:door_of_create"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.85d
+			x: 11.3537d
+			y: 1.18d
+		}
+		{
+			click: "#0610CD9378D8B0AD"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.0610cd9378d8b0ad"]
+			image: "item:gtceu:annihilate_generator"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.85d
+			x: -8.5675d
+			y: 7.3876d
+		}
+		{
+			click: "#1A37218D0F8BE570"
+			height: 0.825d
+			hover: ["quest.gtl_enhancedcore.section.30aebb08ce6c88ba"]
+			image: "item:gtceu:shirabon_dust"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 3.85d
+			x: 1.3037d
+			y: 7.39d
+		}
+		{
+			height: 0.76d
+			image: "item:minecraft:compass"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.76d
+			x: 3.7841d
+			y: -5.0547d
+		}
+		{
+			height: 0.76d
+			image: "item:minecraft:nether_star"
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 0.76d
+			x: 3.7841d
+			y: -2.9721d
+		}
+	]
+	order_index: 13
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:6ac9c2dede46a99d"
+			reveal_on_hover: 1b
+			source: "q:414f9c645c799fae"
+		}
+		{
+			dependency: "q:53598e77317eaeb6"
+			reveal_on_hover: 1b
+			source: "q:30aebb08ce6c88ba"
+		}
+		{
+			dependency: "q:3f2335911e21e042"
+			reveal_on_hover: 1b
+			source: "q:296de95f3be7dc54"
+		}
+		{
+			dependency: "q:6477ff81781a9fc7"
+			reveal_on_hover: 1b
+			source: "q:39a97d124b756814"
+		}
+		{
+			dependency: "q:365548266df60f91"
+			reveal_on_hover: 1b
+			source: "q:7ea8922673dfc93"
+		}
+		{
+			dependency: "q:165c5d3656c33a89"
+			reveal_on_hover: 1b
+			source: "q:7ea8922673dfc93"
+		}
+		{
+			dependency: "q:329ab9e8f4caed2a"
+			reveal_on_hover: 1b
+			source: "q:7ea8922673dfc93"
+		}
+		{
+			dependency: "q:39a97d124b756814"
+			reveal_on_hover: 1b
+			source: "q:9f0b69806c67cb"
+		}
+		{
+			dependency: "l:2b720cf862757923"
+			reveal_on_hover: 1b
+			source: "q:6795792e774476f"
+		}
+		{
+			dependency: "q:3fbfe193579c28e3"
+			reveal_on_hover: 1b
+			source: "q:329ab9e8f4caed2a"
+		}
+		{
+			dependency: "q:365548266df60f91"
+			reveal_on_hover: 1b
+			source: "q:313e77579eb2a9f1"
+		}
+	]
+	quest_links: [{
+		id: "2B720CF862757923"
+		linked_quest: "108792B10FDEC848"
+		shape: "gear"
+		x: -12.7787d
+		y: -0.9073d
+	}]
+	quests: [
+		{
+			dependencies: ["06795792E774476F"]
+			description: ["Made in the Primordial Matter Recombinator. The Matter Modules shown as a condition go in its Matter Module slot: they are not consumed."]
+			hide_dependency_lines: true
+			id: "49AC4E871046A352"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "1ADB003BF29A981D"
+				tags: ["sparks_100000000"]
+				title: "100,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Shanhai core: cosmic probes, decay, neutrons, mana and bedrock"
+			tasks: [{
+				id: "1EB9E7065F3D6A86"
+				item: "gt_shanhai:primordial_worldline_traversal_matrix"
+				type: "item"
+			}]
+			x: -5.0841d
+			y: 9.3025d
+		}
+		{
+			dependencies: ["06795792E774476F"]
+			description: ["Made in the Primordial Matter Recombinator. The Matter Modules shown as a condition go in its Matter Module slot: they are not consumed."]
+			hide_dependency_lines: true
+			id: "60E3D6C52FBCD121"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "774D8116C48DCA2A"
+				tags: ["sparks_100000000"]
+				title: "100,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Shanhai core: fuels, fragments, probes and rare earths"
+			tasks: [{
+				id: "1CE6A9C306308667"
+				item: "gt_shanhai:primordial_cosmic_origin_core"
+				type: "item"
+			}]
+			x: -3.3341d
+			y: 9.3025d
+		}
+		{
+			dependencies: ["06795792E774476F"]
+			description: ["Made in the Primordial Matter Recombinator. The Matter Modules shown as a condition go in its Matter Module slot: they are not consumed."]
+			hide_dependency_lines: true
+			id: "3AF987EBB6CEB7E8"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "393F0FC8858B480B"
+				tags: ["sparks_100000000"]
+				title: "100,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Shanhai core: quantum field, nano forge, PCB and mixing"
+			tasks: [{
+				id: "2A680C1FBF1C7840"
+				item: "gt_shanhai:primordial_quantum_distortion_matrix"
+				type: "item"
+			}]
+			x: -1.5841d
+			y: 9.3025d
+		}
+		{
+			dependencies: ["06795792E774476F"]
+			description: ["It only runs when it is installed on a Light Hunter Space Station."]
+			hide_dependency_lines: true
+			id: "3A61D0C4E57B2F18"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "5E07A9B1C3D24F66"
+				tags: ["sparks_100000000"]
+				title: "100,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Nexus Satellite Factory: bending, extruding, mixing, wires and lathe"
+			tasks: [{
+				id: "1C94E2A7705BD83F"
+				item: "gtladditions:nexus_satellite_factory_mk1"
+				type: "item"
+			}]
+			x: -3.3341d
+			y: 11.0525d
+		}
+		{
+			dependencies: ["06795792E774476F"]
+			description: ["It only runs when it is installed on a Light Hunter Space Station."]
+			hide_dependency_lines: true
+			id: "4B72E1D5F68C3029"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "6F18BAC2D4E35077"
+				tags: ["sparks_100000000"]
+				title: "100,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Nexus Satellite Factory: ores, centrifuge, electrolyzer and macerator"
+			tasks: [{
+				id: "2DA5F3B8816CE940"
+				item: "gtladditions:nexus_satellite_factory_mk2"
+				type: "item"
+			}]
+			x: -1.5841d
+			y: 11.0525d
+		}
+		{
+			dependencies: ["06795792E774476F"]
+			description: ["It only runs when it is installed on a Light Hunter Space Station."]
+			hide_dependency_lines: true
+			id: "5C83F2E6079D413A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "70290BD3E5F46188"
+				tags: ["sparks_100000000"]
+				title: "100,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Nexus Satellite Factory: distillation, chemical bath, autoclave and extraction"
+			tasks: [{
+				id: "3EB604C9927DFA51"
+				item: "gtladditions:nexus_satellite_factory_mk3"
+				type: "item"
+			}]
+			x: 0.1659d
+			y: 11.0525d
+		}
+		{
+			dependencies: ["06795792E774476F"]
+			description: ["It only runs when it is installed on a Light Hunter Space Station."]
+			hide_dependency_lines: true
+			id: "6D9403F7180E524B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "013A1CE4F6057299"
+				tags: ["sparks_100000000"]
+				title: "100,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Nexus Satellite Factory: assembler, circuits, arc furnace and canner"
+			tasks: [{
+				id: "4FC715DAA38E0B62"
+				item: "gtladditions:nexus_satellite_factory_mk4"
+				type: "item"
+			}]
+			x: 1.9159d
+			y: 11.0525d
+		}
+		{
+			dependencies: ["06795792E774476F"]
+			description: ["Made in the Primordial Matter Recombinator. The Matter Modules shown as a condition go in its Matter Module slot: they are not consumed."]
+			hide_dependency_lines: true
+			id: "2A516932B880E5CC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "7A194504A6D3CE57"
+				tags: ["sparks_100000000"]
+				title: "100,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Shanhai core: the only machine for the last Shanhai items"
+			tasks: [{
+				id: "38A3B7CEBEB7C83F"
+				item: "gt_shanhai:primordial_causal_weaving_matrix"
+				type: "item"
+			}]
+			x: 0.1659d
+			y: 9.3025d
+		}
+		{
+			dependencies: ["06795792E774476F"]
+			description: ["Made in the Primordial Matter Recombinator. The Matter Modules shown as a condition go in its Matter Module slot: they are not consumed."]
+			hide_dependency_lines: true
+			id: "17664F52D45F5FB9"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "18E8B2EDF730BD70"
+				tags: ["sparks_100000000"]
+				title: "100,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Shanhai core: it makes the Critical Processing and Sixfold cores"
+			tasks: [{
+				id: "33554E8EF70DBE58"
+				item: "gt_shanhai:primordial_singularity_inversion_core"
+				type: "item"
+			}]
+			x: 1.9159d
+			y: 9.3025d
+		}
+		{
+			dependencies: ["06795792E774476F"]
+			description: ["Made in the Primordial Singularity Inversion Core. The Matter Modules shown as a condition go in its Matter Module slot: they are not consumed."]
+			hide_dependency_lines: true
+			id: "4291A0BECB32E159"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "35E511FCEC0DD38C"
+				tags: ["sparks_100000000"]
+				title: "100,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Shanhai core: the four Nexus Satellite Factories in one"
+			tasks: [{
+				id: "1EE683446A0B3F7D"
+				item: "gt_shanhai:primordial_critical_processing_module"
+				type: "item"
+			}]
+			x: 3.6659d
+			y: 9.3025d
+		}
+		{
+			dependencies: [
+				"6EEB0B79543E2948"
+				"0BF48314F3323108"
+				"32186EFF7020D432"
+				"06795792E774476F"
+			]
+			description: [
+				"§fTwo universes can be simulated at once. Hydrogen and helium are drawn continuously;\n§fset limits first."
+				"§fCircuit 1 runs without overclock. Circuits 2 to 4 overclock 1 to 3 times: each one halves the duration and multiplies the power by 16."
+				"§fThe start-up EU comes from your wireless grid. Check the grid before starting a second run."
+			]
+			id: "3E5EBC2B23A503C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "6F2C614E37C66E7B"
+					tags: ["sparks_100000000"]
+					title: "100,000,000 Sparks"
+					type: "custom"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6DDC9606984C6482"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7025247E8B9BC75E"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B559E44E8D01879"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.52d
+			subtitle: "Bring a quantum charge"
+			tasks: [{
+				id: "75AE43EB6B5AC68F"
+				item: "gtceu:eye_of_harmony"
+				type: "item"
+			}]
+			x: -8.7555d
+			y: -2.9899d
+		}
+		{
+			dependencies: ["3E5EBC2B23A503C1"]
+			description: ["§fTake the first bucket from the Eye, then use the Dimensionally Transcendent Plasma Forge for bulk production."]
+			icon: "gtceu:spacetime_bucket"
+			id: "365548266DF60F91"
+			min_required_tasks: 1
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "759F856049CAF2E3"
+					item: "gtceu:spacetime_bucket"
+					type: "item"
+				}
+				{
+					amount: 1000L
+					consume_fluid: "DEFAULT"
+					fluid: "gtceu:spacetime"
+					id: "6863D45E70407CD7"
+					type: "fluid"
+				}
+			]
+			title: "First Bucket of Spacetime"
+			x: -6.7439d
+			y: -2.9899d
+		}
+		{
+			dependencies: [
+				"365548266DF60F91"
+				"77A53FAAC098F859"
+			]
+			description: ["§fUpdate the infinity pattern, too."]
+			hide_dependent_lines: true
+			id: "45C3486A3F0EE7FB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Bulk spacetime"
+			tasks: [{
+				id: "5B7BBBB311822D83"
+				item: "kubejs:spacetime_catalyst"
+				type: "item"
+			}]
+			x: -4.7323d
+			y: -2.9899d
+		}
+		{
+			dependencies: ["3E5EBC2B23A503C1"]
+			icon: "gtceu:raw_star_matter_plasma_bucket"
+			id: "165C5D3656C33A89"
+			min_required_tasks: 1
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Another route to chaotic matter"
+			tasks: [
+				{
+					id: "7491FEB497A92554"
+					item: "gtceu:raw_star_matter_plasma_bucket"
+					type: "item"
+				}
+				{
+					amount: 1000L
+					consume_fluid: "DEFAULT"
+					fluid: "gtceu:raw_star_matter_plasma"
+					id: "0660B93B4C24167B"
+					type: "fluid"
+				}
+			]
+			title: "Raw Star Matter"
+			x: -8.7555d
+			y: -0.9073d
+		}
+		{
+			dependencies: [
+				"45C3486A3F0EE7FB"
+				"11A7CCFCEAB722F3"
+				"622395061792FB5E"
+			]
+			id: "63998161D9D731E7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "2AB2EB207BFBEED8"
+					item: "gtceu:transcendentmetal_ingot"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.29d
+			tasks: [{
+				id: "21C930811EE5218B"
+				item: "gtceu:transcendentmetal_ingot"
+				type: "item"
+			}]
+			x: -2.7207d
+			y: -2.9899d
+		}
+		{
+			dependencies: [
+				"2880531AF7540B24"
+				"5A61ABB6E4917C6C"
+				"6477FF81781A9FC7"
+			]
+			description: ["§fThe second recipe uses Transcendent Metal, Spatial Expansion Fluid and a Quantum Anomaly.\n§fTranscendent Metal needs Hypercubes too, so keep a starter batch."]
+			id: "11A7CCFCEAB722F3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "26B98BCD088E843A"
+					item: "kubejs:hypercube"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6C1123E444233AB6"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.29d
+			tasks: [{
+				id: "3DCC1C5866480D9F"
+				item: "kubejs:hypercube"
+				type: "item"
+			}]
+			x: -2.7207d
+			y: -0.9073d
+		}
+		{
+			dependencies: [
+				"5A61ABB6E4917C6C"
+				"17F6AFC430A15CDA"
+				"2AD209778C486E98"
+			]
+			description: ["§fAll the power fits inside this one. No solar sails needed."]
+			id: "77CADF4536151255"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "53C4E2DE954FFFFC"
+				item: "kubejs:space_probe_mk3"
+				type: "item"
+			}]
+			x: -12.7787d
+			y: -2.9899d
+		}
+		{
+			dependencies: [
+				"67EF7F1C6AE2A6C9"
+				"697D33BB516A0785"
+			]
+			id: "736395E39993F727"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7268B313B5D29DE8"
+				item: "kubejs:hyperdimensional_drone"
+				type: "item"
+			}]
+			x: 7.3373d
+			y: 5.3228d
+		}
+		{
+			dependencies: [
+				"736395E39993F727"
+				"6AC9C2DEDE46A99D"
+			]
+			description: ["§fStart replacing circuits at UXV and up. The MAX Parallel Control Hatch is available now."]
+			id: "414F9C645C799FAE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "47061FC3050F2DB2"
+				item: "kubejs:suprachronal_max"
+				type: "item"
+			}]
+			x: 9.3489d
+			y: 5.3228d
+		}
+		{
+			dependencies: ["07EA8922673DFC93"]
+			description: ["§fCheck the second recipe in the Quantum Field Transformer."]
+			id: "0A6C5B3C148A5743"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "702BFEED1422D1D6"
+				item: "avaritia:eternal_singularity"
+				type: "item"
+			}]
+			x: 1.3025d
+			y: -0.9073d
+		}
+		{
+			dependencies: [
+				"0A6C5B3C148A5743"
+				"34609EBF66099F47"
+			]
+			id: "04420B8E0278D7AD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "0B0CF7DA4B460CA8"
+					item: "gtceu:eternity_ingot"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E977FC950ACF452"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.52d
+			tasks: [{
+				id: "3E9CC39D122292BB"
+				item: "gtceu:eternity_ingot"
+				type: "item"
+			}]
+			x: 1.3025d
+			y: 1.1753d
+		}
+		{
+			dependencies: ["04420B8E0278D7AD"]
+			id: "2AFCDC0CA3205903"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Update liquid eternity and eternity singularities"
+			tasks: [{
+				id: "470C4F62160DE7DA"
+				item: "kubejs:eternity_catalyst"
+				type: "item"
+			}]
+			x: -0.7091d
+			y: 3.2579d
+		}
+		{
+			dependencies: [
+				"00A227F06D7F109E"
+				"437E5E4108228333"
+				"06795792E774476F"
+			]
+			description: ["§fCoil parallels cap here at §b2,147,483,647§f. Further upgrades give heat."]
+			id: "622395061792FB5E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23B971B159D8ED89"
+				table_id: 6520119980729262857L
+				type: "random"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "049F132CCC5B262C"
+				item: "kubejs:infinity_coil_block"
+				type: "item"
+			}]
+			title: "Infinity Coils"
+			x: -4.7363d
+			y: -7.03d
+		}
+		{
+			dependencies: ["414F9C645C799FAE"]
+			description: ["§fStill got those old mainframes?"]
+			id: "2C3C46AC660CC54E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.52d
+			tasks: [{
+				id: "6FB785AF530B06F6"
+				item: "kubejs:suprachronal_mainframe_complex"
+				type: "item"
+			}]
+			x: 11.3605d
+			y: 5.3228d
+		}
+		{
+			dependencies: [
+				"53598E77317EAEB6"
+				"009F0B69806C67CB"
+				"355AB57EE5123594"
+			]
+			icon: "gtceu:magnetohydrodynamicallyconstrainedstarmatter_bucket"
+			id: "30AEBB08CE6C88BA"
+			min_required_tasks: 1
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.29d
+			subtitle: "Lava in a blue frame"
+			tasks: [
+				{
+					id: "0CE94BFAE75DC16C"
+					item: "gtceu:magnetohydrodynamicallyconstrainedstarmatter_bucket"
+					type: "item"
+				}
+				{
+					amount: 1000L
+					consume_fluid: "DEFAULT"
+					fluid: "gtceu:magnetohydrodynamicallyconstrainedstarmatter"
+					id: "63C4F9549EBDBCB0"
+					type: "fluid"
+				}
+			]
+			title: "Magnetohydrodynamically Constrained Star Matter"
+			x: -0.7091d
+			y: 5.3228d
+		}
+		{
+			dependencies: [
+				"11A7CCFCEAB722F3"
+				"375DD76CAEAD2CE1"
+			]
+			description: [
+				"§fPeak output §b67,108,864 A MAX§f. The terminal you get as a reward replaces a Laser Source Hatch and has no limit."
+				"§fReplace high-energy casings only. Check both sides of the controller and all four base corners."
+			]
+			hide_dependency_lines: true
+			id: "0610CD9378D8B0AD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5602AFA20E1AA69C"
+				item: "gtladditions:wireless_energy_network_output_terminal"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "A little sun"
+			tasks: [{
+				id: "50D76B27937DC429"
+				item: "gtceu:annihilate_generator"
+				type: "item"
+			}]
+			x: -8.5675d
+			y: 5.3228d
+		}
+		{
+			dependencies: [
+				"2C3C46AC660CC54E"
+				"3F2335911E21E042"
+			]
+			description: [
+				"§fBuild in the Overworld with circuit §61§f in the input bus and one energy hatch."
+				"§6Draws 4 A MAX."
+				"§fEquipment and dropped items are detected §b13 blocks§f directly below the controller. Stand there in full Stellar armor to enter the Creation dimension."
+			]
+			icon: "gtceu:door_of_create"
+			id: "296DE95F3BE7DC54"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "48934719E4090FAE"
+					tags: ["sparks_100000000"]
+					title: "100,000,000 Sparks"
+					type: "custom"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "26952EDDD0E029AF"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2D625D01930F480F"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.52d
+			tasks: [{
+				id: "68BE29A496275699"
+				item: "gtceu:door_of_create"
+				type: "item"
+			}]
+			x: 11.3605d
+			y: 3.2579d
+		}
+		{
+			dependencies: [
+				"04420B8E0278D7AD"
+				"72B80ADFE77198DD"
+			]
+			description: ["§fKeep one of each world accelerator tier before upgrading the rest."]
+			hide_dependency_lines: true
+			id: "3F2335911E21E042"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "330F022EDFE440E2"
+					item: "kubejs:dimension_creation_casing"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "331D93B6C432E57A"
+				item: "kubejs:dimension_creation_casing"
+				type: "item"
+			}]
+			x: 3.3141d
+			y: 3.2579d
+		}
+		{
+			dependencies: [
+				"437E5E4108228333"
+				"74186877DB7DBE4D"
+				"17F6AFC430A15CDA"
+			]
+			id: "57B09C66B637C894"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "42C269A698246568"
+					item: "kubejs:chaos_shard"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3AE47388659309DE"
+				item: "kubejs:chaos_shard"
+				type: "item"
+			}]
+			x: -12.7763d
+			y: -7.03d
+		}
+		{
+			dependencies: [
+				"57B09C66B637C894"
+				"2AD209778C486E98"
+				"233C152024BACC4E"
+			]
+			id: "0BF48314F3323108"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "66AAFD72F4B861E7"
+					item: "gtceu:chaos_ingot"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31227EAB581D427A"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "30E236F44664C3D0"
+				item: "gtceu:chaos_ingot"
+				type: "item"
+			}]
+			x: -10.7663d
+			y: -7.03d
+		}
+		{
+			dependencies: ["77CADF4536151255"]
+			icon: "gtceu:cosmic_element_bucket"
+			id: "6EEB0B79543E2948"
+			min_required_tasks: 1
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "0691AF1CDB4AFBC1"
+					item: "gtceu:cosmic_element_bucket"
+					type: "item"
+				}
+				{
+					amount: 1000L
+					consume_fluid: "DEFAULT"
+					fluid: "gtceu:cosmic_element"
+					id: "4101F95A4AFF1546"
+					type: "fluid"
+				}
+			]
+			title: "Cosmic Element"
+			x: -10.7671d
+			y: -2.9899d
+		}
+		{
+			dependencies: [
+				"365548266DF60F91"
+				"165C5D3656C33A89"
+				"5710AA21B19B608F"
+			]
+			hide_dependent_lines: true
+			icon: "gtceu:primordialmatter_bucket"
+			id: "34609EBF66099F47"
+			min_required_tasks: 1
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "0BC1FA4FAB631AAE"
+					item: "gtceu:primordialmatter_bucket"
+					type: "item"
+				}
+				{
+					amount: 1000L
+					consume_fluid: "DEFAULT"
+					fluid: "gtceu:primordialmatter"
+					id: "2F44133C2D64FAEB"
+					type: "fluid"
+				}
+			]
+			title: "Primordial Matter"
+			x: -6.7439d
+			y: -0.9073d
+		}
+		{
+			dependencies: ["165C5D3656C33A89"]
+			icon: "gtceu:dimensionallytranscendentstellarcatalyst_bucket"
+			id: "3FBFE193579C28E3"
+			min_required_tasks: 1
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Stock the plasmas first"
+			tasks: [
+				{
+					id: "492A1486F6B9DADE"
+					item: "gtceu:dimensionallytranscendentstellarcatalyst_bucket"
+					type: "item"
+				}
+				{
+					amount: 1000L
+					consume_fluid: "DEFAULT"
+					fluid: "gtceu:dimensionallytranscendentstellarcatalyst"
+					id: "4F8F40F177A00EED"
+					type: "fluid"
+				}
+			]
+			title: "Dimensionally Transcendent Stellar Catalyst"
+			x: -10.7671d
+			y: 1.1753d
+		}
+		{
+			dependencies: [
+				"6C6A3B91957A0B7B"
+				"4C667361F07F4243"
+				"00A227F06D7F109E"
+				"1C10383050657004"
+			]
+			id: "67EF7F1C6AE2A6C9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0E0235D9CF0EAA5F"
+				item: "kubejs:draconic_energy_core"
+				type: "item"
+			}]
+			x: 7.3373d
+			y: 7.3876d
+		}
+		{
+			dependencies: ["63998161D9D731E7"]
+			description: ["§fHypogen also works as a MAX superconductor."]
+			id: "3CE5E9F78C13E1CD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12AC80FDF7F4DB25"
+				table_id: 6520119980729262857L
+				type: "random"
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "2B00AFF1F91085A4"
+				item: "kubejs:hypogen_coil_block"
+				type: "item"
+			}]
+			title: "Hypogen Coils"
+			x: -0.7091d
+			y: -2.9899d
+		}
+		{
+			dependencies: ["04420B8E0278D7AD"]
+			id: "355AB57EE5123594"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "640D51E271D6837F"
+				table_id: 6520119980729262857L
+				type: "random"
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "1B5C7A84F6A238FA"
+				item: "kubejs:eternity_coil_block"
+				type: "item"
+			}]
+			title: "Eternity Coils"
+			x: 1.3025d
+			y: 3.2579d
+		}
+		{
+			dependencies: ["30AEBB08CE6C88BA"]
+			id: "1A37218D0F8BE570"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "39E4F5145C784E3D"
+					item: "gtceu:shirabon_dust"
+					type: "item"
+				}
+				{
+					id: "6BFD1A32A8EC608A"
+					item: "kubejs:cosmic_singularity"
+					type: "item"
+				}
+			]
+			title: "Shirabon Dust and Cosmic Singularity"
+			x: 1.3025d
+			y: 5.3228d
+		}
+		{
+			dependencies: ["1A37218D0F8BE570"]
+			description: ["§6One Cosmic Singularity is enough for about 10 Cosmic Ingots.§f With circuit 3, it makes exactly 10. Another recipe needs 2 of them and keeps them."]
+			id: "63EE8AA3FC07B820"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "2A128F934BA0C5D0"
+					item: "gtceu:cosmic_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2906AB20AFAC69E3"
+					item: "gtceu:shirabon_ingot"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5F1E57B7031FCA3D"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "0F9DE6055766893E"
+					item: "gtceu:cosmic_ingot"
+					type: "item"
+				}
+				{
+					id: "3A0FE36DE15CFB98"
+					item: "gtceu:shirabon_ingot"
+					type: "item"
+				}
+			]
+			title: "Shirabon and Cosmic Ingots"
+			x: 3.3141d
+			y: 5.3228d
+		}
+		{
+			dependencies: [
+				"3FBFE193579C28E3"
+				"3A89C534A7AE9E33"
+			]
+			icon: "gtceu:exciteddtsc_bucket"
+			id: "53598E77317EAEB6"
+			min_required_tasks: 1
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Also needs concentrated mixed hyper fuel"
+			tasks: [
+				{
+					id: "69F1FE3FCB0A5135"
+					item: "gtceu:exciteddtsc_bucket"
+					type: "item"
+				}
+				{
+					amount: 1000L
+					consume_fluid: "DEFAULT"
+					fluid: "gtceu:exciteddtsc"
+					id: "19AD9393E0B604C8"
+					type: "fluid"
+				}
+			]
+			title: "Excited Stellar Catalyst"
+			x: -8.7555d
+			y: 1.1753d
+		}
+		{
+			dependencies: [
+				"63EE8AA3FC07B820"
+				"72B80ADFE77198DD"
+			]
+			id: "697D33BB516A0785"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.29d
+			tasks: [{
+				id: "0580E4A94F454C6E"
+				item: "kubejs:chaotic_core"
+				type: "item"
+			}]
+			x: 5.3257d
+			y: 5.3228d
+		}
+		{
+			dependencies: [
+				"29A581C935A339DD"
+				"74186877DB7DBE4D"
+			]
+			icon: "gtceu:exciteddtec_bucket"
+			id: "6477FF81781A9FC7"
+			min_required_tasks: 1
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Reserve plasma"
+			tasks: [
+				{
+					id: "21B7800AC5A1D418"
+					item: "gtceu:exciteddtec_bucket"
+					type: "item"
+				}
+				{
+					amount: 1000L
+					consume_fluid: "DEFAULT"
+					fluid: "gtceu:exciteddtec"
+					id: "00F63501B665BBA5"
+					type: "fluid"
+				}
+			]
+			title: "Excited Exotic Catalyst"
+			x: -0.7091d
+			y: -0.9073d
+		}
+		{
+			dependencies: [
+				"39A97D124B756814"
+				"63998161D9D731E7"
+				"32186EFF7020D432"
+				"07EA8922673DFC93"
+			]
+			description: ["§fSpacetime wire also carries MAX power without loss."]
+			hide_dependency_lines: true
+			id: "6AC9C2DEDE46A99D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Keep a passive supply"
+			tasks: [{
+				id: "007430593E92A4B7"
+				item: "kubejs:timepiece"
+				type: "item"
+			}]
+			x: -0.7163d
+			y: -7.03d
+		}
+		{
+			dependencies: ["6477FF81781A9FC7"]
+			description: [
+				"§6The first recipe uses up a Draconium Nanoswarm and only works 1 time in 10.§f With circuit 1, the Quantum Field Transformer always gives a Quantum Anomaly and keeps the nanoswarm."
+				"§fPrime the metal and hypercube loop with a quantum anomaly to save excited exotic catalyst."
+			]
+			id: "39A97D124B756814"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Update the Spatial Expansion Fluid pattern"
+			tasks: [{
+				id: "35D892D8BCDC5ECC"
+				item: "kubejs:quantum_anomaly"
+				type: "item"
+			}]
+			x: 1.2937d
+			y: -7.03d
+		}
+		{
+			dependencies: [
+				"365548266DF60F91"
+				"3CE5E9F78C13E1CD"
+				"165C5D3656C33A89"
+				"329AB9E8F4CAED2A"
+			]
+			description: [""]
+			id: "07EA8922673DFC93"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "38F4612D4972FB59"
+					item: "gtceu:spacetime_ingot"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "788D1938EC6C9902"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "769221D2A808F3DA"
+				item: "gtceu:spacetime_ingot"
+				type: "item"
+			}]
+			title: "Spacetime and Neutronium Compressor"
+			x: 1.3025d
+			y: -2.9899d
+		}
+		{
+			dependencies: [
+				"39A97D124B756814"
+				"2AFCDC0CA3205903"
+			]
+			id: "009F0B69806C67CB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Another eternity singularity recipe"
+			tasks: [{
+				id: "6C0096B7CBBEF0F5"
+				item: "gtceu:eternity_nanoswarm"
+				type: "item"
+			}]
+			x: -2.7207d
+			y: 5.3228d
+		}
+		{
+			dependencies: ["32186EFF7020D432"]
+			description: [
+				"§fThe orbital receiver needs no computation and accepts lasers and a Parallel Control Hatch."
+				"§6Keep the space above the highest vibranium frames clear."
+			]
+			id: "63D47FFCCD8CE12E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.29d
+			tasks: [{
+				id: "3F6031BC74736161"
+				item: "gtceu:space_cosmic_probe_receivers"
+				type: "item"
+			}]
+			x: -6.7463d
+			y: -7.03d
+		}
+		{
+			dependencies: [
+				"108792B10FDEC848"
+				"6C6A3B91957A0B7B"
+			]
+			hide_dependent_lines: true
+			id: "06795792E774476F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 20
+					id: "7A0217DAA922E0A4"
+					item: "gtlcore:component_assembly_line_casing_opv"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C4F050C88EC9318"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "01FE3BDFEFF3AD58"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			subtitle: "The wireless energy hatch of this pack"
+			tasks: [{
+				id: "2408605E3901270D"
+				item: "gtmadvancedhatch:opv_2a_net_energy_input_hatch"
+				type: "item"
+			}]
+			title: "§9§lOpV§r Grid Energy Hatch"
+			x: -2.7263d
+			y: -7.03d
+		}
+		{
+			dependencies: [
+				"0BF48314F3323108"
+				"32186EFF7020D432"
+			]
+			description: ["§fThe last grid energy hatch."]
+			id: "1DA72A668D70950E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 20
+					id: "7A0217DAA922E0A5"
+					item: "gtlcore:component_assembly_line_casing_max"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7A407A94FBA0FBD1"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2E853C19B487BFE0"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6FD3E0199F866293"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			subtitle: "The wireless energy hatch of this pack"
+			tasks: [{
+				id: "5E1B0842C979799E"
+				item: "gtmadvancedhatch:max_2a_net_energy_input_hatch"
+				type: "item"
+			}]
+			title: "§c§lMAX§r Grid Energy Hatch"
+			x: -8.7563d
+			y: -7.03d
+		}
+		{
+			dependencies: [
+				"5710AA21B19B608F"
+				"3FBFE193579C28E3"
+			]
+			description: ["§fSave magmatter dust for recycling."]
+			icon: "gtceu:magmatter_ingot"
+			id: "329AB9E8F4CAED2A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5F8BAEFECAD3621E"
+					item: "gtceu:magmatter_ingot"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "316DE812FB525982"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			subtitle: "For MAX components"
+			tasks: [{
+				id: "7446B0D52F25C175"
+				item: "gtceu:magmatter_ingot"
+				type: "item"
+			}]
+			x: -6.7439d
+			y: 1.1753d
+		}
+		{
+			dependencies: [
+				"11A7CCFCEAB722F3"
+				"45C3486A3F0EE7FB"
+			]
+			hide_dependent_lines: true
+			icon: "gtceu:temporalfluid_bucket"
+			id: "5710AA21B19B608F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "324EADD5A293A545"
+					item: "gtceu:spatialfluid_bucket"
+					type: "item"
+				}
+				{
+					id: "1AF9370F0B845287"
+					item: "gtceu:temporalfluid_bucket"
+					type: "item"
+				}
+			]
+			x: -4.7323d
+			y: -0.9073d
+		}
+		{
+			dependencies: ["11A7CCFCEAB722F3"]
+			description: ["§fMove several recipes to the hub when elevator modules fall behind."]
+			hide_dependency_lines: true
+			id: "41566C8A62DFD97B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "2F5F3DBA77F627F7"
+					tags: ["sparks_100000000"]
+					title: "100,000,000 Sparks"
+					type: "custom"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "45968D352752AAD8"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "36023C62DF0AA174"
+					item: "gtladditions:astral_convergence_nexus"
+					type: "item"
+				}
+				{
+					id: "5121CFB3054CF7E7"
+					item: "gtladditions:nebula_reaper"
+					type: "item"
+				}
+			]
+			x: -0.7091d
+			y: 1.1753d
+		}
+		{
+			dependencies: ["365548266DF60F91"]
+			description: ["§fRun several aggregation recipes at once."]
+			id: "313E77579EB2A9F1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "4FA2417F055D2F91"
+					tags: ["sparks_100000000"]
+					title: "100,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "7B8CF68D190632AE"
+				item: "gtladditions:draconic_collapse_core"
+				type: "item"
+			}]
+			x: -10.7671d
+			y: -0.9073d
+		}
+		{
+			dependencies: ["67EF7F1C6AE2A6C9"]
+			description: [
+				"§fMigrate expensive multistep patterns first to save intermediates."
+				"§fSuper buffers provide §b128 base threads§f. Check coil temperature."
+			]
+			hide_dependency_lines: true
+			id: "45EC7FDB7414A33E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "64DC4E75FA6875CD"
+					tags: ["sparks_100000000"]
+					title: "100,000,000 Sparks"
+					type: "custom"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6C6AF883E8B71F62"
+					table_id: 6520119980729262857L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "13038F84EE8D311C"
+				item: "gtladditions:fuxi_bagua_heaven_forging_furnace"
+				type: "item"
+			}]
+			x: 5.3257d
+			y: 7.3876d
+		}
+		{
+			dependencies: ["2C3C46AC660CC54E"]
+			description: ["§fThe §bCausality Terminal§f is built from four of these. Its own recipes, the Infinity Cells, are §coff§f in this pack for now."]
+			hide_dependency_lines: true
+			id: "3428828EB3CCF6CE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "664DF25CE169965E"
+				item: "minecraft:blackstone"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "59CAF38232B43900"
+				item: "gtl_enhancedcore:infinity_singularity_compressor"
+				type: "item"
+			}]
+			x: 11.3605d
+			y: 7.3876d
+		}
+		{
+			dependencies: ["11A7CCFCEAB722F3"]
+			description: [
+				"§fFit §b1 Stellar Source Hatch§f and at least one input bus in the six marked slots."
+				"§fFill unused slots with §bDimensionally Transcendent Machine Casings§f.\n§fSet circuit 1 on the regular input bus."
+				"§fThe placer powers the source. Put the target on the other machine."
+				"§fUse a GT data stick on both ends. Keep both loaded."
+				"§fSneak-use the target to unlink."
+				"§fBelow 64 arrays gain 10,000 threads. At 64, both threads and parallels are uncapped."
+			]
+			id: "63887031FAFEF7E7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "657A2468122214BC"
+					tags: ["sparks_100000000"]
+					title: "100,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "Shining Stars · 1 A MAX continuously"
+			tasks: [{
+				id: "37BFBA1546E48167"
+				item: "gtl_enhancedcore:stellar_vortex_space_station"
+				type: "item"
+			}]
+			x: -4.7323d
+			y: 1.1753d
+		}
+		{
+			dependencies: ["2C3C46AC660CC54E"]
+			description: ["§fOptional. The Light Hunter Space Station and Nexus Satellite Factories MK-1 to MK-4\n§feach require MAX voltage and one Suprachronal Mainframe Complex."]
+			id: "04AAE00320F3AF3D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "380145D83AB59F2B"
+					tags: ["sparks_100000000"]
+					title: "100,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "7F90B322C9A54DAB"
+				item: "gtladditions:light_hunter_space_station"
+				type: "item"
+			}]
+			x: 9.3489d
+			y: 7.3876d
+		}
+		{
+			dependencies: [
+				"2C3C46AC660CC54E"
+				"165C5D3656C33A89"
+			]
+			description: [
+				"§fFirst it turns §bRaw Star Matter Plasma§f into Unstable Aetherophase. Send that back in with Starmetal Plasma to get §bStable Aetherophase§f."
+				"§fOnly six hatch slots, three on each side of the controller, so no Parallel Control Hatch. It still runs up to 64 batches at once."
+				"§6In the Dimensionally Transcendent Plasma Forge, Stable Aetherophase makes Magnetohydrodynamically Constrained Star Matter with §b4 times fewer§6 Eternity Nanoswarms."
+			]
+			hide_dependency_lines: true
+			id: "2B686B26E107476F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "7EC23690EECBCB22"
+				tags: ["sparks_100000000"]
+				title: "100,000,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Shanhai machine: the last state of star matter"
+			tasks: [{
+				id: "134F34DFE83E9F05"
+				item: "gt_shanhai:aetherophasic_engine_preview"
+				type: "item"
+			}]
+			x: 13.3713d
+			y: 5.3233d
+		}
+	]
+	subtitle: ["{\"translate\":\"quest.gtl_enhancedcore.guide.tier.opv\",\"fallback\":\"Tier 13 · OpV\"}"]
+	title: "Overpowered Voltage · OpV"
+}

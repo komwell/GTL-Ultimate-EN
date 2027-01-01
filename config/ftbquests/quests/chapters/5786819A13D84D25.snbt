@@ -692,8 +692,8 @@
 				"7204F1B6BCC74F1C"
 			]
 			description: [
-				"§fCrush marble from the large rock crusher into scrap for the Matter Fabricator."
-				"§6Feed water and lava through separate hatches or buffers."
+				"§fIt runs on Scrap. A Large Rock Crusher makes Marble, a Macerator turns it into dust, and a §bRecycler§f turns the dust into Scrap."
+				"§6The rock crusher needs water and lava, in separate hatches or buffers."
 			]
 			hide_dependent_lines: true
 			id: "2FBCD8BCE586ADB8"
@@ -790,7 +790,7 @@
 		{
 			dependencies: ["702EFE9BA62A8CDA"]
 			description: [
-				"§fMines jasper. Titansteel unlocks the MK III motor module."
+				"§fMines jasper. Titansteel is needed for the Space Elevator Power Module MK3."
 				"§fRaising only the drone tier in the same mining recipe does not change the yield."
 			]
 			id: "7370721CB75472C1"
@@ -813,7 +813,7 @@
 				"32A49A2CBFC934C8"
 			]
 			description: [
-				"§fCollect bloodstone, uru, force and bromine."
+				"§fCollect Bloodstone, Uruium and Force ores, and Bromine."
 				"§fThe elevator can also supply light and heavy fuel, naphtha and refinery gas."
 			]
 			id: "1FE5F8D737ADB1B8"
@@ -1076,6 +1076,33 @@
 			}]
 			x: -1.4d
 			y: 7.935d
+		}
+		{
+			dependencies: ["72B80ADFE77198DD"]
+			description: [
+				"§fInstall it on one or both sides of the §bSuprachronal Assembly Line§f. It runs Assembly Line and Circuit Assembly Line recipes in §b0.4 times§f the normal time, with laser hatches."
+				"§fMade from a Suprachronal Assembly Line alone in a crafting table."
+			]
+			hide_dependency_lines: true
+			id: "5A1E0F5C0DE60007"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "5A1E0F5C0DE60008"
+				tags: ["sparks_100000"]
+				title: "100,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "An extension that runs more Assembly Line recipes"
+			tasks: [{
+				id: "5A1E0F5C0DE60009"
+				item: "gtceu:suprachronal_assembly_line_module"
+				type: "item"
+			}]
+			x: -0.9000d
+			y: 6.4350d
 		}
 		{
 			dependencies: [
@@ -1755,7 +1782,7 @@
 		{
 			dependencies: ["5B1757594AE08A2A"]
 			description: [
-				"§fBuild it in the fragment world. It does not need a programmed circuit: each run gives the outputs of every circuit."
+				"§fIt does not need a programmed circuit: each run gives the outputs of every circuit."
 				"§b128 recipe threads§f; the Parallel Control Hatch sets repeats per recipe. Runs at 4× speed with a ×256 power multiplier."
 			]
 			id: "6DC0B80DC48FD8C8"

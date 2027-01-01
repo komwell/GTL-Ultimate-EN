@@ -1,0 +1,923 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_04"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_hdv"
+	id: "4B5984DF92C5F6CF"
+	images: [
+		{
+			height: 13.10d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 4.00d
+			y: -0.20d
+		}
+		{
+			height: 1.17d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.36d
+			x: 4.00d
+			y: -6.60d
+		}
+		{
+			height: 4.68d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.64d
+			x: 16.30d
+			y: 0.00d
+		}
+		{
+			height: 1.14d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.13d
+			x: 16.30d
+			y: -2.80d
+		}
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.59d
+			x: 27.20d
+			y: 0.00d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 27.20d
+			y: -3.40d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.19d
+			x: 2.00d
+			y: 9.20d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 2.00d
+			y: 7.00d
+		}
+	]
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "5A7DDC609DFA7F52"
+			linked_quest: "4B5D6542097BD565"
+			shape: "gear"
+			size: 2.0d
+			x: 8.00d
+			y: 0.00d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"4B537C1393006CC9"
+			]
+			description: [
+				"Two things happen in this chapter:"
+				"§b1.§r You run the Small Honkai Reactor, in the chapter Reactors and fuels. Keep its Hot Honkai Coolant: the research Coolant Heat Exchange Return needs 1,000 mB of it."
+				"§b2.§r You press Soulium into a dense material for the normal HDV Machine Casing."
+			]
+			icon: "hk3gtl:voltage_machine_casing_hrv"
+			id: "4B5BB686117E9636"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Small Reactor and Ultra-Dense Soulium"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B552BF555D4D496"
+					item: "hk3gtl:voltage_machine_casing_hrv"
+					type: "item"
+				}
+			]
+			title: "From HRV to HDV"
+			x: 0.00d
+			y: -4.00d
+		}
+		{
+			dependencies: [
+				"4B533F8487401E97"
+				"4B549F63C308765B"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · HCV Power"
+				"Used for: Acousto Optic Tuning Array, Resonant Load Feedback Unit."
+				""
+				"§8Needs quests of other chapters: Constraint Gradient Composite · all shapes (HCV), Resonance Oriented Lattice · all shapes (HRV)"
+			]
+			icon: "hk3gtl:piezoelectric_resonator_blank"
+			id: "4B503EFA5225F3C4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Quartz working layer and partition electrode"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5816E536DBBF91"
+					item: "hk3gtl:piezoelectric_resonator_blank"
+					type: "item"
+				}
+			]
+			title: "Piezoelectric Resonator Blank"
+			x: 0.00d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B503EFA5225F3C4"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · circuit in JEI · HCV Power"
+				"Stays in the machine: Circuit Lithography Mask. Uses 4 HW/t."
+				"Used for: Differential Resonance Bridge, Clock Phase Recovery Module, Rhythmic Coupling Processor Assembly, Honkai Resonance Processor and 12 more."
+			]
+			icon: "hk3gtl:acousto_optic_tuning_array"
+			id: "4B5052A9566B64E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D0F2612679306"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Bring the two substrates together"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5C2DB0094A0441"
+					item: "hk3gtl:acousto_optic_tuning_array"
+					type: "item"
+				}
+			]
+			title: "Acousto Optic Tuning Array"
+			x: 2.60d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5052A9566B64E1"
+			]
+			description: ["§bSymmetric Multichip Interconnect Bridge, Clock Phase Recovery Module§r: Suprachronal Assembly Line · HCV Power"]
+			icon: "hk3gtl:clock_phase_recovery_module"
+			id: "4B5DED5BB1729D01"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7D1F2659C94205"
+					item: "hk3gtl:symmetric_multichip_interconnect_bridge"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D485BD1D9D36B"
+					item: "hk3gtl:clock_phase_recovery_module"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B540A449A098A82"
+					item: "hk3gtl:symmetric_multichip_interconnect_bridge"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B5CF9663D71D098"
+					item: "hk3gtl:clock_phase_recovery_module"
+					type: "item"
+				}
+			]
+			title: "Circuit components · HDV"
+			x: 24.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5052A9566B64E1"
+				"4B523DAF3EE00C05"
+			]
+			description: [
+				"Made in: Suprachronal Assembly Line · HCV Power"
+				"Used for: HIP Pressure Reference Fixture, Reactor Stabilizer, Axial Magnetic Thrust Assembly, Soulium Lattice Supercomputer and 20 more."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · HCV (HRV)"
+			]
+			icon: "hk3gtl:differential_resonance_bridge"
+			id: "4B5A28EDC18413DB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Working readings are retained along with the reference readings"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "4B517C1FB9A59328"
+					item: "hk3gtl:differential_resonance_bridge"
+					type: "item"
+				}
+			]
+			title: "Differential Resonance Bridge"
+			x: 5.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B57416F9F323919"
+				"4B549F63C308765B"
+				"4B598D3600DC6623"
+			]
+			description: [
+				"Made in: Precision Assembler · HCV Power"
+				"Used for: HIP Pressure Reference Fixture, HDV Machine Casing, Electrohydraulic Servo Spool, Electric Piston (HRV) and 4 more."
+				""
+				"§8Needs quests of other chapters: Soulium Microchannel Manifold (HCV), Resonance Oriented Lattice · all shapes (HRV), Ceramic Bellows Seal (HRV)"
+			]
+			icon: "hk3gtl:pulsation_buffer_valve_group"
+			id: "4B56D75318E2AB67"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Leave buffer volume for fluid circuits"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5A6A098FE0EDE8"
+					item: "hk3gtl:pulsation_buffer_valve_group"
+					type: "item"
+				}
+			]
+			title: "Pulsation Buffer Valve Group"
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5A28EDC18413DB"
+				"4B52CFD71DFDD8B7"
+				"4B5DED5BB1729D01"
+			]
+			description: [
+				"§bAxial Magnetic Thrust Assembly§r: In addition to the radial support, it also receives the axial load"
+				"The radial bearing supports the shaft, while the thrust magnetic core and load ring bear the axial load. Fit each assembly with an independent differential readout to continuously monitor bearing clearance."
+				"§bSoulium Lattice Supercomputer§r: Suprachronal Assembly Line · HCV Power"
+				"Used for: Soulium Lattice Mainframe, Quantum Bridge Processor, Matter Reconstruction Research Institute, HIP Pressure Reference Fixture, Laminate Registration Fixture and 8 more."
+				"§bRhythmic Coupling Processor Assembly§r: Suprachronal Assembly Line · HCV Power"
+				"Used for: Four Quadrant Servo Drive Module, Rhythmic Coupling Supercomputer."
+				"§bHonkai Resonance Processor§r: Suprachronal Assembly Line · HCV Power"
+				"Used for: Honkai Resonance Processor Assembly."
+				""
+				"§8Needs quests of other chapters: Ceramic Magnetic Bearing (HRV)"
+			]
+			icon: "hk3gtl:honkai_resonance_processor"
+			id: "4B5E81E604C4DFC4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DAAE211A18BBD"
+					item: "hk3gtl:axial_magnetic_thrust_assembly"
+					type: "item"
+				}
+				{
+					id: "5A7DE8400FFD7C8B"
+					item: "hk3gtl:hrv_computer"
+					type: "item"
+				}
+				{
+					id: "5A7D805E91B49376"
+					item: "hk3gtl:rhythmic_coupling_assembly"
+					type: "item"
+				}
+				{
+					id: "5A7D6B49B67D5442"
+					item: "hk3gtl:honkai_resonance_processor"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "Three circuits, made with HCV power"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B58ECE323CCA69C"
+					item: "hk3gtl:axial_magnetic_thrust_assembly"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B517DBD20AB2313"
+					item: "hk3gtl:hrv_computer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B54F99C6D4D927F"
+					item: "hk3gtl:rhythmic_coupling_assembly"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5AF6C1A9A26170"
+					item: "hk3gtl:honkai_resonance_processor"
+					type: "item"
+				}
+			]
+			title: "Circuits · HDV"
+			x: 27.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5E81E604C4DFC4"
+				"4B57DD0F01E336D7"
+				"4B56D75318E2AB67"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (HRV)§r: Suprachronal Assembly Line · HRV Power"
+				"Used for: Electric Motor (HDV), Laminate Registration Fixture, Robot Arm (HRV), Conveyor Module (HRV), Electric Pump (HRV) and 1 more."
+				"§bElectric Piston (HRV)§r: Suprachronal Assembly Line · HRV Power"
+				"Used for: Electric Piston (HDV), Robot Arm (HRV)."
+				"§bElectric Pump (HRV)§r: Suprachronal Assembly Line · HRV Power"
+				"Used for: Electrohydraulic Servo Spool, Electric Pump (HDV)."
+				"§bConveyor Module (HRV)§r: Suprachronal Assembly Line · HRV Power"
+				"Used for: Conveyor Module (HDV)."
+				"§bRobot Arm (HRV)§r: Suprachronal Assembly Line · HRV Power"
+				"Used for: Robot Arm (HDV)."
+				""
+				"§8Needs quests of other chapters: The five parts · HCV (HRV)"
+			]
+			icon: "hk3gtl:robot_arm_hrv"
+			id: "4B53882AB0A61FC3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DCEADA04796A2"
+					item: "hk3gtl:electric_motor_hrv"
+					type: "item"
+				}
+				{
+					id: "5A7D4C36767181D6"
+					item: "hk3gtl:electric_piston_hrv"
+					type: "item"
+				}
+				{
+					id: "5A7DCE309DC2E35E"
+					item: "hk3gtl:electric_pump_hrv"
+					type: "item"
+				}
+				{
+					id: "5A7DFA2C4132B348"
+					item: "hk3gtl:conveyor_module_hrv"
+					type: "item"
+				}
+				{
+					id: "5A7D1D5E62416FE6"
+					item: "hk3gtl:robot_arm_hrv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5A4C13EAB58F5D"
+					item: "hk3gtl:electric_motor_hrv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5E87D11A92DB09"
+					item: "hk3gtl:electric_piston_hrv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B51302FF013D64D"
+					item: "hk3gtl:electric_pump_hrv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5C1D779D6FD926"
+					item: "hk3gtl:conveyor_module_hrv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5145B7B165141C"
+					item: "hk3gtl:robot_arm_hrv"
+					type: "item"
+				}
+			]
+			title: "The five parts · HRV"
+			x: 29.80d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5E81E604C4DFC4"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (HRV)§r: Suprachronal Assembly Line · HRV Power"
+				"Used for: Sensor (HDV), Resonant Load Feedback Unit, Hermetic Differential Optical Bus, Matter Reconstruction Research Institute, Laminate Registration Fixture and 1 more."
+				"§bEmitter (HRV)§r: Suprachronal Assembly Line · HRV Power"
+				"Used for: Emitter (HDV), Hermetic Differential Optical Bus, Matter Reconstruction Research Institute, Field Generator (HRV)."
+				"§bField Generator (HRV)§r: Suprachronal Assembly Line · HRV Power"
+				"Used for: Field Generator (HDV)."
+			]
+			icon: "hk3gtl:field_generator_hrv"
+			id: "4B58ACB0B3D42869"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D8D201FA9C3EC"
+					item: "hk3gtl:sensor_hrv"
+					type: "item"
+				}
+				{
+					id: "5A7DA5C2313DF54A"
+					item: "hk3gtl:emitter_hrv"
+					type: "item"
+				}
+				{
+					id: "5A7DDC7B7ADAB83B"
+					item: "hk3gtl:field_generator_hrv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5FA4B6F80DD2C6"
+					item: "hk3gtl:sensor_hrv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B53DB33732057EB"
+					item: "hk3gtl:emitter_hrv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B52117D0A468B97"
+					item: "hk3gtl:field_generator_hrv"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · HRV"
+			x: 29.80d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B50BFC4F68E1880"
+			]
+			description: [
+				"First run one batch in the Small Honkai Reactor."
+				"Put in: 1 Fuel Encapsulation Part, 8 Paper and 1,000 mB Hot Honkai Coolant. Also leave 1 Honkai Reference Sample in the machine. Only the Paper and Hot Honkai Coolant are used up."
+				"The HDV material and the first QSV circuits need this research. It also unlocks a recipe that cools the hot coolant again."
+				"Research cost: 90 Research Points, or MAX Circuit × 2 and Steel Plate × 32 (a higher-tier institute can ask for more materials)."
+				"Research power: 8,053,063,680 EU/t (HBV), from your wireless grid. Any Research Institute."
+				""
+				"§8Needs quests of other chapters: Small Honkai Reactor Fuels (Reactors)"
+			]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B569369C14396CA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-HLC · Honkai Sample Spectrum Analysis Array · Programmed Circuit 12 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:conducting_composite"
+					id: "4B509E5D0C54E4CC"
+					tags: ["hk3gtl_quest_rn_hlc"]
+					title: "Complete Coolant Heat Exchange and Return Flow"
+					type: "custom"
+				}
+			]
+			title: "Coolant Heat Exchange Return"
+			x: 0.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5FCABEEB611F12"
+			]
+			description: [
+				"§bBundles.§r An Assembler splits a 4x, 8x or 16x bundle back into single rods, new or spent."
+				"§b1. Spent rods.§r In the Stabilization Medium Regeneration Tower, 4 spent Honkai Fuel Rods become 8 Recovered Fuel Casing Material, 8 Inactive Fuel Residue and some waste fluid."
+				"§b2. New casings.§r In the same tower, 4 recovered material and 8 carbon dust make 1 Honkai Fuel Rod Casing."
+				"§b3. Waste.§r The same tower solidifies the waste fluid into more residue. The Honkai Centrifugal Separation Center turns the residue into ash."
+				""
+				"§8Needs quests of other chapters: Deactivated Fuel Reprocessing (Reactors)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:recovered_fuel_casing_material"
+			id: "4B517C8BFA0855D3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Split bundles and use spent rods again"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B550E7A43DAF2D0"
+					item: "hk3gtl:recovered_fuel_casing_material"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_hdv_p25"]
+					type: "item"
+				}
+			]
+			title: "Fuel Rod Recycling"
+			x: 0.00d
+			y: 9.20d
+		}
+		{
+			dependencies: [
+				"4B56D75318E2AB67"
+				"4B5E81E604C4DFC4"
+			]
+			description: [
+				"§bStress Relief Conditioning Bath§r: Soulium Precursor Preparation Vessel · HCV Power"
+				"Also gives: Spent Soulium Solvent."
+				"§bHIP Sealing Capsule§r: Soulium Polymerization Die Caster · circuit in JEI · HCV Power"
+				"§bSoulium Diffusion Bonding Interlayer§r: Soulium Precision Processing Center · HCV Power"
+				"Stays in the machine: Soulium Microstructure Template."
+				"§bHIP Pressure Reference Fixture§r: Assembler · HCV Power"
+			]
+			icon: "hk3gtl:voltage_machine_casing_hdv"
+			id: "4B5959B17D970531"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "What its first steps use up"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5AE0C2953542FA"
+					item: "hk3gtl:soulium_diffusion_bonding_interlayer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5BAA17C2672EA4"
+					item: "hk3gtl:hip_sealing_capsule"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B50D5954BBE3CC9"
+					item: "hk3gtl:hip_pressure_reference_fixture"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:voltage_machine_casing_hdv"
+					id: "4B5215FC36B3B773"
+					tags: ["hk3gtl_quest_hdv_m04"]
+					title: "Complete one batch: Honkai Stress Conditioning Fluid"
+					type: "custom"
+				}
+			]
+			title: "Before the new material · HDV"
+			x: 12.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B569369C14396CA"
+				"4B5959B17D970531"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bUltradense Loadbearing Soulium Process Intermediate 1§r: Soulium Polymerization Die Caster · HRV Power"
+				"Also gives: Collapsed HIP Capsule. Stays in the machine: HIP Pressure Reference Fixture. Uses 64 HW/t."
+				"§bUltradense Loadbearing Soulium Process Intermediate 2§r: Soulium Reconstruction Annealing Furnace · HRV Power"
+				"Stays in the machine: Soulium Microstructure Template. Uses 64 HW/t."
+				"§bUltradense Loadbearing Soulium Process Intermediate 3§r: Soulium Reconstruction Annealing Furnace · HRV Power"
+				"Also gives: Hot Honkai Coolant, Spent Stress Relief Conditioning Bath. Stays in the machine: HIP Pressure Reference Fixture. Uses 128 HW/t."
+				"§bUltradense Loadbearing Soulium Billet§r: Soulium Precision Processing Center · HRV Power"
+				"Also gives: Spent Honkai Interface Carrier. Uses 32 HW/t."
+				"§bFaster way:§r with HDV power, the Processing Center does the annealing, the stress relief and the finishing in one step."
+			]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_billet"
+			id: "4B59CDBAD5570CEB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7DF7BC121AB3FE"
+					item: "hk3gtl:ultradense_loadbearing_soulium_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B59E23B6894862D"
+					item: "hk3gtl:ultradense_loadbearing_soulium_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B544B7F1D2C1886"
+					item: "hk3gtl:ultradense_loadbearing_soulium_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B54CC989DB45BF9"
+					item: "hk3gtl:ultradense_loadbearing_soulium_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5110CCAC0EE4FC"
+					item: "hk3gtl:ultradense_loadbearing_soulium_billet"
+					type: "item"
+				}
+			]
+			title: "Ultradense Loadbearing Soulium Billet"
+			x: 15.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B59CDBAD5570CEB"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bUltradense Loadbearing Soulium Plate§r: Soulium Precision Processing Center · HRV Power"
+				"Stays in the machine: HIP Pressure Reference Fixture."
+				"§bUltradense Loadbearing Soulium Rod§r: Soulium Precision Processing Center · HRV Power"
+				"§bUltradense Loadbearing Soulium Frame Component§r: Assembler · HRV Power"
+				"§bUltradense Loadbearing Soulium: Ring, Foil, Composite Fine Wire§r: Soulium Precision Processing Center · HRV Power"
+			]
+			icon: "hk3gtl:ultradense_loadbearing_soulium_fine_wire"
+			id: "4B5783CCFC1B8D2D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B52AB748A9F5659"
+					item: "hk3gtl:ultradense_loadbearing_soulium_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5FB7A3FE5221DB"
+					item: "hk3gtl:ultradense_loadbearing_soulium_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5020B74BC12E66"
+					item: "hk3gtl:ultradense_loadbearing_soulium_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5BEE22E673454E"
+					item: "hk3gtl:ultradense_loadbearing_soulium_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B512FC496D7E9A8"
+					item: "hk3gtl:ultradense_loadbearing_soulium_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B56509ADE56840B"
+					item: "hk3gtl:ultradense_loadbearing_soulium_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Ultradense Loadbearing Soulium · all shapes"
+			x: 17.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5783CCFC1B8D2D"
+			]
+			description: [
+				"Made in: Assembler · HRV Power"
+				"First finish the researches Soulium Precision Machining and Coolant Heat Exchange Return."
+				"This quest asks for 16 casings, because your first ones went into the Processing Center."
+			]
+			icon: "hk3gtl:voltage_machine_casing_hdv"
+			id: "4B5FD3C3095F875E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "56BA382F3B5DE383"
+					item: "hk3gtl:voltage_machine_casing_hdv"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Standard recipes use HRV power"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5070BE943FB477"
+					item: "hk3gtl:voltage_machine_casing_hdv"
+					type: "item"
+				}
+			]
+			title: "HDV Machine Casing"
+			x: 20.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5FD3C3095F875E"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 HDV Machine Casing gives back 1 HRV Machine Casing, 16 plates, 2 frame components, 16 rings and 28 Ultradense Loadbearing Soulium Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 64 scrap become 384 Recovered Fraction and 128 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Polymerization Die Caster, 64 Recovered Fraction and fresh material make 16 Ultradense Loadbearing Soulium Process Intermediate 1. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Honkai Centrifugal Separation Center turns 128 tailings into 16 Ashes."
+				"§bAlso worth saving.§r The Die Caster repairs 32 Collapsed HIP Capsules into 24 HIP Sealing Capsules. The Regeneration Tower gives back three quarters of the spent stress-relief bath."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:ultradense_loadbearing_soulium_classified_scrap"
+			id: "4B573B18A38E0020"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "7592F5FE9F06C352"
+					item: "hk3gtl:ultradense_loadbearing_soulium_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "HDV Recycling"
+			x: 2.20d
+			y: 9.20d
+		}
+		{
+			dependencies: [
+				"4B5042942BCE6960"
+				"4B5CF2EB987405D1"
+			]
+			description: [
+				"§b1. The bench:§r build the Precision Detector Calibration Bench: Assembler, Programmed Circuit 3. Its structure needs 1,851 HBV Machine Casings."
+				"§b2. The test:§r run one batch in it with Programmed Circuit 1. The Prototype Honkai Detector comes back with a Honkai Detector Calibration Report."
+				"Each new detector uses up 4 reports, so run more batches."
+				"Research cost: 50 research points, or MAX Circuit × 2, Steel Plate × 24 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,013,265,920 EU/t (MAX), from your wireless grid. Any Research Institute."
+				""
+				"§8Needs quests of other chapters: Starter Circuit Adaptation (HCV), Sample Spectrum Analysis (HBV)"
+			]
+			icon: "hk3gtl:liquid_honkai_detector"
+			id: "4B5AFD2871AE846D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-DMT · Precision Detector Calibration Bench · Programmed Circuit 1"
+			tasks: [
+				{
+					id: "4B5A55D0C1A70001"
+					item: "hk3gtl:honkai_detector_calibration_bench"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:liquid_honkai_detector"
+					id: "4B55C052C4234D90"
+					tags: ["hk3gtl_quest_rn_dmt"]
+					title: "Complete Detector Calibration"
+					type: "custom"
+				}
+			]
+			title: "Detector Calibration"
+			x: 0.00d
+			y: 4.00d
+		}
+		{
+			dependencies: [
+				"4B569369C14396CA"
+				"4B5FCABEEB611F12"
+			]
+			description: [
+				"Your team must first run one batch of each of these recipes:"
+				"§b1.§r Spent Stabilizing Medium Regeneration: Honkai Centrifugal Separation Center, Programmed Circuit 2."
+				"§b2.§r Hot Coolant Reconditioning: Honkai Centrifugal Separation Center, Programmed Circuit 3."
+				"§b3.§r Spent fuel rod recycling: Stabilization Medium Regeneration Tower, Programmed Circuit 2."
+				"Then carry 3 Paper in your inventory and start the audit in the Research Institute itself. It needs MAX power."
+				"It unlocks better recycling recipes in the Regeneration Tower."
+				"Research cost: 90 Research Points, or MAX Circuit × 2 and Steel Plate × 32 (a higher-tier institute can ask for more materials)."
+				"Research power: 8,053,063,680 EU/t (HBV), from your wireless grid. Any Research Institute."
+				""
+				"§8Needs quests of other chapters: Deactivated Fuel Reprocessing (Reactors)"
+			]
+			icon: "hk3gtl:separation_filter"
+			id: "4B5DE41A832D8754"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-OPR · Honkai Phenomena Research Institute"
+			tasks: [
+				{
+					icon: "hk3gtl:separation_filter"
+					id: "4B5A60A224A3F151"
+					tags: ["hk3gtl_quest_rn_opr"]
+					title: "Complete Process Fluid Loss Optimization"
+					type: "custom"
+				}
+			]
+			title: "Process Fluid Loss Optimization"
+			x: 2.60d
+			y: 1.00d
+		}
+	]
+	subtitle: ["Voltage 4 of 16 after MAX"]
+	title: "HDV · Dense Voltage"
+}

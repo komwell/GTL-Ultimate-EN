@@ -1,0 +1,33 @@
+{
+  "uuid": "1816ce90-4c81-4165-82ed-6d4ec657bfe8",
+  "entries": [
+    {
+      "key": "{\"#c\":\"ae2:i\",id:\"gtlcore:dimensionally_transcendent_casing\"}",
+      "amount": "15342"
+    },
+    {
+      "key": "{\"#c\":\"ae2:i\",id:\"gtlcore:graviton_field_constraint_casing\"}",
+      "amount": "1965"
+    },
+    {
+      "key": "{\"#c\":\"ae2:i\",id:\"gtlcore:hyper_mechanical_casing\"}",
+      "amount": "3342"
+    },
+    {
+      "key": "{\"#c\":\"ae2:i\",id:\"gtlcore:iridium_casing\"}",
+      "amount": "6510"
+    },
+    {
+      "key": "{\"#c\":\"ae2:i\",id:\"gtlcore:space_elevator_mechanical_casing\"}",
+      "amount": "8740"
+    },
+    {
+      "key": "{\"#c\":\"ae2:i\",id:\"kubejs:glowing_iron_pillar\"}",
+      "amount": "2750"
+    },
+    {
+      "key": "{\"#c\":\"ae2:i\",id:\"kubejs:neutronium_pipe_casing\"}",
+      "amount": "1040"
+    }
+  ]
+}

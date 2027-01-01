@@ -1,0 +1,12 @@
+{
+	id: "60451CA31F0346D8"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{ item: "gt_shanhai:primordial_biological_core" }
+		{ item: "gt_shanhai:primordial_abyssal_refinery" }
+		{ item: "gt_shanhai:taixu_smelting_furnace" }
+		{ item: "gt_shanhai:primordial_molecular_rift_core" }
+	]
+	title: "Intermediate Primordial Modules"
+}

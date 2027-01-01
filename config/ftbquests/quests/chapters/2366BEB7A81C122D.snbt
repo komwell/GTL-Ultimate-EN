@@ -427,7 +427,7 @@
 				"43A7282802A06626"
 				"4F87B7DA47087F97"
 			]
-			description: ["§fHave §bBioware Processing Cores§f, HASoC and flux ready before starting."]
+			description: ["§fHave §bBioware Processing Cores§f, HASoC and Mutated Living Solder ready before starting."]
 			id: "5E7F20C5F8530E1E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -725,7 +725,7 @@
 			]
 			description: [
 				"§fAlign the module base and connector §bexactly§f with the elevator."
-				"§fEach tier above UV multiplies duration by 0.8. Each motor tier quadruples the parallel cap."
+				"§fEach elevator voltage tier above UV multiplies the duration by 0.8. Each Space Elevator Power Module tier multiplies the parallel cap by 4."
 			]
 			id: "31EDE3D976DE5A33"
 			quest_enhance_disable_scroll_paging: false
@@ -767,7 +767,7 @@
 		}
 		{
 			dependencies: ["31EDE3D976DE5A33"]
-			description: ["§fCollect alien algae, tellurium and enriched naquadah. Use infused gold dust for the Mk II motor upgrade."]
+			description: ["§fCollect alien algae, tellurium and enriched naquadah. Keep the infused gold dust for the Space Elevator Power Module MK2.\n§fEach recipe needs §b16 drones§f. They are not consumed."]
 			id: "6D83BAAC7DB34D51"
 			quest_enhance_disable_scroll_paging: false
 			shape: "pentagon"
@@ -897,9 +897,9 @@
 				"035C470213E8B4DB"
 			]
 			description: [
-				"§fExtensions connect only when both the main unit and motor module are powered on.\n§fCircuit §62§f in the input bus waives computation."
-				"§cDon't change the base duration with a configurable hatch."
-				"§fPress §bM§f in the JEI structure preview to see every module.\n§fThe motor module sets parallel capacity; tower voltage sets speed."
+				"§fExtensions connect only when both the main unit and its Power Modules are powered on.\n§fCircuit §62§f in the input bus waives computation."
+				"§cDo not fit any maintenance hatch: the elevator does not form with one."
+				"§fPress §bM§f in the JEI structure preview to see every module.\n§fThe Power Modules set parallel capacity; tower voltage sets speed."
 			]
 			hide_dependent_lines: true
 			id: "7A7C73D046390488"

@@ -1,0 +1,736 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_15"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_civ"
+	id: "4B5A7F0760EDDB2A"
+	images: [
+		{
+			height: 6.38d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 1.50d
+			y: -0.07d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 1.50d
+			y: -3.60d
+		}
+		{
+			height: 4.68d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.64d
+			x: 11.30d
+			y: 0.00d
+		}
+		{
+			height: 1.14d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.13d
+			x: 11.30d
+			y: -2.80d
+		}
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.59d
+			x: 22.20d
+			y: 0.00d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 22.20d
+			y: -3.40d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.19d
+			x: 2.00d
+			y: 6.45d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 2.00d
+			y: 4.25d
+		}
+	]
+	order_index: 15
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "5A7D4327B6E3FBE3"
+			linked_quest: "4B5E0F6DC2D857F5"
+			shape: "gear"
+			size: 2.0d
+			x: 2.80d
+			y: 0.00d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"4B586D17875499F0"
+			]
+			description: [
+				"The new material is made of four modules: conducting, confining, reconstructing and cognitive. Make each one apart, then join them."
+				"This chapter also builds the last Research Institute, the Civilization Cognition Dome."
+			]
+			icon: "hk3gtl:voltage_machine_casing_wsv"
+			id: "4B5DC75B96526111"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Co-assembly of the four systems: Energy-Conduction, Constraint, Reconstruction, and Cognition"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B52786F32408A41"
+					item: "hk3gtl:voltage_machine_casing_wsv"
+					type: "item"
+				}
+			]
+			title: "From WSV to CIV"
+			x: 0.00d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B52C7B2C8A73F92"
+				"4B5949A42E56A093"
+			]
+			description: [
+				"§bQuadrisystem Interoperability Backplane§r: Soulium Precision Processing Center · WSV Power"
+				"Also gives: Hot Honkai Coolant. Stays in the machine: Circuit Lithography Mask. Uses 112 HW/t."
+				"§bQuadrisystem Thermal Exchange Hub§r: Precision Assembler · WSV Power"
+				"Also gives: Hot Honkai Coolant. Uses 96 HW/t."
+				"§bQuadrisystem State Reconciler§r: Circuit Assembly Line · WSV Power"
+				"Uses 208 HW/t."
+				"§bDomain Interlocked Manipulator Core§r: Precision Assembler · WSV Power"
+				"Uses 112 HW/t."
+				""
+				"§8Needs quests of other chapters: Circuits · WSV (WSV)"
+			]
+			icon: "hk3gtl:quadrisystem_thermal_exchange_hub"
+			id: "4B52162F5A7D0B45"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7DCDEC7936EEF4"
+					item: "hk3gtl:quadrisystem_interoperability_backplane"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DD739DED86D57"
+					item: "hk3gtl:quadrisystem_state_reconciler"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DB6E2787B3BDA"
+					item: "hk3gtl:domain_interlocked_manipulator_core"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D0BDB80BABC5C"
+					item: "hk3gtl:quadrisystem_thermal_exchange_hub"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5DE98196D58242"
+					item: "hk3gtl:quadrisystem_interoperability_backplane"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B540EBE2A0C7C0D"
+					item: "hk3gtl:quadrisystem_state_reconciler"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5DC2E2DE669B78"
+					item: "hk3gtl:domain_interlocked_manipulator_core"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5ACBC1EDC96332"
+					item: "hk3gtl:quadrisystem_thermal_exchange_hub"
+					type: "item"
+				}
+			]
+			title: "Circuit components · CIV"
+			x: 19.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B52162F5A7D0B45"
+			]
+			description: [
+				"§bTerminal Computation Processor Mainframe§r: Suprachronal Assembly Line · WSV Power"
+				"Used for: W14 · Civilization Cycle Model, W09 · Civilization Consensus Archive, W11 · Distributed Industrial Contract, W13 · Bounded Research Model, W15 · Tree-Sea Audience Credential and 1 more."
+				"§bCivilization Endurance Supercomputer§r: Circuit Assembly Line · WSV Power"
+				"Used for: Electric Pump (CIV), Field Generator (CIV), Perennial Handover Checkpoint Core, Civilization Endurance Mainframe, Conveyor Module (CIV) and 5 more."
+			]
+			icon: "hk3gtl:civ_computer"
+			id: "4B5A1B643F27B96F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D314E04D2616D"
+					item: "hk3gtl:terminal_computation_processor_mainframe"
+					type: "item"
+				}
+				{
+					id: "5A7DDF72ADBB17B2"
+					item: "hk3gtl:civ_computer"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "From the first processor to the mainframe"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5971B79C005A47"
+					item: "hk3gtl:terminal_computation_processor_mainframe"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5C1953329673DE"
+					item: "hk3gtl:civ_computer"
+					type: "item"
+				}
+			]
+			title: "Circuits · CIV"
+			x: 22.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5A1B643F27B96F"
+				"4B5FC954E717BFB4"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (CIV)§r: Assembler · WSV Power"
+				"Used for: Electric Pump (CIV), Conveyor Module (CIV), Robot Arm (CIV), Electric Piston (CIV), W14 · Civilization Cycle Model and 6 more."
+				"§bElectric Piston (CIV)§r: Assembler · WSV Power"
+				"Used for: Robot Arm (CIV), Electric Piston (CEV)."
+				"§bElectric Pump (CIV)§r: Assembler · WSV Power"
+				"Used for: W14 · Civilization Cycle Model, Electric Pump (CEV), W09 · Civilization Consensus Archive, W11 · Distributed Industrial Contract, W13 · Bounded Research Model and 2 more."
+				"§bConveyor Module (CIV)§r: Assembler · WSV Power"
+				"Used for: Conveyor Module (CEV)."
+				"§bRobot Arm (CIV)§r: Assembler · WSV Power"
+				"Used for: W14 · Civilization Cycle Model, Industrial Work Drone, Robot Arm (CEV), W09 · Civilization Consensus Archive, W11 · Distributed Industrial Contract and 2 more."
+				""
+				"§8Needs quests of other chapters: The five parts · WSV (WSV)"
+			]
+			icon: "hk3gtl:robot_arm_civ"
+			id: "4B5AA2239404F68C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D7FC443A50117"
+					item: "hk3gtl:electric_motor_civ"
+					type: "item"
+				}
+				{
+					id: "5A7DEA29536165A9"
+					item: "hk3gtl:electric_piston_civ"
+					type: "item"
+				}
+				{
+					id: "5A7D3777434B1724"
+					item: "hk3gtl:electric_pump_civ"
+					type: "item"
+				}
+				{
+					id: "5A7DD590B8669F70"
+					item: "hk3gtl:conveyor_module_civ"
+					type: "item"
+				}
+				{
+					id: "5A7D23DB70323F97"
+					item: "hk3gtl:robot_arm_civ"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B57399DFE96293A"
+					item: "hk3gtl:electric_motor_civ"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B572A45C9519A5E"
+					item: "hk3gtl:electric_piston_civ"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B529E6F52FB0BAD"
+					item: "hk3gtl:electric_pump_civ"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5B3AB5CF1B9A4F"
+					item: "hk3gtl:conveyor_module_civ"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B512A52BB3F7D16"
+					item: "hk3gtl:robot_arm_civ"
+					type: "item"
+				}
+			]
+			title: "The five parts · CIV"
+			x: 24.80d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5A1B643F27B96F"
+				"4B5DD049049F9406"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (CIV)§r: Assembler · WSV Power"
+				"Used for: Spatial Probe, Sensor (CEV), W14 · Civilization Cycle Model, Unmanned Resource Probe, W09 · Civilization Consensus Archive and 5 more."
+				"§bEmitter (CIV)§r: Assembler · WSV Power"
+				"Used for: Spatial Probe, Emitter (CEV), W14 · Civilization Cycle Model, W09 · Civilization Consensus Archive, W11 · Distributed Industrial Contract and 5 more."
+				"§bField Generator (CIV)§r: Assembler · WSV Power"
+				"Used for: Field Generator (CEV), W14 · Civilization Cycle Model, World Maintenance Specimen, W09 · Civilization Consensus Archive, W11 · Distributed Industrial Contract and 4 more."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · WSV (WSV)"
+			]
+			icon: "hk3gtl:field_generator_civ"
+			id: "4B56BA011C237249"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D22E9E797540E"
+					item: "hk3gtl:sensor_civ"
+					type: "item"
+				}
+				{
+					id: "5A7D408BF062F43B"
+					item: "hk3gtl:emitter_civ"
+					type: "item"
+				}
+				{
+					id: "5A7D91A2C566E699"
+					item: "hk3gtl:field_generator_civ"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5B90045D0BF7B4"
+					item: "hk3gtl:sensor_civ"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5B89053B236A08"
+					item: "hk3gtl:emitter_civ"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B520CD783EABFBB"
+					item: "hk3gtl:field_generator_civ"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · CIV"
+			x: 24.80d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5D42853DBE1968"
+				"4B588F9018481E6F"
+			]
+			description: [
+				"§bQuadrisystem Interface Couplant§r: Soulium Precursor Preparation Vessel · WSV Power"
+				"Uses 64 HW/t."
+				"§bFour System Isolation Backplane§r: Soulium Precision Processing Center · WSV Power"
+				"Uses 64 HW/t."
+				""
+				"§8Needs quests of other chapters: Civilization Engineering Acceptance Methodology (WFV), Worldstabilizing Confinement Shell · all shapes (WSV)"
+			]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B5E9B11E6FC3F4A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "What its first steps use up"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5183A214C18B85"
+					item: "hk3gtl:four_system_isolation_backplane"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:nano_ceramic"
+					id: "4B5276BBE0E3A66B"
+					tags: ["hk3gtl_quest_civ_n02"]
+					title: "Complete 1 batch: Quadrisystem Interface Couplant"
+					type: "custom"
+				}
+			]
+			title: "Before the new material · CIV"
+			x: 7.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5E9B11E6FC3F4A"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bCivilization Quadrisystem Matrix Process Intermediate 1§r: Soulium Precision Processing Center · WSV Power"
+				"Uses 576 HW/t."
+				"§bCivilization Quadrisystem Matrix Process Intermediate 2§r: Honkai-Resistant Coating Array · WSV Power"
+				"Uses 576 HW/t."
+				"§bCivilization Quadrisystem Matrix Process Intermediate 3§r: Supercritical Crafting Unit · WSV Power"
+				"Uses 640 HW/t."
+				"§bCivilization Quadrisystem Matrix Process Intermediate 4§r: Soulium Precision Processing Center · WSV Power"
+				"Uses 640 HW/t."
+				"§bCivilization Quadrisystem Matrix Process Intermediate 5§r: Soulium Polymerization Die Caster · WSV Power"
+				"Uses 768 HW/t."
+				"§bCivilization Quadrisystem Matrix Billet§r: Soulium Precision Processing Center · WSV Power"
+				"Also gives: Hot Honkai Coolant. Uses 512 HW/t."
+			]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_billet"
+			id: "4B581957530663C4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7DED6D20D317F7"
+					item: "hk3gtl:civilization_quadrisystem_matrix_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B58D4D87EBA5869"
+					item: "hk3gtl:civilization_quadrisystem_matrix_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5B31D59A7DB423"
+					item: "hk3gtl:civilization_quadrisystem_matrix_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5901C0CB15E41B"
+					item: "hk3gtl:civilization_quadrisystem_matrix_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5C38947CE47003"
+					item: "hk3gtl:civilization_quadrisystem_matrix_stage_4"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5C9BC1F8B2EB57"
+					item: "hk3gtl:civilization_quadrisystem_matrix_stage_5"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B56A6FD26C9D675"
+					item: "hk3gtl:civilization_quadrisystem_matrix_billet"
+					type: "item"
+				}
+			]
+			title: "Civilization Quadrisystem Matrix Billet"
+			x: 10.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B581957530663C4"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bCivilization Quadrisystem Matrix: Plate, Rod, Frame Component, Ring, Foil, Composite Fine Wire§r: Soulium Precision Processing Center · WSV Power"
+				"Stays in the machine: Soulium Microstructure Template. Uses 416 HW/t."
+			]
+			icon: "hk3gtl:civilization_quadrisystem_matrix_fine_wire"
+			id: "4B52C7B2C8A73F92"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B57D7E7C6D0E1BA"
+					item: "hk3gtl:civilization_quadrisystem_matrix_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B52E2D49D6C9F5B"
+					item: "hk3gtl:civilization_quadrisystem_matrix_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5D24FA0B039DE1"
+					item: "hk3gtl:civilization_quadrisystem_matrix_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B59710FB5CCDE66"
+					item: "hk3gtl:civilization_quadrisystem_matrix_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5F122D43C47633"
+					item: "hk3gtl:civilization_quadrisystem_matrix_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B50F7715FD468EC"
+					item: "hk3gtl:civilization_quadrisystem_matrix_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Civilization Quadrisystem Matrix · all shapes"
+			x: 12.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B52C7B2C8A73F92"
+				"4B586D17875499F0"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · WSV Power"
+				"Each one is built around 1 WSV Machine Casing."
+				"§6Automate it:§r one of each HK3 machine takes about 58,000 of them in all. Each CEV Machine Casing also takes 1."
+				""
+				"§8Needs quests of other chapters: WSV Machine Casing (WSV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_civ"
+			id: "4B5C0187E115F91B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "3DCB4284EEAC781F"
+					item: "hk3gtl:voltage_machine_casing_civ"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Add the new material to the WSV casing"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B538FB14C02E36B"
+					item: "hk3gtl:voltage_machine_casing_civ"
+					type: "item"
+				}
+			]
+			title: "CIV Machine Casing"
+			x: 15.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5C0187E115F91B"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 CIV Machine Casing gives back 1 WSV Machine Casing, 16 plates, 2 frame components, 16 rings and 28 Civilization Quadrisystem Matrix Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 64 scrap become 384 Recovered Fraction and 128 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Precision Processing Center, 64 Recovered Fraction and fresh material make 4 of each Civilization Quadrisystem Matrix Process Intermediate from 1 to 4. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Fluid Solidifier turns 128 tailings into 16 Ashes."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:civilization_quadrisystem_matrix_classified_scrap"
+			id: "4B59EBCC9EE3BC68"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "1E4923D1C353DF6D"
+					item: "hk3gtl:civilization_quadrisystem_matrix_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "CIV Recycling"
+			x: 0.00d
+			y: 6.45d
+		}
+		{
+			dependencies: [
+				"4B55EF1E9B3DACDA"
+				"4B59DD5C06C14D59"
+				"4B586D17875499F0"
+				"4B5C0187E115F91B"
+			]
+			description: [
+				"Made in: Assembler · WSV Power"
+				"It is the tier 5 institute and does 16 researches at a time."
+				"The structure needs 21,613 CIV, 4,543 IRV, 1,440 QEV and 1,046 HDV Machine Casings."
+				"The researches of W09, W11, W13, W14 and W15 need it."
+				""
+				"§8Needs quests of other chapters: Civilization Cognition Dome Project (Wonders), Independent Failover Manifold (WSV), WSV Machine Casing (WSV)"
+			]
+			icon: "hk3gtl:s05_civilization_cognition_dome"
+			id: "4B51C820096302E2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DEA21FFBBFBA1"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Complete initial build preparations at the previous-tier research institute"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B59893FD0C13D2B"
+					item: "hk3gtl:s05_civilization_cognition_dome"
+					type: "item"
+				}
+			]
+			title: "Civilization Cognition Dome"
+			x: 0.00d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5446D7FAF60899"
+			]
+			description: [
+				"In the Civilization Engineering Acceptance Center, process the Honkai Reference Sample of the last quest with Programmed Circuit 10. It compares the two first reports with the second calculation."
+				""
+				"§8Needs quests of other chapters: Independent Retest of Conflicting Sample (WSV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:analyzed_honkai_sample"
+			id: "4B55D60F52DF9C9F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Cross-check the original report, independent retests, and formula results"
+			tasks: [
+				{
+					icon: "hk3gtl:analyzed_honkai_sample"
+					id: "4B54834AF0F0B8EA"
+					tags: ["hk3gtl_quest_existing_contradiction_review" "hk3_batch_industrial_contradiction_review"]
+					title: "Complete one batch: Conflicting Report Audit"
+					type: "custom"
+				}
+			]
+			title: "Conflicting Report Audit"
+			x: 2.20d
+			y: 6.45d
+		}
+	]
+	subtitle: ["Voltage 15 of 16 after MAX"]
+	title: "CIV · Integration Voltage"
+}

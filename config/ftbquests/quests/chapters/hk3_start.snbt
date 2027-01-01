@@ -1,0 +1,459 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "hk3_start"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:personal_phone"
+	id: "5A7D000000000010"
+	images: [
+		{
+			height: 11.23d
+			image: "gtl_ultimate:textures/quests/zone_start.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.72d
+			x: 1.80d
+			y: 0.00d
+		}
+		{
+			height: 1.02d
+			image: "gtl_ultimate:textures/quests/title_start.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.19d
+			x: 1.80d
+			y: -5.60d
+		}
+		{
+			height: 11.23d
+			image: "gtl_ultimate:textures/quests/zone_energy.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.60d
+			x: 10.75d
+			y: 0.00d
+		}
+		{
+			height: 1.17d
+			image: "gtl_ultimate:textures/quests/title_energy.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.36d
+			x: 10.75d
+			y: -5.60d
+		}
+		{
+			height: 6.79d
+			image: "gtl_ultimate:textures/quests/zone_road.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 32.76d
+			x: 12.50d
+			y: 9.70d
+		}
+		{
+			height: 2.05d
+			image: "gtl_ultimate:textures/quests/title_road.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 16.38d
+			x: 12.50d
+			y: 6.00d
+		}
+	]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "5A7D9B0F09ED9292"
+			linked_quest: "4B5D3AE78A2F4B44"
+			shape: "gear"
+			size: 1.6d
+			x: 12.50d
+			y: -3.00d
+		}
+		{
+			id: "5A7D73A9A0CFBB8B"
+			linked_quest: "4B5407FE468C06F4"
+			shape: "gear"
+			size: 1.6d
+			x: 12.50d
+			y: -1.00d
+		}
+		{
+			id: "5A7DE35A0DC1FAC9"
+			linked_quest: "4B5351CD3A7AF772"
+			shape: "gear"
+			size: 1.6d
+			x: 12.50d
+			y: 1.00d
+		}
+		{
+			id: "5A7D0B65E60CFBC1"
+			linked_quest: "4B53803FCB6ED34E"
+			shape: "gear"
+			size: 1.6d
+			x: 12.50d
+			y: 3.00d
+		}
+		{
+			id: "5A7DBD7467DE4CC9"
+			linked_quest: "4B5599133D72B718"
+			shape: "hexagon"
+			size: 2.0d
+			x: 0.00d
+			y: 8.40d
+		}
+		{
+			id: "5A7D669BED28E4EE"
+			linked_quest: "4B5CE12B258170FA"
+			shape: "gear"
+			size: 1.8d
+			x: 2.90d
+			y: 8.40d
+		}
+		{
+			id: "5A7D1F7825025137"
+			linked_quest: "4B517B796028B0E3"
+			shape: "gear"
+			size: 1.8d
+			x: 5.60d
+			y: 8.40d
+		}
+		{
+			id: "5A7DF39F018ACF97"
+			linked_quest: "4B537C1393006CC9"
+			shape: "gear"
+			size: 1.8d
+			x: 8.30d
+			y: 8.40d
+		}
+		{
+			id: "5A7DFD2F87F9FB22"
+			linked_quest: "4B5FD3C3095F875E"
+			shape: "gear"
+			size: 1.8d
+			x: 11.00d
+			y: 8.40d
+		}
+		{
+			id: "5A7D255B2A376C46"
+			linked_quest: "4B531C5843C8CA9D"
+			shape: "gear"
+			size: 1.8d
+			x: 13.70d
+			y: 8.40d
+		}
+		{
+			id: "5A7D48FF0842A10F"
+			linked_quest: "4B5216D08D96321D"
+			shape: "gear"
+			size: 1.8d
+			x: 16.40d
+			y: 8.40d
+		}
+		{
+			id: "5A7DB8DF874FF4C2"
+			linked_quest: "4B575076D5F34203"
+			shape: "gear"
+			size: 1.8d
+			x: 19.10d
+			y: 8.40d
+		}
+		{
+			id: "5A7D9F00A6A23352"
+			linked_quest: "4B5792CC8C53B87D"
+			shape: "gear"
+			size: 1.8d
+			x: 21.80d
+			y: 8.40d
+		}
+		{
+			id: "5A7D4F215BB6BC7F"
+			linked_quest: "4B5B197DD2CD1C96"
+			shape: "gear"
+			size: 1.8d
+			x: 2.90d
+			y: 11.00d
+		}
+		{
+			id: "5A7DFE700ACB039F"
+			linked_quest: "4B56262CD0FE0662"
+			shape: "gear"
+			size: 1.8d
+			x: 5.60d
+			y: 11.00d
+		}
+		{
+			id: "5A7D5EF78287D457"
+			linked_quest: "4B5047CFCF54095D"
+			shape: "gear"
+			size: 1.8d
+			x: 8.30d
+			y: 11.00d
+		}
+		{
+			id: "5A7D35495BBBF1E0"
+			linked_quest: "4B50F2B1C6384AFB"
+			shape: "gear"
+			size: 1.8d
+			x: 11.00d
+			y: 11.00d
+		}
+		{
+			id: "5A7DC36BCFCBB57A"
+			linked_quest: "4B580FDD510DA71E"
+			shape: "gear"
+			size: 1.8d
+			x: 13.70d
+			y: 11.00d
+		}
+		{
+			id: "5A7DE22E8F361248"
+			linked_quest: "4B586D17875499F0"
+			shape: "gear"
+			size: 1.8d
+			x: 16.40d
+			y: 11.00d
+		}
+		{
+			id: "5A7D6A3597B527A3"
+			linked_quest: "4B5C0187E115F91B"
+			shape: "gear"
+			size: 1.8d
+			x: 19.10d
+			y: 11.00d
+		}
+		{
+			id: "5A7D308E309E20A7"
+			linked_quest: "4B53D2C97ECE3811"
+			shape: "gear"
+			size: 1.8d
+			x: 21.80d
+			y: 11.00d
+		}
+		{
+			id: "5A7DE6815F1AD68C"
+			linked_quest: "7A3C51D09E42B801"
+			shape: "gear"
+			size: 2.6d
+			x: 25.00d
+			y: 11.00d
+		}
+	]
+	quests: [
+		{
+			description: [
+				"MAX is not the end. HK3 adds §b16 voltages§r after it, from HBV to CEV, and it ends with §b15 Wonders§r."
+				"It turns around one resource: §bHonkai Energy§r. You will collect it, store it, burn it, then build with it."
+				""
+				"§bWhere to start:§r read the quests of this page, then open the next chapter, HBV. Its first quest is Beyond MAX, the big hexagon at the top left."
+				"§6Make this early:§r the Wireless Energy Network Input Terminal, from the chapter Maximum Voltage · MAX. Your GregTech multiblocks need it for every recipe above MAX."
+			]
+			icon: "hk3gtl:personal_phone"
+			id: "5A7DA697266801A7"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.2d
+			subtitle: "What comes after MAX"
+			tasks: [
+				{
+					id: "5A7D0EC4869563AD"
+					title: "Read"
+					type: "checkmark"
+				}
+			]
+			title: "Welcome to HK3"
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"5A7DA697266801A7"
+			]
+			description: [
+				"Read each chapter from left to right:"
+				"§b1. Research and machines§r: what the casing of the last chapter lets you do now."
+				"§62. New material and casing§r: one new material, then the Machine Casing. The next machines are built with it."
+				"§a3. Circuits and parts§r: what the next chapter asks for."
+				""
+				"§bWords to know:§r a §bbillet§r is a rough block of the new material. It is made in several steps, called Process Intermediate 1, 2, 3 and so on."
+				"A line such as §bMixer · Programmed Circuit 2 · HBV Power§r gives the machine, the circuit and the power of a recipe."
+				""
+				"The Machine Casing is what opens the next chapter."
+			]
+			icon: "minecraft:writable_book"
+			id: "5A7D8651EB0103A0"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "Every chapter has the same screen"
+			tasks: [
+				{
+					id: "5A7D9C2AE6C0FBE4"
+					title: "Read"
+					type: "checkmark"
+				}
+			]
+			title: "How a voltage chapter works"
+			x: 3.00d
+			y: -3.00d
+		}
+		{
+			dependencies: [
+				"5A7DA697266801A7"
+			]
+			description: [
+				"Many recipes stay locked until your team finishes a research. Its code starts with §bRN§r and is written in the quest."
+				"§b1. The test.§r Put the sample in the machine named in the quest, with the right Programmed Circuit. The circuit is never used up, and most samples come back."
+				"§b2. The topic.§r Then open your Research Institute and start the topic there. Carry the payment in your inventory: Research Points or materials."
+				""
+				"Some tests also ask you to run another recipe once. The quest says which one."
+				"§bFive institutes, one per tier:§r 1 Honkai Phenomena, 2 Matter Reconstruction, 3 Quantum Domain, 4 World Maintenance, 5 Civilization Cognition Dome. A higher tier can also do the lower topics."
+			]
+			icon: "hk3gtl:abyss_research_analysis_matrix"
+			id: "5A7DAC845B68AEE3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "Codes that start with RN"
+			tasks: [
+				{
+					id: "5A7D8A8EBD75D0B5"
+					title: "Read"
+					type: "checkmark"
+				}
+			]
+			title: "How research works"
+			x: 3.00d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"5A7DA697266801A7"
+			]
+			description: [
+				"§bEU.§r HK3 multiblocks need no Energy Hatch: they take their EU straight from the wireless grid of their owner. Place the controller yourself."
+				"GregTech multiblocks, such as the Assembler, stop at MAX with normal hatches. For HBV Power and above, give them a §bWireless Energy Network Input Terminal§r. Single-block machines cannot run these recipes."
+				"Each voltage takes 4 times more EU/t than the one before. HBV is 8,053,063,680 EU/t."
+				""
+				"§bHW.§r Some recipes also ask for HW, the Honkai Energy of your account. It is not in a tank: it is a number, like the wireless grid. From QSV on, most recipes use some."
+				"The Honkai Network Injector of the HCV chapter turns liquids into HW. It must belong to the §bsame player§r as the machines."
+			]
+			icon: "hk3gtl:honkai_network_injector"
+			id: "5A7D29CD3CF5EE5A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "Where HK3 machines take their energy"
+			tasks: [
+				{
+					id: "5A7D6A6EF71EF5BC"
+					title: "Read"
+					type: "checkmark"
+				}
+			]
+			title: "Power: EU and HW"
+			x: 3.00d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"5A7DA697266801A7"
+			]
+			description: [
+				"A new casing is made from the casing before it. When you change your mind, take it apart: you get the older casing, half of the plates, frame components and rings, and some scrap."
+				"From HCV on, each chapter has a §bRecycling§r quest below its screen, with the steps."
+			]
+			icon: "hk3gtl:recovered_fuel_casing_material"
+			id: "5A7D9E67657B671F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "Old casings can be recycled"
+			tasks: [
+				{
+					id: "5A7DB90BBA249FA4"
+					title: "Read"
+					type: "checkmark"
+				}
+			]
+			title: "Nothing is lost"
+			x: 3.00d
+			y: 3.00d
+		}
+		{
+			dependencies: [
+				"5A7DA697266801A7"
+			]
+			description: [
+				"Each form needs its own Collection Tower and its own detector. The detector stays in the tower."
+				"§bLiquid§r: from the HBV chapter. §bSolid§r: QSV. §bGas§r: QCV. §bPure energy§r: IWV."
+			]
+			icon: "hk3gtl:prototype_honkai_detector"
+			id: "5A7D718975A0E60C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Liquid, solid, gas, then pure energy"
+			tasks: [
+				{
+					id: "5A7D806D7B61DDDD"
+					title: "Read"
+					type: "checkmark"
+				}
+			]
+			title: "Four forms of Honkai Energy"
+			x: 9.00d
+			y: 0.00d
+		}
+		{
+			dependencies: ["5A7DA697266801A7"]
+			description: [
+				"The Gaze of the Cocoon of Finality goes from 0 to 1,000. From 200, your researches get slower, down to half speed at 1,000. Type §b/hk3gaze status§r to see yours."
+				"The Reality Stabilization Anchor, with MAX power, halves it for the research machines in the chunks that your team claimed, in the same dimension. With an Imitation Oath Of Judah inside, it removes 75%."
+			]
+			icon: "hk3gtl:honkai_crystal_seed"
+			id: "5A7DB00000000001"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Why your researches slow down"
+			tasks: [{
+				id: "5A7DB00000001001"
+				title: "Read"
+				type: "checkmark"
+			}]
+			title: "The Gaze of the Cocoon"
+			x: 4.90d
+			y: -3.00d
+		}
+		{
+			dependencies: ["5A7DA697266801A7"]
+			description: [
+				"Twice, the Cocoon of Finality must judge your work before you go on. §b/hk3review§r lists what you still miss."
+				"The first one is §b/hk3review first§r, needed for World Bubble Coordinate Analysis, in the QEV chapter. You answer three questions and you come back."
+				"One meeting is enough for the whole team: the others can follow it with §b/hk3review watch§r."
+			]
+			icon: "hk3gtl:personal_phone"
+			id: "5A7DB00000000002"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "A command opens them"
+			tasks: [{
+				id: "5A7DB00000001002"
+				title: "Read"
+				type: "checkmark"
+			}]
+			title: "The two meetings"
+			x: 4.90d
+			y: -1.00d
+		}
+	]
+	subtitle: ["What HK3 is, and the road to the end"]
+	title: "Start here"
+}

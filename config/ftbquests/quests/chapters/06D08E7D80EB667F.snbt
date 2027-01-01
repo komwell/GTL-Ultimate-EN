@@ -324,7 +324,10 @@
 		}
 		{
 			dependencies: ["38480A52A13DA157"]
-			description: ["§fGather §bHSS-G Coil Blocks§f first, then split materials elsewhere."]
+			description: [
+				"§fThe blast furnace needs §bRTM Alloy Coil Blocks§f for this: see the EV chapter."
+				"§fUse the first ingots for a full set of HSS-G Coil Blocks."
+			]
 			id: "62B67704211A105D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -345,7 +348,10 @@
 		}
 		{
 			dependencies: ["38480A52A13DA157"]
-			description: ["§fBoth coils and the alloy smelter need ingots; do not bend all of them into plates."]
+			description: [
+				"§fTantalum carbide needs §bRTM Alloy Coil Blocks§f too."
+				"§fBend tantalum carbide into plates for the §bAlloy Blast Smelter§f, and tungsten carbide into foils for the HSS-G coils."
+			]
 			id: "4058D1416D94BABB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -22310,7 +22316,7 @@
 		}
 		{
 			dependencies: ["1F0956C3BD4745A1"]
-			description: ["§fRun this in the §bFission Reactor§f to get polonium dust.\nClose the coolant loop before choosing a steam route."]
+			description: ["§fCentrifuge the depleted fuel rods to get Nuclear Waste, then centrifuge the waste for polonium.\nClose the coolant loop before choosing a steam route."]
 			icon: "gtceu:fission_reactor"
 			id: "365298DB6520227A"
 			quest_enhance_disable_scroll_paging: false
@@ -22492,6 +22498,33 @@
 			title: "The IV factories"
 			x: -4.4106d
 			y: 1.2185d
+		}
+		{
+			dependencies: ["1FACFECB6C5962E3"]
+			description: [
+				"§fThe §bSuperconducting Magnetic Confinement Fusion Assembler§f also runs Lightning Processor recipes. From ZPM power, five of them only run while it thunders and give §b4 times more§f: see the Time-Phase Solidification Weather Anchor, in the ZPM chapter."
+				"§fThis controller starts the storm with §bcircuit 3§f. Circuit 1 is clear weather, circuit 2 is rain."
+			]
+			hide_dependency_lines: true
+			id: "5A1E0F5C0DE60001"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "5A1E0F5C0DE60002"
+				tags: ["sparks_25000"]
+				title: "25,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Calls a storm on demand"
+			tasks: [{
+				id: "5A1E0F5C0DE60003"
+				item: "gtceu:weather_control"
+				type: "item"
+			}]
+			x: -2.9000d
+			y: 2.9000d
 		}
 		{
 			description: ["§fUse the IV mixer or Alloy Blast Smelter."]
@@ -23124,7 +23157,7 @@
 			y: -0.9709d
 		}
 		{
-			description: ["§fThe alloy smelter cannot make ruthenium iridium; encode a separate pattern."]
+			description: ["§fRuridit is an alloy of ruthenium and iridium. The §bAlloy Blast Smelter§f makes it in one step; the normal Alloy Smelter cannot."]
 			id: "7D8241E627194099"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -23233,40 +23266,21 @@
 			y: 1.2185d
 		}
 		{
+			dependencies: ["38480A52A13DA157"]
 			icon: "gtceu:iv_scanner"
 			id: "21935776EDBFC65D"
-			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					count: 8
-					id: "06A9370F25531698"
-					item: "gtceu:data_orb"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "202785AE6856F74D"
-					item: "gtceu:data_stick"
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					id: "5A7BB762877FEB7B"
-					item: "gtceu:iv_scanner"
-					type: "item"
-				}
-				{
-					id: "1A04FB330FB6BAC2"
-					item: "gtmthings:iv_wireless_energy_receive_cover"
-					type: "item"
-				}
-				{
-					id: "05C4BDDD2A502D8D"
-					type: "checkmark"
-				}
-			]
+			rewards: [{
+				count: 16
+				id: "202785AE6856F74D"
+				item: "gtceu:data_stick"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A7BB762877FEB7B"
+				item: "gtceu:iv_scanner"
+				type: "item"
+			}]
 			x: 4.0624d
 			y: -0.9709d
 		}
@@ -23358,6 +23372,34 @@
 			}]
 			x: -2.5256d
 			y: -6.1649d
+		}
+		{
+			dependencies: ["0F22A8CE63F369CA"]
+			description: [
+				"§fOne generator for combustion, gas, semi-fluid and rocket fuels."
+				"§fWith both Liquid Oxygen and Dinitrogen Tetroxide, it makes §b4,194,304 EU/t§f: 16 times the power for 4 times the fuel. That is 4 IV End Crystal Resonators."
+				"§6It needs a little Lubricant, and free air in front of its intakes.§f If its output hatches are too small, the boosts stay off."
+			]
+			hide_dependency_lines: true
+			id: "5DB8BEA2D631C5AC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "362D518227C534BA"
+				tags: ["sparks_25000"]
+				title: "25,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "The last stop for your oil and rocket fuel"
+			tasks: [{
+				id: "1310350C3FB65426"
+				item: "gtceu:chemical_energy_devourer"
+				type: "item"
+			}]
+			x: 0.1000d
+			y: -3.9900d
 		}
 	]
 	subtitle: ["{\"translate\":\"quest.gtl_enhancedcore.guide.tier.iv\",\"fallback\":\"Tier 5 · IV\"}"]

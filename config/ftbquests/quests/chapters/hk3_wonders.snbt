@@ -1,0 +1,1230 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_wonders"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:w15_tree_sea_audience_throne"
+	id: "5A7D000000000018"
+	images: [
+		{
+			height: 9.95d
+			image: "gtl_ultimate:textures/quests/zone_wonders.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 56.86d
+			x: 22.80d
+			y: 1.05d
+		}
+		{
+			height: 2.05d
+			image: "gtl_ultimate:textures/quests/title_wonders.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 16.38d
+			x: 22.80d
+			y: -4.00d
+		}
+	]
+	order_index: 18
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4B5137DC6ACD7AAC"
+			]
+			description: [
+				"§6Every Wonder works the same way:§r finish its research, craft its controller in the Wonder before it, build it, then run it. The next Wonder needs 8 of the items it makes."
+				"§b1. The research: Origin Astral Concerto Project§r"
+				"RN-HCCO · Civilization Engineering Acceptance Center · Programmed Circuit #1 (not consumed)"
+				"Put in: 1 Soulium Data Substrate and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First reply to Otto's first letter in the Personal Communication Terminal. Yes or no, both answers work."
+				"It unlocks W01 · Civilization Cooperation Archive."
+				"Research cost: 6120 research points, or WFV Circuit × 8, Neutronium Plate × 128 (a higher-tier institute can ask for more materials)."
+				"Research power: 135,107,988,821,114,880 EU/t (WFV), from your wireless grid. Institute: tier 4 or higher."
+				"§b2. The controller§r is made in the Wonder Component Prefabrication Factory. W01 runs with WSV Power."
+				""
+				"§8Needs quests of other chapters: Civilization Engineering Acceptance Center (WSV)"
+			]
+			icon: "hk3gtl:w01_origin_stellar_concert_court"
+			id: "4B5F14AA951C38A6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DABD86B832EE3"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafted in: Wonder Component Prefabrication Factory"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5BCBBC99F57F2A"
+					item: "hk3gtl:w01_origin_stellar_concert_court"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:civilization_singularity"
+					id: "4B5C798B2F1237AE"
+					tags: ["hk3gtl_quest_rn_hcco"]
+					title: "Complete the Origin Astral Concerto Project"
+					type: "custom"
+				}
+			]
+			title: "W01 · Civilization Cooperation Archive"
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5F14AA951C38A6"
+			]
+			description: [
+				"Researches needed: Origin Astral Concerto Project and Myriad Autonomous Industrial Matrix."
+				"Its controller needs §b8 Civilization Cooperation Archives§r. Run W01 4 times with Programmed Circuit 1: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with WSV Power."
+				"§b1. The research: Myriad Autonomous Industrial Matrix§r"
+				"RN-AIM · Civilization Engineering Acceptance Center · Programmed Circuit 13 (not consumed)"
+				"Put in: 1 Etched Circuit Layer and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks W02 · Autonomous Fabrication."
+				"Research cost: 6120 research points, or WFV Circuit × 8, Neutronium Plate × 128 (a higher-tier institute can ask for more materials)."
+				"Research power: 135,107,988,821,114,880 EU/t (WFV), from your wireless grid. Institute: tier 4 or higher."
+			]
+			icon: "hk3gtl:omnia_autonomous_industrial_matrix"
+			id: "4B54661355BC87B1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DF9E6CDFC937A"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafted in: W01 · Civilization Cooperation Archive"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5206F02623D861"
+					item: "hk3gtl:omnia_autonomous_industrial_matrix"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_wonder_k02"]
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:imitation_reason_core"
+					id: "4B5912A409DAA962"
+					tags: ["hk3gtl_quest_rn_aim"]
+					title: "Complete the Myriad Autonomous Industrial Matrix"
+					type: "custom"
+				}
+			]
+			title: "W02 · Autonomous Fabrication"
+			x: 3.00d
+			y: -1.20d
+		}
+		{
+			dependencies: [
+				"4B59DD5C06C14D59"
+				"4B54661355BC87B1"
+				"4B586D17875499F0"
+			]
+			description: [
+				"Researches needed: Myriad Autonomous Industrial Matrix and Skyvault Imaginary Anchor Ring."
+				"Its controller needs §b8 Autonomous Fabrication Matrices§r. Run W02 4 times with Programmed Circuit 1: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with WSV Power."
+				"§b1. The research: Skyvault Imaginary Anchor Ring§r"
+				"RN-IAR · Civilization Engineering Acceptance Center · Programmed Circuit #5 (not consumed)"
+				"Put in: 1 Soulium Anchor Component and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks W03 · Imaginary Anchor."
+				"Research cost: 6,920 research points, or WSV Circuit × 8 and Neutronium Plate × 136 (a higher-tier institute can ask for more materials)."
+				"Research power: 540,431,955,284,459,520 EU/t (WSV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Independent Failover Manifold (WSV), WSV Machine Casing (WSV)"
+			]
+			icon: "hk3gtl:void_anchor_ring"
+			id: "4B5ACDE76D49906A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DA910AB44F3AA"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafted in: W02 · Autonomous Fabrication"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B570D64AB9F178B"
+					item: "hk3gtl:void_anchor_ring"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_wonder_k03"]
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:imitation_void_core"
+					id: "4B539F1B1D234240"
+					tags: ["hk3gtl_quest_rn_iar"]
+					title: "Complete the Skyvault Imaginary Anchor Ring"
+					type: "custom"
+				}
+			]
+			title: "W03 · Imaginary Anchor"
+			x: 6.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B58AF9401EC1386"
+				"4B5ACDE76D49906A"
+			]
+			description: [
+				"Researches needed: Skyvault Imaginary Anchor Ring and Roaring Thunder Superconducting Electromagnetic Pivot."
+				"Its controller needs §b8 Imaginary Anchor Matrices§r. Run W03 4 times with Programmed Circuit 1: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with WSV Power."
+				"The structure needs 490,840 HRV Machine Casings."
+			]
+			icon: "hk3gtl:w04_thunder_superconducting_axis"
+			id: "4B5CAF3D1BC26045"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D1D5699EB6685"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafting machine: W03 · Imaginary Anchor"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B598979266BAAEB"
+					item: "hk3gtl:w04_thunder_superconducting_axis"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_wonder_k04"]
+					type: "item"
+				}
+			]
+			title: "W04 · Superconducting Polarization"
+			x: 9.00d
+			y: -1.20d
+		}
+		{
+			dependencies: [
+				"4B513376AFB211D3"
+				"4B5CAF3D1BC26045"
+			]
+			description: [
+				"Researches needed: Roaring Thunder Superconducting Electromagnetic Pivot and Longwind Ideal Fluid Circulation."
+				"Its controller needs §b8 Superconducting Polarization Matrices§r. Run W04 4 times with Programmed Circuit 1: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with WSV Power."
+			]
+			icon: "hk3gtl:w05_ideal_fluid_circulation_array"
+			id: "4B5FCAEF25658770"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DD51245D3D49A"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafting machine: W04 · Superconducting Polarization"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B51A996064A48A1"
+					item: "hk3gtl:w05_ideal_fluid_circulation_array"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_wonder_k05"]
+					type: "item"
+				}
+			]
+			title: "W05 · Ideal Flow Exchange"
+			x: 12.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5BCAEEE0929B4A"
+				"4B5FCAEF25658770"
+			]
+			description: [
+				"Researches needed: Longwind Ideal Fluid Circulation and Permafrost Ultra-Low Temperature Condensation."
+				"Its controller needs §b8 Ideal Flow Exchange Matrices§r. Run W05 4 times with Programmed Circuit 1: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with WSV Power."
+			]
+			icon: "hk3gtl:w06_cryogenic_condensed_factory"
+			id: "4B594D940B461D0C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D10C4A8E25B86"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafting machine: W05 · Ideal Flow Exchange"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5E1EFB87AAB664"
+					item: "hk3gtl:w06_cryogenic_condensed_factory"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_wonder_k06"]
+					type: "item"
+				}
+			]
+			title: "W06 · Cryogenic Condensation"
+			x: 15.00d
+			y: -1.20d
+		}
+		{
+			dependencies: [
+				"4B538067A289069C"
+				"4B5137DC6ACD7AAC"
+			]
+			description: [
+				"Put in: 1 Cryogenic Condensed Material and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks W06 · Cryogenic Condensation."
+				"Research cost: 6120 research points, or WFV Circuit × 8, Neutronium Plate × 128 (a higher-tier institute can ask for more materials)."
+				"Research power: 135,107,988,821,114,880 EU/t (WFV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Cryogenic condensation working conditions (QAV), Civilization Engineering Acceptance Center (WSV)"
+			]
+			icon: "hk3gtl:cryogenic_condensed_material"
+			id: "4B5BCAEEE0929B4A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-CCF · Civilization Engineering Acceptance Center · Programmed Circuit 16 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:cryogenic_condensed_material"
+					id: "4B5D644A8260EACD"
+					tags: ["hk3gtl_quest_rn_ccf"]
+					title: "Complete Permafrost Ultra-Low Temperature Condensation"
+					type: "custom"
+				}
+			]
+			title: "Permafrost Ultra-Low Temperature Condensation"
+			x: 15.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5511DDFAFAE31B"
+			]
+			description: [
+				"Put in: 1 Soulium Data Substrate and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"Finish this topic in the World Maintenance Research Institute."
+				"It unlocks the Civilization Cognition Dome (tier 5), which runs 16 researches at once. The CEV material needs this research too."
+				"Research cost: 6,920 research points, or WSV Circuit × 8 and Neutronium Plate × 136 (a higher-tier institute can ask for more materials)."
+				"Research power: 540,431,955,284,459,520 EU/t (WSV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Tier-4 Research Institute Interface Integration Test (WSV)"
+			]
+			icon: "hk3gtl:civilization_singularity"
+			id: "4B55EF1E9B3DACDA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-CLE · Civilization Engineering Acceptance Center · Programmed Circuit #2 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:civilization_singularity"
+					id: "4B55FDA8E3D65727"
+					tags: ["hk3gtl_quest_rn_cle"]
+					title: "Complete the Civilization Cognition Dome Project"
+					type: "custom"
+				}
+			]
+			title: "Civilization Cognition Dome Project"
+			x: 36.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B528AA97B0DF3A7"
+				"4B582C794236C289"
+				"4B5137DC6ACD7AAC"
+				"4B50B00190928E93"
+			]
+			description: [
+				"Put in: 1 Process Gas Filter and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"Your team also needs one batch of each: Hot Coolant Reconditioning (Honkai Centrifugal Separation Center, Programmed Circuit 3) and Soulium Protective Gas (Stabilization Medium Regeneration Tower, Programmed Circuit 3)."
+				"It unlocks W05 · Ideal Flow Exchange."
+				"Research cost: 6120 research points, or WFV Circuit × 8, Neutronium Plate × 128 (a higher-tier institute can ask for more materials)."
+				"Research power: 135,107,988,821,114,880 EU/t (WFV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Heterogeneous Process Gas Purification (QCV), Fluid transport conditions (QAV), Civilization Engineering Acceptance Center (WSV), Hot Coolant Reconditioning (HBV)"
+			]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B513376AFB211D3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-IFF · Civilization Engineering Acceptance Center · Programmed Circuit 15 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:conducting_composite"
+					id: "4B5F18497B68FDA6"
+					tags: ["hk3gtl_quest_rn_iff"]
+					title: "Complete Longwind Ideal Fluid Circulation"
+					type: "custom"
+				}
+			]
+			title: "Longwind Ideal Fluid Circulation"
+			x: 12.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5137DC6ACD7AAC"
+			]
+			description: [
+				"Put in: 1 Polarized Electromagnetic Material and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks W04 · Superconducting Polarization."
+				"Research cost: 6120 research points, or WFV Circuit × 8, Neutronium Plate × 128 (a higher-tier institute can ask for more materials)."
+				"Research power: 135,107,988,821,114,880 EU/t (WFV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Civilization Engineering Acceptance Center (WSV)"
+			]
+			icon: "hk3gtl:polarized_electromagnetic_material"
+			id: "4B58AF9401EC1386"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-SEM · Civilization Engineering Acceptance Center · Programmed Circuit #14 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:polarized_electromagnetic_material"
+					id: "4B57AC70B0CD314F"
+					tags: ["hk3gtl_quest_rn_sem"]
+					title: "Complete the Roaring Thunder Superconducting Electromagnetic Pivot"
+					type: "custom"
+				}
+			]
+			title: "Roaring Thunder Superconducting Electromagnetic Pivot"
+			x: 9.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5DA22287EEF846"
+				"4B594D940B461D0C"
+				"4B5C0187E115F91B"
+			]
+			description: [
+				"Researches needed: Permafrost Ultra-Low Temperature Condensation and Vitality Matter Regeneration Ark."
+				"Its controller needs §b8 Cryogenic Condensation Matrices§r. Run W06 4 times with Programmed Circuit 1: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with CIV Power."
+				"The structure needs 36,807 CIV Machine Casings."
+				"Its own recipe takes leftovers: 32 Composite Offcuts, from the Wonder machines of the WFV chapter, and 16 Nano Assembly Scrap, from the nanobots. Do not throw them away."
+				""
+				"§8Needs quests of other chapters: CIV Machine Casing (CIV)"
+			]
+			icon: "hk3gtl:w07_matter_regeneration_ark"
+			id: "4B5E0F6DC2D857F5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DC11388056366"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafted in: W06 · Cryogenic Condensation"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5C527480F7B139"
+					item: "hk3gtl:w07_matter_regeneration_ark"
+					type: "item"
+				}
+			]
+			title: "W07 · Matter Regeneration"
+			x: 18.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B59E02E7D6A402B"
+				"4B5E0F6DC2D857F5"
+			]
+			description: [
+				"Researches needed: Vitality Matter Regeneration Ark and Calamity Flame Stellar Forging."
+				"Its controller needs §b8 Matter Regeneration Matrices§r. Run W07 4 times with Programmed Circuit 1: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with CIV Power."
+			]
+			icon: "hk3gtl:w08_stellar_casting_furnace"
+			id: "4B50C398C1A91D2B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D30BF9311C9EC"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Craft machine: W07 · Matter Regeneration"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B51496FE452A8F3"
+					item: "hk3gtl:w08_stellar_casting_furnace"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_wonder_k08"]
+					type: "item"
+				}
+			]
+			title: "W08 · Stellar Forging"
+			x: 21.00d
+			y: -1.20d
+		}
+		{
+			dependencies: [
+				"4B51C820096302E2"
+				"4B55D60F52DF9C9F"
+			]
+			description: [
+				"Put in: 1 World Model Carrier and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks W09 · Civilization Consensus Archive."
+				"Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,161,727,821,137,838,080 EU/t (CIV), from your wireless grid. Institute: tier 5."
+				""
+				"§8Needs quests of other chapters: Civilization Cognition Dome (CIV), Conflicting Report Audit (CIV)"
+			]
+			icon: "hk3gtl:cognitive_composite"
+			id: "4B522E39065BAE09"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-CKV · Civilization Engineering Acceptance Center · Programmed Circuit #7 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:cognitive_composite"
+					id: "4B5964A8A8624B71"
+					tags: ["hk3gtl_quest_rn_ckv"]
+					title: "Complete the Myriad Civilization Consensus Matrix"
+					type: "custom"
+				}
+			]
+			title: "Myriad Civilization Consensus Matrix"
+			x: 24.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B51C820096302E2"
+				"4B5FED87D8CDDF57"
+				"4B583CD45E971C47"
+			]
+			description: [
+				"Put in: 1 Industrial Work Drone and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks W11 · Distributed Industrial Contract."
+				"Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,161,727,821,137,838,080 EU/t (CIV), from your wireless grid. Institute: tier 5."
+				""
+				"§8Needs quests of other chapters: Civilization Cognition Dome (CIV), Cross-Machine Scheduling Order Verification (WSV), Industrial Work Drone (QAV)"
+			]
+			icon: "hk3gtl:civilization_singularity"
+			id: "4B53A013546F4FF4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-DIO · Civilization Engineering Acceptance Center · Programmed Circuit 20 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:civilization_singularity"
+					id: "4B5993D6F13C6E7B"
+					tags: ["hk3gtl_quest_rn_dio"]
+					title: "Complete Thousand-Law Distributed Industrial Dominion"
+					type: "custom"
+				}
+			]
+			title: "Thousand-Law Distributed Industrial Dominion"
+			x: 30.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B572144C9B98E32"
+				"4B5137DC6ACD7AAC"
+			]
+			description: [
+				"Put in: 1 Imitation Binding Core and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks W12 · Global Energy Constraint."
+				"Research cost: 6,920 research points, or WSV Circuit × 8 and Neutronium Plate × 136 (a higher-tier institute can ask for more materials)."
+				"Research power: 540,431,955,284,459,520 EU/t (WSV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Constraint Open/Close Conditions (IRV), Civilization Engineering Acceptance Center (WSV)"
+			]
+			icon: "hk3gtl:confining_composite"
+			id: "4B5DBCCB3FAC3E98"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-ECB · Civilization Engineering Acceptance Center · Programmed Circuit 19 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:confining_composite"
+					id: "4B5BE77AF39C2F75"
+					tags: ["hk3gtl_quest_rn_ecb"]
+					title: "Complete the Discipline Energy Constraint Wall"
+					type: "custom"
+				}
+			]
+			title: "Discipline Energy Constraint Wall"
+			x: 33.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B574F1B6BD2B7AE"
+				"4B5137DC6ACD7AAC"
+			]
+			description: [
+				"Put in: 1 Soulium Anchor Component and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"Your team must already have built and stabilized one simulated World Bubble."
+				"It unlocks W10 · Gravitational Singularity."
+				"Research cost: 6,920 research points, or WSV Circuit × 8 and Neutronium Plate × 136 (a higher-tier institute can ask for more materials)."
+				"Research power: 540,431,955,284,459,520 EU/t (WSV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Gravitational compression conditions (QAV), Civilization Engineering Acceptance Center (WSV)"
+			]
+			icon: "hk3gtl:civilization_singularity"
+			id: "4B5049156571FB42"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-GSF · Civilization Engineering Acceptance Center · Programmed Circuit #6 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:civilization_singularity"
+					id: "4B5460FF3138F797"
+					tags: ["hk3gtl_quest_rn_gsf"]
+					title: "Complete Fallen Star Gravitational Singularity Foundry"
+					type: "custom"
+				}
+			]
+			title: "Fallen Star Gravitational Singularity Foundry"
+			x: 27.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B528AA97B0DF3A7"
+				"4B5137DC6ACD7AAC"
+				"4B55059A70EA0AD8"
+				"4B517C8BFA0855D3"
+			]
+			description: [
+				"Put in: 1 Recovered Fuel Casing Material and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"Your team needs one batch of each of these recipes first:"
+				"§b1.§r Spent Stabilizing Medium Regeneration: Honkai Centrifugal Separation Center, Programmed Circuit 2."
+				"§b2.§r Spent fuel rod recycling: Stabilization Medium Regeneration Tower, Programmed Circuit 2."
+				"§b3.§r Soulium Protective Gas: Stabilization Medium Regeneration Tower, Programmed Circuit 3."
+				"It unlocks W07 · Matter Regeneration."
+				"Research cost: 6,920 research points, or WSV Circuit × 8 and Neutronium Plate × 136 (a higher-tier institute can ask for more materials)."
+				"Research power: 540,431,955,284,459,520 EU/t (WSV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Heterogeneous Process Gas Purification (QCV), Civilization Engineering Acceptance Center (WSV), Spent Stabilizing Medium Regeneration (HBV), Fuel Rod Recycling (HDV)"
+			]
+			icon: "hk3gtl:reconstructing_composite"
+			id: "4B5DA22287EEF846"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-MRA · Civilization Engineering Acceptance Center · Programmed Circuit 17 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:reconstructing_composite"
+					id: "4B570195B1173278"
+					tags: ["hk3gtl_quest_rn_mra"]
+					title: "Complete the Vitality Matter Regeneration Ark"
+					type: "custom"
+				}
+			]
+			title: "Vitality Matter Regeneration Ark"
+			x: 18.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5C00437CD0C5D8"
+				"4B537DFEF740AACB"
+				"4B5137DC6ACD7AAC"
+				"4B55100945DBD11C"
+			]
+			description: [
+				"Put in: 1 Extreme Casting Material and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First run one batch in the Ultimate Honkai Reactor with Programmed Circuit 1: Circuit 2 does not count."
+				"It unlocks W08 · Stellar Forging."
+				"Research cost: 6,920 research points, or WSV Circuit × 8 and Neutronium Plate × 136 (a higher-tier institute can ask for more materials)."
+				"Research power: 540,431,955,284,459,520 EU/t (WSV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Ultimate Reactor Engineering (Reactors), Extreme casting conditions (QAV), Civilization Engineering Acceptance Center (WSV), Ultimate Honkai Reactor (Reactors)"
+			]
+			icon: "hk3gtl:extreme_casting_material"
+			id: "4B59E02E7D6A402B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-SFF · Civilization Engineering Acceptance Center · Programmed Circuit 18 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:extreme_casting_material"
+					id: "4B528C97123B2ECA"
+					tags: ["hk3gtl_quest_rn_sff"]
+					title: "Complete Calamity Flame Stellar Forging"
+					type: "custom"
+				}
+			]
+			title: "Calamity Flame Stellar Forging"
+			x: 21.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B522E39065BAE09"
+				"4B50F2613657A6F7"
+				"4B5C0187E115F91B"
+				"4B50C398C1A91D2B"
+			]
+			description: [
+				"Researches needed: Calamity Flame Stellar Forging and Myriad Civilization Consensus Matrix."
+				"Its controller needs §b8 Stellar Forging Matrices§r. Run W08 4 times with Programmed Circuit 3: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with CEV Power."
+				""
+				"§8Needs quests of other chapters: Replaceable Service Bay (CEV), CIV Machine Casing (CIV)"
+			]
+			icon: "hk3gtl:w09_civilization_consensus_matrix"
+			id: "4B500FF210FA8348"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DEE08C1F8FD53"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafting machine: W08 · Stellar Forging"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5A81BE46FBC4D7"
+					item: "hk3gtl:w09_civilization_consensus_matrix"
+					type: "item"
+				}
+			]
+			title: "W09 · Civilization Consensus Archive"
+			x: 24.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B53A013546F4FF4"
+				"4B55CCA4D601F13B"
+			]
+			description: [
+				"Researches needed: Fallen Star Gravitational Singularity Foundry and Thousand-Law Distributed Industrial Dominion."
+				"Its controller needs §b8 Gravitational Singularity Matrices§r. Run W10 4 times with Programmed Circuit 1: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with CEV Power."
+			]
+			icon: "hk3gtl:w11_distributed_industrial_command"
+			id: "4B529183EBE8C67D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D3CCDC6BC4263"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafting machine: W10 · Gravitational Singularity"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B55603324641A5C"
+					item: "hk3gtl:w11_distributed_industrial_command"
+					type: "item"
+				}
+			]
+			title: "W11 · Distributed Industrial Contract"
+			x: 30.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5F75BA5DA29F9C"
+				"4B59A48A5F3C2FD2"
+			]
+			description: [
+				"Researches needed: Discipline Energy Constraint Wall and Eroded Realm Self-Computing Research Matrix."
+				"Its controller needs §b8 Global Energy Constraint Matrices§r. Run W12 4 times with Programmed Circuit 5: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with CEV Power."
+				"The structure needs 1,728 IWV Machine Casings."
+				"§6It is also a Research Institute.§r The researches of W14 and W15 can only be done in it: switch it to research mode."
+			]
+			icon: "hk3gtl:w13_self_computing_research_mother"
+			id: "4B51E9867D106612"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D03ED95A31332"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafted in: W12 · Global Energy Constraint"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B54D836228E6CBD"
+					item: "hk3gtl:w13_self_computing_research_mother"
+					type: "item"
+				}
+			]
+			title: "W13 · Bounded Research Model"
+			x: 36.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5024CC6F0E23DA"
+				"4B51E9867D106612"
+			]
+			description: [
+				"Researches needed: Eroded Realm Self-Computing Research Matrix and Final Sequence World Bubble Cycle Engine."
+				"Its controller needs §b8 Bounded Research Models§r. Run W13 4 times with Programmed Circuit 1: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with CEV Power."
+				"The structure needs 100,133 WSV Machine Casings."
+				"Each run also takes 1 Stable Simulated World Bubble, 1 World Model Carrier, 1 Bubble Termination Charge and 2 Civilization Singularities, made in W10."
+			]
+			icon: "hk3gtl:w14_world_bubble_recurrence_engine"
+			id: "4B5255658774BFB7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DB83BB4C32EA3"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafting machine: W13 · Bounded Research Model"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5C89C42EFD86E0"
+					item: "hk3gtl:w14_world_bubble_recurrence_engine"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_wonder_k14"]
+					type: "item"
+				}
+			]
+			title: "W14 · Civilization Cycle Model"
+			x: 39.00d
+			y: -1.20d
+		}
+		{
+			dependencies: [
+				"4B5918482D84D530"
+				"4B5DE41A832D8754"
+				"4B5BE09A16080469"
+				"4B526B218167CA96"
+				"4B5CDBDB34190D72"
+				"4B5A778130252AF5"
+				"4B5744A886919F5B"
+			]
+			description: [
+				"§dYou made it to the very end.§r You passed MAX, then sixteen more voltages, and you built fifteen Wonders."
+				"Open the W15 controller and choose \"Check Eligibility and Enter Final Review\". The review asks for:"
+				"§b1.§r all 100 researches. No Wonder asks for these six, so check them: RN-OPR (HDV), RN-ERM (ICV), RN-VAK and RN-LTB (IRV), RN-ELC (IWV) and RN-DVC (CEV)."
+				"§b2.§r both review meetings: /hk3review first and /hk3review second. Type /hk3review to see what is missing."
+				"§b3.§r the Hyperion and all 15 Wonders, each run once and still built."
+				"The Certificate is only a souvenir. No quest comes after this one: build whatever you like."
+				"§6Thank you for playing!"
+				""
+				"§8Needs quests of other chapters: Process Fluid Loss Optimization (HDV), Controlled Computation Optimization (ICV), Imitation Void Archives (research) (IRV), Cross-Analysis of Otherworldly Data (IRV), Energy Load Coordination (IWV), Cross-Domain Operating Condition Verification (CEV)"
+			]
+			icon: "minecraft:dragon_egg"
+			id: "7A3C51D09E42B801"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7A3C51D09E42B803"
+					item: "gtceu:nan_certificate"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			subtitle: "The end of the pack"
+			tasks: [
+				{
+					advancement: "hk3gtl:guide/finale"
+					criterion: ""
+					icon: "minecraft:dragon_egg"
+					id: "7A3C51D09E42B802"
+					title: "Finish the final review"
+					type: "advancement"
+				}
+			]
+			title: "The Name a Civilization Leaves"
+			x: 45.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B50C826B7C24906"
+				"4B5FC4B53A78C492"
+				"4B5266CE4AF9372D"
+			]
+			description: [
+				"The flagship itself, in full size: 1,145 blocks long, 549 wide, 240 high, about 1.47 million blocks. The final review of HK3 asks for it, built and standing."
+				"The controller is made in an Assembler. The Pattern Library chapter gives a pattern with all the blocks of the ship."
+				"It does not form like other machines: open its controller and press Check Hull. Do it again after a restart, or when you come back from far away: it shows an incomplete structure until then. Then run one batch in it with Programmed Circuit 1, with WSV power. The research of W15 stays locked without this batch. Check the hull just before the final review too."
+				"And yes, it flies: with 4,915,200 HW, the whole ship can jump, even to another dimension."
+				""
+				"§8Needs quests of other chapters: Imitation Ship System Integration (QAV), Confining Composite (WFV), Reconstructing Composite (WFV)"
+			]
+			icon: "hk3gtl:hyperion_flagship"
+			id: "4B5A1E0C28D7F301"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DF478CB5A84D1"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Build the flagship, then run it once"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5A1E0C28D7F302"
+					item: "hk3gtl:hyperion_flagship"
+					only_from_crafting: false
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:hyperion_bridge_module"
+					id: "4B5A1E0C28D7F303"
+					tags: ["hk3_batch_hyperion_shipboard_engineering"]
+					title: "Complete one batch in the Imitation Hyperion"
+					type: "custom"
+				}
+			]
+			title: "Imitation Hyperion"
+			x: 42.00d
+			y: -2.60d
+		}
+		{
+			dependencies: [
+				"4B5255658774BFB7"
+				"4B50C907A3CC0D16"
+				"4B50C826B7C24906"
+				"4B5A1E0C28D7F301"
+				"4B53D2C97ECE3811"
+			]
+			description: [
+				"Researches needed: Final Sequence World Bubble Cycle Engine, then the one below."
+				"Its controller needs §b8 Civilization Cycle Models§r: run W14 4 times with Programmed Circuit 1."
+				"The structure is huge: 1,101 blocks wide, 878 deep and 210 high, with 204,722 CEV Machine Casings. It runs with CEV Power."
+				"§b1. The research: Soaring Sky Pilgrimage Throne of Tree and Sea§r"
+				"RN-TAA · Civilization Engineering Acceptance Center · Programmed Circuit #4 (not consumed)"
+				"Put in: 1 Soulium Data Substrate and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"§6This research only works in W13§r, in research mode, like the one of W14."
+				"Before it, your team must run each of the 14 other Wonders once: Programmed Circuit 3 for W08, 5 for W12, 1 for the others."
+				"It also needs one batch in the Hyperion Hull Construction Controller (Programmed Circuit 1) and a Cross-Domain Civilization Validation Report, made in W09 with Programmed Circuit 2."
+				"Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,161,727,821,137,838,080 EU/t (CIV), from your wireless grid. Institute: only W13, in research mode."
+				"§b2. The last recipe:§r run W15 once with Programmed Circuit 6. It takes one product of each of the 14 other Wonders, the report, 1 Ship Engineering Archive and one of each CEV part."
+				""
+				"§8Needs quests of other chapters: Imitation Ship System Integration (QAV), CEV Machine Casing (CEV)"
+			]
+			icon: "hk3gtl:w15_tree_sea_audience_throne"
+			id: "4B5918482D84D530"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DF478CB5A84C7"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafting machine: W14 · Civilization Cycle Model"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5ED33AA3218409"
+					item: "hk3gtl:w15_tree_sea_audience_throne"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_wonder_k15"]
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:civilization_singularity"
+					id: "4B565F886D7A81DB"
+					tags: ["hk3gtl_quest_rn_taa"]
+					title: "Complete the Soaring Sky Pilgrimage Throne of Tree and Sea"
+					type: "custom"
+				}
+			]
+			title: "W15 · Tree-Sea Audience Credential"
+			x: 42.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B51C820096302E2"
+				"4B591448503FE870"
+			]
+			description: [
+				"Put in: 1 Imitation Corruption Core and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks W13 · Bounded Research Model."
+				"Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,161,727,821,137,838,080 EU/t (CIV), from your wireless grid. Institute: tier 5."
+				""
+				"§8Needs quests of other chapters: Civilization Cognition Dome (CIV), Finite-Step Result Verification (WSV)"
+			]
+			icon: "hk3gtl:research_point_computer"
+			id: "4B5F75BA5DA29F9C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-ASR · Civilization Engineering Acceptance Center · Programmed Circuit #21 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:research_point_computer"
+					id: "4B5201043FD06781"
+					tags: ["hk3gtl_quest_rn_asr"]
+					title: "Complete the Eroded Realm Self-Computing Research Matrix"
+					type: "custom"
+				}
+			]
+			title: "Eroded Realm Self-Computing Research Matrix"
+			x: 36.00d
+			y: 3.90d
+		}
+		{
+			dependencies: [
+				"4B5F75BA5DA29F9C"
+				"4B522E39065BAE09"
+				"4B53A013546F4FF4"
+				"4B5024CC6F0E23DA"
+				"4B5255658774BFB7"
+			]
+			description: [
+				"Put in: 1 Soulium Data Substrate and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First run W09, W11, W13 and W14 once each with Programmed Circuit 1."
+				"Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,161,727,821,137,838,080 EU/t (CIV), from your wireless grid. Institute: tier 5."
+			]
+			icon: "hk3gtl:world_maintenance_specimen"
+			id: "4B50C907A3CC0D16"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-CAV · Civilization Engineering Acceptance Center · Programmed Circuit 3 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:world_maintenance_specimen"
+					id: "4B5BA12CA508B968"
+					tags: ["hk3gtl_quest_rn_cav"]
+					title: "Complete Cross-Validation of Civilization Achievements"
+					type: "custom"
+				}
+			]
+			title: "Cross-Validation of Civilization Achievements"
+			x: 42.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B55EF1E9B3DACDA"
+				"4B51E9867D106612"
+			]
+			description: [
+				"Put in: 1 World Model Carrier and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"§6This research only works in W13.§r Build W13 · Bounded Research Model, switch it to research mode, then start and finish the topic there. Your Research Institute shows it as locked."
+				"Your team also needs one simulated World Bubble that it built, stabilized and ended itself."
+				"It unlocks W14 · Civilization Cycle Model."
+				"Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,161,727,821,137,838,080 EU/t (CIV), from your wireless grid. Institute: only W13, in research mode."
+			]
+			icon: "hk3gtl:stable_simulated_world_bubble"
+			id: "4B5024CC6F0E23DA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-WCE · Civilization Engineering Acceptance Center · Programmed Circuit 8 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:stable_simulated_world_bubble"
+					id: "4B537D8AFE1F512E"
+					tags: ["hk3gtl_quest_rn_wce"]
+					title: "Complete the Final Sequence World Bubble Cycle Engine"
+					type: "custom"
+				}
+			]
+			title: "Final Sequence World Bubble Cycle Engine"
+			x: 39.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5049156571FB42"
+				"4B500FF210FA8348"
+			]
+			description: [
+				"Researches needed: Myriad Civilization Consensus Matrix and Fallen Star Gravitational Singularity Foundry."
+				"Its controller needs §b8 Civilization Consensus Archives§r. Run W09 4 times with Programmed Circuit 1: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with CIV Power."
+			]
+			icon: "hk3gtl:w10_gravitational_singularity_forge"
+			id: "4B55CCA4D601F13B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DB9E85EFE5752"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafted in: W09 · Civilization Consensus Archive"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B53BB6F3E31259C"
+					item: "hk3gtl:w10_gravitational_singularity_forge"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_wonder_k10"]
+					type: "item"
+				}
+			]
+			title: "W10 · Gravitational Singularity"
+			x: 27.00d
+			y: -1.20d
+		}
+		{
+			dependencies: [
+				"4B5DBCCB3FAC3E98"
+				"4B529183EBE8C67D"
+			]
+			description: [
+				"Researches needed: Thousand-Law Distributed Industrial Dominion and Discipline Energy Constraint Wall."
+				"Its controller needs §b8 Distributed Industrial Contracts§r. Run W11 4 times with Programmed Circuit 1: each run gives 2."
+				"Run it once more and keep 1: the last recipe of W15 takes one product of every Wonder."
+				"It runs with CIV Power."
+			]
+			icon: "hk3gtl:w12_global_energy_constraint_wall"
+			id: "4B59A48A5F3C2FD2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D7D034F8050F4"
+					tags: ["sparks_5000000000"]
+					title: "5,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Crafted in: W11 · Distributed Industrial Contract"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5F3A77F762206C"
+					item: "hk3gtl:w12_global_energy_constraint_wall"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_wonder_k12"]
+					type: "item"
+				}
+			]
+			title: "W12 · Global Energy Constraint"
+			x: 33.00d
+			y: -1.20d
+		}
+	]
+	subtitle: ["The end of the pack"]
+	title: "The fifteen Wonders"
+}

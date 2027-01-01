@@ -135,7 +135,6 @@
 		}
 		{
 			dependencies: [
-				"1999B90B73BAB11F"
 				"233CA36D529EC3FB"
 			]
 			description: ["Mine ores from the void"]
@@ -636,22 +635,9 @@
 			title: "Things That Flow Out of the Pyrolyse Oven"
 			x: 48.0d
 			y: 4.0d
-		}
+		}
 		{
-			description: ["An optional way of obtaining Oil during the LV era; you can also just fill buckets yourself"]
-			hide_dependency_lines: true
-			icon: "gtceu:lv_pump"
-			id: "6DEAA19092FBCF99"
-			tasks: [{
-				id: "42E23ED61B2417CC"
-				item: "gtceu:lv_pump"
-				type: "item"
-			}]
-			x: 43.5d
-			y: 4.0d
-		}
-		{
-			dependencies: ["6DEAA19092FBCF99"]
+			dependencies: ["68765386EA084EC0"]
 			icon: "gtceu:oil_medium_bucket"
 			icon_scale: 2.0d
 			id: "2451D79084562C67"
@@ -1619,7 +1605,7 @@
 				type: "item"
 			}]
 			shape: "diamond"
-			subtitle: "Used from HV on, for the Module Base"
+			subtitle: "Needed for the Module Base of the Space Elevator"
 			tasks: [
 				{
 					id: "5F7B3AED2B6CAEC6"
@@ -6778,52 +6764,7 @@
 			title: "And Some Miscellaneous Dusts"
 			x: 22.0d
 			y: 8.0d
-		}
-		{
-			description: ["You will see many kinds of oil spouting in the Overworld; the Ad Astra oil that spouts in the ocean is completely useless"]
-			icon: "ad_astra:oil_bucket"
-			id: "113D8AE67948F32E"
-			optional: true
-			tasks: [{
-				id: "685DD7E3D6ECAE89"
-				type: "checkmark"
-			}]
-			title: "Oil"
-			x: 45.0d
-			y: 2.0d
-		}
-		{
-			description: ["Like Oil, Ad Astra's Fuel has no use whatsoever"]
-			icon: "ad_astra:fuel_bucket"
-			id: "29C1F160ECAA561A"
-			optional: true
-			tasks: [{
-				id: "7927D04D69656205"
-				type: "checkmark"
-			}]
-			title: "Fuel"
-			x: 46.5d
-			y: 2.0d
-		}
-		{
-			description: [
-				"Structures on the Moon may contain chests containing Desh, as well as Desh Raw Ore"
-				""
-				"Structures on Venus contain Netherrack and Ancient Debris"
-				""
-				"The temple structure on Mars always contains one Ostrum Block"
-			]
-			icon: "ad_astra:moon_cheese_ore"
-			id: "3AB939B4878750A7"
-			optional: true
-			tasks: [{
-				id: "266B8FD89AAB2C20"
-				type: "checkmark"
-			}]
-			title: "Structure Generation"
-			x: 48.0d
-			y: 2.0d
-		}
+		}
 		{
 			hide_dependent_lines: true
 			icon: "gtceu:ammonium_nitrate_solution_bucket"

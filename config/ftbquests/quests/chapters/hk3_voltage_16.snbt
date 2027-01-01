@@ -1,0 +1,741 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_16"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_cev"
+	id: "4B552A261EEC6A8F"
+	images: [
+		{
+			height: 7.96d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.83d
+			x: 2.70d
+			y: 0.00d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 2.70d
+			y: -4.20d
+		}
+		{
+			height: 4.68d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.64d
+			x: 13.70d
+			y: 0.00d
+		}
+		{
+			height: 1.14d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.13d
+			x: 13.70d
+			y: -2.80d
+		}
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.59d
+			x: 24.60d
+			y: 0.00d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 24.60d
+			y: -3.40d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.19d
+			x: 2.00d
+			y: 7.20d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 2.00d
+			y: 5.00d
+		}
+	]
+	order_index: 16
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "5A7DD6E325E8CF0E"
+			linked_quest: "4B500FF210FA8348"
+			shape: "gear"
+			size: 2.0d
+			x: 5.40d
+			y: 0.00d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"4B50C907A3CC0D16"
+			]
+			description: [
+				"Process an Analyzed Honkai Sample in the Legacy Technology Reverse Engineering Laboratory with Programmed Circuit 10. It compares the machines, recipes, inputs and outputs of the three sources, and gives back a Honkai Reference Sample."
+				""
+				"§8Needs quests of other chapters: Cross-Validation of Civilization Achievements (Wonders)"
+			]
+			icon: "hk3gtl:honkai_reference_sample"
+			id: "4B517FCB2C3DA737"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Compare facilities, recipes, and input/output balances across existing sources"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_reference_sample"
+					id: "4B55F50D8D6C93A8"
+					tags: ["hk3gtl_quest_existing_three_domain_difference" "hk3_batch_industrial_three_domain_difference"]
+					title: "Complete one batch: Three-Domain Discrepancy Audit"
+					type: "custom"
+				}
+			]
+			title: "Three-Domain Discrepancy Audit"
+			x: 0.00d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5C0187E115F91B"
+			]
+			description: [
+				"The last material is aged on purpose, taken apart, repaired and used again."
+				"§6What it is for:§r CEV Machine Casings build the last Wonder, W15, and its final recipe takes one of each CEV part."
+			]
+			icon: "hk3gtl:voltage_machine_casing_civ"
+			id: "4B512A71D8CE5C05"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "A material that is aged, repaired and used again"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5FEF52AD01F416"
+					item: "hk3gtl:voltage_machine_casing_civ"
+					type: "item"
+				}
+			]
+			title: "From CIV to CEV"
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B50E11E02DBF988"
+				"4B5A1B643F27B96F"
+			]
+			description: [
+				"§bReplaceable Service Interposer§r: Soulium Precision Processing Center · CIV Power"
+				"Also gives: Hot Honkai Coolant. Stays in the machine: Circuit Lithography Mask. Uses 120 HW/t."
+				"§bDrainable Service Loop Jacket§r: Precision Assembler · CIV Power"
+				"Also gives: Hot Honkai Coolant. Uses 104 HW/t."
+				"§bPerennial Handover Checkpoint Core§r: Circuit Assembly Line · CIV Power"
+				"Uses 224 HW/t."
+				"§bMaintainable Actuator Cartridge§r: Precision Assembler · CIV Power"
+				"Uses 120 HW/t."
+				""
+				"§8Needs quests of other chapters: Circuits · CIV (CIV)"
+			]
+			icon: "hk3gtl:drainable_service_loop_jacket"
+			id: "4B5AA35FEA9ACA0D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7D9D64915A86A7"
+					item: "hk3gtl:replaceable_service_interposer"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D851789914268"
+					item: "hk3gtl:perennial_handover_checkpoint_core"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DEA7C75721471"
+					item: "hk3gtl:maintainable_actuator_cartridge"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D31814B80435D"
+					item: "hk3gtl:drainable_service_loop_jacket"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B51B908BCE3EC1F"
+					item: "hk3gtl:replaceable_service_interposer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B544BF33FDA54C2"
+					item: "hk3gtl:perennial_handover_checkpoint_core"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5AB030FDB797C3"
+					item: "hk3gtl:maintainable_actuator_cartridge"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5DC83E0FA8F593"
+					item: "hk3gtl:drainable_service_loop_jacket"
+					type: "item"
+				}
+			]
+			title: "Circuit components · CEV"
+			x: 22.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5AA35FEA9ACA0D"
+			]
+			description: [
+				"Made in: Suprachronal Assembly Line · CIV Power"
+				"Uses 432 HW/t."
+				"It is the last circuit of HK3. The CEV parts use it."
+			]
+			icon: "hk3gtl:cev_processor_mainframe"
+			id: "4B537E66D4F8E7F4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D1BD053468A69"
+					item: "hk3gtl:cev_processor_mainframe"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Suprachronal Assembly Line · CIV Power"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B577B699B89EE7E"
+					item: "hk3gtl:cev_processor_mainframe"
+					type: "item"
+				}
+			]
+			title: "Civilization Endurance Mainframe"
+			x: 24.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B537E66D4F8E7F4"
+				"4B5AA2239404F68C"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (CEV)§r: Assembler · CIV Power"
+				"Used for: Conveyor Module (CEV), Tree-Sea Audience Credential, Electric Piston (CEV), Electric Pump (CEV), Robot Arm (CEV)."
+				"§bElectric Piston (CEV)§r: Assembler · CIV Power"
+				"Used for: Tree-Sea Audience Credential, Robot Arm (CEV)."
+				"§bElectric Pump (CEV)§r: Assembler · CIV Power"
+				"Used for: Tree-Sea Audience Credential, Civilization Wonder Prefabricated Component."
+				"§bConveyor Module (CEV)§r: Assembler · CIV Power"
+				"Used for: Tree-Sea Audience Credential, Civilization Wonder Prefabricated Component."
+				"§bRobot Arm (CEV)§r: Assembler · CIV Power"
+				"Used for: Tree-Sea Audience Credential, Civilization Wonder Prefabricated Component."
+				""
+				"§8Needs quests of other chapters: The five parts · CIV (CIV)"
+			]
+			icon: "hk3gtl:robot_arm_cev"
+			id: "4B5D5D2C42CBA0AA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DAED833944AE1"
+					item: "hk3gtl:electric_motor_cev"
+					type: "item"
+				}
+				{
+					id: "5A7DE393BC910AB7"
+					item: "hk3gtl:electric_piston_cev"
+					type: "item"
+				}
+				{
+					id: "5A7DA081B0995C91"
+					item: "hk3gtl:electric_pump_cev"
+					type: "item"
+				}
+				{
+					id: "5A7DB85FBBB69AD6"
+					item: "hk3gtl:conveyor_module_cev"
+					type: "item"
+				}
+				{
+					id: "5A7D0CAF97B50E7D"
+					item: "hk3gtl:robot_arm_cev"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B57F313129483BF"
+					item: "hk3gtl:electric_motor_cev"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B51BE2DBC18CF30"
+					item: "hk3gtl:electric_piston_cev"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5F57A12E46D8A5"
+					item: "hk3gtl:electric_pump_cev"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B504C54871503F9"
+					item: "hk3gtl:conveyor_module_cev"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5D01502500296C"
+					item: "hk3gtl:robot_arm_cev"
+					type: "item"
+				}
+			]
+			title: "The five parts · CEV"
+			x: 27.20d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B537E66D4F8E7F4"
+				"4B56BA011C237249"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (CEV)§r: Assembler · CIV Power"
+				"Used for: Tree-Sea Audience Credential, World Maintenance Specimen, Field Generator (CEV)."
+				"§bEmitter (CEV)§r: Assembler · CIV Power"
+				"Used for: Civilization Singularity, Tree-Sea Audience Credential, Field Generator (CEV)."
+				"§bField Generator (CEV)§r: Assembler · CIV Power"
+				"Used for: Tree-Sea Audience Credential, World Maintenance Specimen."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · CIV (CIV)"
+			]
+			icon: "hk3gtl:field_generator_cev"
+			id: "4B5F6FE9D2F04DCA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D910F9B49FBAB"
+					item: "hk3gtl:sensor_cev"
+					type: "item"
+				}
+				{
+					id: "5A7D54E52298F164"
+					item: "hk3gtl:emitter_cev"
+					type: "item"
+				}
+				{
+					id: "5A7DFAEBC44A6ED9"
+					item: "hk3gtl:field_generator_cev"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B55E69AAB9E94F6"
+					item: "hk3gtl:sensor_cev"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B542FF1A20909FF"
+					item: "hk3gtl:emitter_cev"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B58D095E455F9FA"
+					item: "hk3gtl:field_generator_cev"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · CEV"
+			x: 27.20d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B55EF1E9B3DACDA"
+				"4B52C7B2C8A73F92"
+			]
+			description: [
+				"§bReplaceable Service Interface Tile§r: Soulium Precision Processing Center · CIV Power"
+				"Uses 64 HW/t."
+				"§bReversible Service Bonding Medium§r: Soulium Precursor Preparation Vessel · CIV Power"
+				"Uses 64 HW/t."
+				""
+				"§8Needs quests of other chapters: Civilization Cognition Dome Project (Wonders), Civilization Quadrisystem Matrix · all shapes (CIV)"
+			]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B5F4C2DA483A40E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "What its first steps use up"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5413ED560C2C7C"
+					item: "hk3gtl:replaceable_service_interface_tile"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:nano_ceramic"
+					id: "4B55D3239682F8CD"
+					tags: ["hk3gtl_quest_cev_n02"]
+					title: "Complete one batch: Reversible Service Bonding Medium"
+					type: "custom"
+				}
+			]
+			title: "Before the new material · CEV"
+			x: 9.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5F4C2DA483A40E"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bPerennial Service Composite Process Intermediate 1§r: Honkai-Resistant Coating Array · CIV Power"
+				"Also gives: Spent Honkai Interface Carrier. Uses 640 HW/t."
+				"§bPerennial Service Composite Process Intermediate 2§r: Soulium Polymerization Die Caster · CIV Power"
+				"Uses 768 HW/t."
+				"§bPerennial Service Composite Process Intermediate 3§r: Soulium Reconstruction Annealing Furnace · CIV Power"
+				"Also gives: Hot Honkai Coolant, Spent Stress Relief Conditioning Bath. Uses 896 HW/t."
+				"§bPerennial Service Composite Process Intermediate 4§r: Soulium Precision Processing Center · CIV Power"
+				"Also gives: Perennial Service Composite Unrecoverable Tailings, Spent Soulium Solvent. Uses 640 HW/t."
+				"§bPerennial Service Composite Process Intermediate 5§r: Honkai-Resistant Coating Array · CIV Power"
+				"Uses 896 HW/t."
+				"§bPerennial Service Composite Billet§r: Soulium Precision Processing Center · CIV Power"
+				"Also gives: Hot Honkai Coolant. Uses 640 HW/t."
+			]
+			icon: "hk3gtl:perennial_service_composite_billet"
+			id: "4B5BEBA39F5F2638"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7DB2B39A76C820"
+					item: "hk3gtl:perennial_service_composite_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B50DE7F0D72C9FF"
+					item: "hk3gtl:perennial_service_composite_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B510952B3A08F0E"
+					item: "hk3gtl:perennial_service_composite_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B54F6A3D6F2949A"
+					item: "hk3gtl:perennial_service_composite_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 28L
+					id: "4B50735E50941723"
+					item: "hk3gtl:perennial_service_composite_stage_4"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B52F21F66EC39D8"
+					item: "hk3gtl:perennial_service_composite_stage_5"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B52DDBE33CA6413"
+					item: "hk3gtl:perennial_service_composite_billet"
+					type: "item"
+				}
+			]
+			title: "Perennial Service Composite Billet"
+			x: 12.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5BEBA39F5F2638"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bPerennial Service Composite: Plate, Rod, Frame Component, Ring, Foil, Composite Fine Wire§r: Soulium Precision Processing Center · CIV Power"
+				"Stays in the machine: Soulium Microstructure Template. Uses 448 HW/t."
+			]
+			icon: "hk3gtl:perennial_service_composite_fine_wire"
+			id: "4B50E11E02DBF988"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B517C631F7EF1D4"
+					item: "hk3gtl:perennial_service_composite_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5317B23E517E2A"
+					item: "hk3gtl:perennial_service_composite_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5B895AC9D9021C"
+					item: "hk3gtl:perennial_service_composite_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B551A6E7EA5495E"
+					item: "hk3gtl:perennial_service_composite_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B519AFDF46DF4C7"
+					item: "hk3gtl:perennial_service_composite_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B59F3C824918EB3"
+					item: "hk3gtl:perennial_service_composite_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Perennial Service Composite · all shapes"
+			x: 15.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B50E11E02DBF988"
+				"4B5C0187E115F91B"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · CIV Power"
+				"Also gives: Hot Honkai Coolant. Uses 896 HW/t."
+				"Each one is built around 1 casing of the voltage before."
+				"§6Automate it:§r one of each HK3 machine takes about 205,000 of them in all. Most go in the last Wonder, W15."
+				""
+				"§8Needs quests of other chapters: CIV Machine Casing (CIV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_cev"
+			id: "4B53D2C97ECE3811"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "521A9037FD0A50BB"
+					item: "hk3gtl:voltage_machine_casing_cev"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Assemble the serviceable materials into the final-tier casing"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B51B7ABD89728F1"
+					item: "hk3gtl:voltage_machine_casing_cev"
+					type: "item"
+				}
+			]
+			title: "CEV Machine Casing"
+			x: 17.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B53D2C97ECE3811"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 CEV Machine Casing gives back 1 CIV Machine Casing, 16 plates, 2 frame components, 16 rings and 28 Perennial Service Composite Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 64 scrap become 384 Recovered Fraction and 128 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Precision Processing Center, 64 Recovered Fraction and fresh material make 16 Perennial Service Composite Process Intermediate 1. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Fluid Solidifier turns 128 tailings into 16 Ashes."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:perennial_service_composite_classified_scrap"
+			id: "4B594BFC1472C1F8"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "72DEB6CE9C592AD7"
+					item: "hk3gtl:perennial_service_composite_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "CEV Recycling"
+			x: 0.00d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B5AA2239404F68C"
+				"4B56BA011C237249"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · CIV Power"
+				"The controllers of W09, W11, W13, W14 and W15 need it."
+				""
+				"§8Needs quests of other chapters: The five parts · CIV (CIV), Sensor, Emitter, Field Generator · CIV (CIV)"
+			]
+			icon: "hk3gtl:replaceable_service_bay"
+			id: "4B50F2613657A6F7"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "House the wear-prone sealing layer and sampling port in an independent bay"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B53B2E049A7C3DA"
+					item: "hk3gtl:replaceable_service_bay"
+					type: "item"
+				}
+			]
+			title: "Replaceable Service Bay"
+			x: 0.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B517FCB2C3DA737"
+			]
+			description: [
+				"Put in: 1 World Model Carrier and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks no machine, but the final review of HK3 asks for every research."
+				"Research cost: 9,690 research points, or CIV Circuit × 10 and Tritanium Plate × 144 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,161,727,821,137,838,080 EU/t (CIV), from your wireless grid. Institute: tier 5."
+			]
+			icon: "hk3gtl:cognitive_composite"
+			id: "4B5744A886919F5B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-DVC · Legacy Technology Reverse Engineering Laboratory · Programmed Circuit #3 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:cognitive_composite"
+					id: "4B5E5E6AE70BF9C9"
+					tags: ["hk3gtl_quest_rn_dvc"]
+					title: "Complete Cross-Domain Operating Condition Verification"
+					type: "custom"
+				}
+			]
+			title: "Cross-Domain Operating Condition Verification"
+			x: 2.60d
+			y: 0.00d
+		}
+	]
+	subtitle: ["Voltage 16 of 16 after MAX"]
+	title: "CEV · Continuity Voltage"
+}

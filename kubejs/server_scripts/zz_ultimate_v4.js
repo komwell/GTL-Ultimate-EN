@@ -79,6 +79,8 @@ ServerEvents.recipes(function (event) {
     // v5.0. Millennium Joint: its 8 Central Graviton Flow Regulators were 95% of the price of the Millennium Stars.
     // Same recipe with 32 Chaotic Energy Cores, in kubejs/data/gtl_ultimate/recipes
     event.remove({ id: "gt_shanhai:suprachronal_assembly_line/millennium_stars/millennium_joint" })
+    // v5.5. Absolute Quantum Perfect Purification Unit: its 6 catalysts are not in the game, it could never run
+    event.remove({ id: 'dishanhai:primordial_matter_recombination/primordial_matter_recombination_absolute_quantum_purification' })
     // v5.0. Guixu Kerr Singularity Engine: it only runs with the Penrose Containment Field, which cannot be obtained
     ;["assembler/guixu_kerr_singularity_engine", "assembler/guixu_kerr_singularity_engine_expansion", "assembler/kerr_laminate_beam_guidance",
         "guixu_matter_decompression/kerr_orbit_blank", "guixu_matter_decompression/kerr_core_rework",

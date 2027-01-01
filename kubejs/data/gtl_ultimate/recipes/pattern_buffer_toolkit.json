@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "gtlcore:me_pattern_buffer_copy"
+    },
+    {
+      "item": "gtlcore:me_pattern_buffer_cut"
+    },
+    {
+      "item": "ae2:engineering_processor"
+    }
+  ],
+  "result": {
+    "item": "gt_shanhai:pattern_buffer_toolkit",
+    "count": 1
+  }
+}

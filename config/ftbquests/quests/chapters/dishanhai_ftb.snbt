@@ -810,7 +810,7 @@
 			dependencies: ["63E267F8BF4E21D5"]
 			description: [
 				"With this module, the Molecular Assembler Matrix finishes every crafting task in 1 tick."
-				"The matrix is limited to 2,147,483,647 parallels: past that number, more cores or modules change nothing."
+				"The matrix is limited to 2,147,483,647 parallels: past that number, more cores or modules change nothing. Only a Super Parallel Core lifts the limit."
 			]
 			id: "03AC446865558265"
 			optional: true
@@ -972,10 +972,7 @@
 		{
 			dependencies: ["3FF8EB0358A4E9C4"]
 			dependency_requirement: "one_completed"
-			description: [
-				"Change: increased recipe output"
-				"1000mb⇒10000mb"
-			]
+			description: ["One Cobblestone gives 10,000 mB of lava here, instead of 1,000 mB. Andesite works too."]
 			id: "578493742151E913"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1451,7 +1448,10 @@
 				"0D52624BCB5B0510"
 				"628EF3BC8311AA3C"
 			]
-			description: ["This module opens many simpler recipes: check its uses in JEI. It is never consumed by them."]
+			description: [
+				"This module opens many simpler recipes: check its uses in JEI. It is never consumed by them."
+				"Cast in the Primordial Matter Caster. The recipe only runs with 16 Basic Matter Modules in its Matter Module slot. They are not consumed."
+			]
 			id: "0060A9650DFD592B"
 			ignore_reward_blocking: true
 			quest_enhance_disable_scroll_paging: false
@@ -1479,7 +1479,10 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["3FF8EB0358A4E9C4"]
+			dependencies: [
+				"3FF8EB0358A4E9C4"
+				"0060A9650DFD592B"
+			]
 			description: ["No oxygen needed"]
 			id: "6237BA03F68754C3"
 			quest_enhance_disable_scroll_paging: false
@@ -1497,7 +1500,10 @@
 				"7C6E4DD043AFCFDD"
 				"219D3AB87BA95373"
 			]
-			description: ["Very expensive, but worth far more than it costs"]
+			description: [
+				"Very expensive, but worth far more than it costs"
+				"Cast in the Primordial Matter Caster. The recipe only runs with 64 Eternal Matter Modules in its Matter Module slot. They are not consumed."
+			]
 			icon: "dishanhai:wzcz3"
 			id: "1B93E587758C738F"
 			quest_enhance_disable_scroll_paging: false
@@ -1517,7 +1523,7 @@
 				"The heat of stars has helped us get many things done"
 				"Why not harvest stellar matter for our own use?"
 				"&7Star Fragments&f can start the Stellar Finale mode in the &4Eye of Harmony"
-				"Requires Raw Star Matter as a prerequisite fluid"
+				"That mode also needs Raw Star Matter Plasma as an input fluid"
 			]
 			icon: "dishanhai:god_forge_mod"
 			id: "1695466EFDA07A57"
@@ -1580,8 +1586,7 @@
 		{
 			dependencies: ["0060A9650DFD592B"]
 			description: [
-				"The starter module can reverse circuit modules below ZPM"
-				"1 ULV = 1 universal ULV, 1 LV = 16 universal ULV, 1 MV = 16 universal LV"
+				"With a Matter Deduction Module, an Assembler turns 1 circuit into 16 Universal Circuit Boards of the tier below, up to LuV boards. The module is not consumed."
 			]
 			id: "246BA51024D7D6FE"
 			quest_enhance_disable_scroll_paging: false
@@ -1599,6 +1604,7 @@
 				"689436044B8719EB"
 				"5883A25AB4E55B6B"
 			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 16 Dark Star Matter Modules in its Matter Module slot. They are not consumed."]
 			id: "1853D217A4BF3DE9"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1626,7 +1632,10 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["3FF8EB0358A4E9C4"]
+			dependencies: [
+				"3FF8EB0358A4E9C4"
+				"0060A9650DFD592B"
+			]
 			description: ["With a Matter Deduction Module, an Assembler makes 1 iodine dust from 1 bucket of salt water. The module is not consumed."]
 			id: "24722615B09441BE"
 			quest_enhance_disable_scroll_paging: false
@@ -1684,7 +1693,7 @@
 			dependencies: ["1B93E587758C738F"]
 			id: "251497212DFF7000"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "A cheaper controller"
+			subtitle: "A simpler recipe, with a Matter Creation Module"
 			tasks: [{
 				id: "52C8E685B5745212"
 				item: "kubejs:suprachronal_mainframe_complex"
@@ -1697,7 +1706,7 @@
 			dependencies: ["1695466EFDA07A57"]
 			id: "1FBCDECCC0D2F6D3"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Very cheap, but you need a lot of them"
+			subtitle: "Each one takes billions of Star Fragments"
 			tasks: [{
 				id: "6E190E5E9527F090"
 				item: "dishanhai:cshx"
@@ -2179,7 +2188,7 @@
 			dependencies: ["519BF0EC71C52B6B"]
 			description: [
 				"The Cosmic Probe outputs fluids. None of its recipes need computation"
-				"Also one of the prerequisites for the Godforge Finale module"
+				"It is also needed for the Godforged Stellar End Module"
 			]
 			id: "1B9A59912C4A675A"
 			quest_enhance_disable_scroll_paging: false
@@ -2224,7 +2233,7 @@
 			dependencies: ["1853D217A4BF3DE9"]
 			id: "291AC422A65EEA10"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Sculk single-step recombination"
+			subtitle: "Sculk items, used again in UEV"
 			tasks: [
 				{
 					id: "67DD71876AB39C16"
@@ -2306,7 +2315,7 @@
 			dependencies: ["1FBCDECCC0D2F6D3"]
 			id: "027CAA4D79BAFC89"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Simplified..."
+			subtitle: "A second recipe, made from Primordial Stars"
 			tasks: [{
 				id: "1145DD73D4C9FFEA"
 				item: "gtladditions:thread_modifier_hatch"
@@ -2344,7 +2353,7 @@
 		}
 		{
 			dependencies: ["246BA51024D7D6FE"]
-			description: ["Packer parallel too low? No worries, Assembler + subspace will save you"]
+			description: ["The Packer is slow for this. With a Matter Deduction Module, an Assembler turns 1 circuit into 16 Universal Circuit Boards of the tier below, up to LuV. For ZPM, use a Matter Recombination Module. The module is not consumed."]
 			id: "0DAD09990BF7B2B8"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "The Assembler replaces the Packer"
@@ -2359,9 +2368,10 @@
 		}
 		{
 			dependencies: ["54C27DF38E417217"]
+			description: ["With a Matter Recombination Module and a little water, a Circuit Assembler turns a UV to MAX circuit into its Universal Circuit Board. The module is not consumed."]
 			id: "40A558185904A150"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Without further ado..."
+			subtitle: "The Circuit Assembler replaces the Packer"
 			tasks: [{
 				id: "0E438276E1254F7B"
 				item: "kubejs:zpm_universal_circuit"
@@ -2433,8 +2443,8 @@
 		{
 			dependencies: ["0847D3D95772DD9D"]
 			description: [
-				"You no longer need lenses, the circuit boards will speak for you. Up to 15x output"
-				"UIV circuits +50% output"
+				"No lens needed: the Programmed Circuit chooses the wafer."
+				"The Cosmic Soc Wafer gives 15 times the output of a Periodicium Wafer."
 			]
 			id: "207909664A19BB6F"
 			quest_enhance_disable_scroll_paging: false
@@ -2462,10 +2472,10 @@
 		}
 		{
 			dependencies: ["207909664A19BB6F"]
-			description: ["Lowered to the UEV tier"]
+			description: ["The Space Elevator can now collect Liquid Spacetime from UEV, with a Space Drone MK3."]
 			id: "16D2E90FD44F0EDB"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "To cope with the Hypercube wafer recipe"
+			subtitle: "Liquid Spacetime, long before the Eye of Harmony"
 			tasks: [
 				{
 					amount: 1000L
@@ -2494,12 +2504,12 @@
 				"1442CA9C5A49EBD6"
 			]
 			description: [
-				"Top-tier wafer, 100x output multiplier. Cheap in itself, but the prerequisite Matter Creation module is expensive"
+				"The best wafer. It is cheap, but it needs a Matter Creation Module, which is not consumed."
 				"Before you get the Genesis module, you can use the Prepare Primary Soc Wafer"
 			]
 			id: "1CFB9B3BE58A519E"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "65536*MAX Ultimate Wafer +10000% output"
+			subtitle: "The last wafer: 10 times the output of the Cosmic Soc Wafer"
 			tasks: [{
 				id: "5FE0D8F2D70990B9"
 				item: "dishanhai:soc"
@@ -2511,7 +2521,7 @@
 		{
 			id: "1442CA9C5A49EBD6"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "MAX-tier wafer +400% output"
+			subtitle: "MAX-tier wafer: 8 to 8.5 times the output for most wafers, less for SoC wafers"
 			tasks: [{
 				id: "5806656D7DF5213D"
 				item: "gtladditions:prepare_primary_soc_wafer"
@@ -2525,7 +2535,7 @@
 			icon: "gtladditions:infinity_wafer"
 			id: "2BFBCC1714C6B2FC"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "OpV-tier wafer  +250% output"
+			subtitle: "OpV-tier wafer: 7 times the output for most wafers, less for SoC wafers"
 			tasks: [
 				{
 					id: "4DE074F8E1CDFED3"
@@ -2545,7 +2555,7 @@
 			dependencies: ["7BE66225F5C5A152"]
 			id: "299489C9A55D4387"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "UXV-tier wafer +100% output"
+			subtitle: "UXV-tier wafer: 5 times the output of the Cosmic Soc Wafer"
 			tasks: [{
 				id: "50E7FB9409811C49"
 				item: "kubejs:supracausal_ram_wafer"
@@ -2558,7 +2568,7 @@
 			dependencies: ["6455673315D69269"]
 			id: "5236A174516CF302"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "UIV-tier wafer +50% output"
+			subtitle: "UIV-tier wafer: 2.5 times the output of the Cosmic Soc Wafer"
 			tasks: [{
 				id: "06C23374F848405A"
 				item: "kubejs:cosmic_ram_wafer"
@@ -2666,8 +2676,8 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["519BF0EC71C52B6B"]
-			description: ["Advanced thread material, used to unlock Integer.MAX_VALUE threads on the Endgame Convergence Hub, a prerequisite item for multi-recipe"]
+			dependencies: ["7C6E4DD043AFCFDD"]
+			description: ["Some late recipes need it, like those of the Apocalyptic Torsion Quantum Matrix. It is not consumed."]
 			id: "499071D6DC3E032D"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "A miracle product on the timeline"
@@ -2676,29 +2686,24 @@
 				item: "dishanhai:time_reversal_protocol"
 				type: "item"
 			}]
-			x: 46.0d
-			y: 6.0d
+			x: 49.0d
+			y: -1.0d
 		}
 		{
-			dependencies: ["0D52624BCB5B0510"]
+			dependencies: ["7BE66225F5C5A152"]
 			id: "4369B1AF9044DB2D"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Dyeing..."
+			subtitle: "Every cleanroom and both gravities in one hatch, a UXV craft"
 			tasks: [
 				{
 					id: "37833A521B7DE25E"
 					item: "gtceu:law_cleaning_gravity_configuration_maintenance_hatch"
 					type: "item"
 				}
-				{
-					id: "73A26E2036875D5F"
-					item: "gtceu:maintenance_hatch"
-					type: "item"
-				}
 			]
-			title: "Simplified Maintenance Hatch"
-			x: 2.0d
-			y: 6.0d
+			title: "Configurable Gravity Law Cleaning Maintenance Hatch"
+			x: 41.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0CFCBADA589A5458"]
@@ -2741,7 +2746,7 @@
 		}
 		{
 			dependencies: ["499071D6DC3E032D"]
-			description: ["Macro Worldline Circuit 1 = all raw ores and ores. Circuit 2 = World Fragments. Circuit 3 = all dusts and ingots, but these recipes are turned off by default. Circuit 4 produces crystal and gaseous miracles. Circuit 5 produces every fluid Macro can output."]
+			description: ["With a Worldline Beacon, this machine makes World crystals, Miracle gas and many fluids at once. The Beacon is not consumed, and no circuit is needed."]
 			icon: "gtladditions:macro_atomic_resonant_fragment_stripper"
 			id: "1845FC289CA93B7F"
 			quest_enhance_disable_scroll_paging: false
@@ -2758,8 +2763,8 @@
 					type: "item"
 				}
 			]
-			x: 45.0d
-			y: 5.0d
+			x: 48.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["7726B4E8AE5F8E12"]
@@ -2831,14 +2836,14 @@
 				}
 			]
 			title: "Black Hole and Eye of Harmony Blasting"
-			x: 45.0d
-			y: 6.0d
+			x: 49.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["6CE6CDCBD7E3A6D8"]
 			id: "2276241434D7DE07"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Twisting Simulated Blast "
+			subtitle: "Two machines and an item to have before the late recipes"
 			tasks: [
 				{
 					id: "2BB1BF64C5261E33"
@@ -2860,7 +2865,7 @@
 			y: 7.0d
 		}
 		{
-			dependencies: ["75284E01C88675C4"]
+			dependencies: ["519BF0EC71C52B6B"]
 			id: "5109FA89EB14C87C"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "Beyond the gate are enemies everywhere, but those who chase the light are fearless. Are you ready?"
@@ -2869,11 +2874,11 @@
 				item: "dishanhai:collapse_tear"
 				type: "item"
 			}]
-			x: 10.0d
-			y: 5.0d
+			x: 45.0d
+			y: -1.0d
 		}
 		{
-			dependencies: ["689436044B8719EB"]
+			dependencies: ["519BF0EC71C52B6B"]
 			id: "5E4BB7036DFD6630"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -2881,8 +2886,8 @@
 				item: "dishanhai:bridge_and_gate"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 4.0d
+			x: 47.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["15520C12FF202C56"]
@@ -2897,11 +2902,11 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["689436044B8719EB"]
+			dependencies: ["15520C12FF202C56"]
 			icon: "gtceu:platinum_group_sludge_dust"
 			id: "06FA5207D186C1E7"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "There are three recipes: one basic recipe without Bridge and Gate, and two advanced ones with Bridge and Gate. The output is huge: one gives dust, the other straight ingots, though the straight ingots carry a penalty"
+			subtitle: "Platinum Group Sludge gives all six metals in one step. With a Bridge and Gate, it gives more metals and can give ingots"
 			tasks: [
 				{
 					id: "3A36F1078033D02B"
@@ -2918,15 +2923,10 @@
 					item: "dishanhai:wzcz2"
 					type: "item"
 				}
-				{
-					id: "1805A2CBAEE7F354"
-					item: "dishanhai:bridge_and_gate"
-					type: "item"
-				}
 			]
 			title: "Recombination: simplified and boosted platinum group"
-			x: 18.0d
-			y: 7.0d
+			x: 25.0d
+			y: -1.0d
 		}
 		{
 			description: ["A column title. The special items of the addon are below."]
@@ -2944,7 +2944,7 @@
 			dependencies: ["1E7C5F8F050C5B33"]
 			id: "2FD921878716E237"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "&$electric-A gift of the endgame"
+			subtitle: "10% less EU for a Primordial module, from MV"
 			tasks: [{
 				id: "2292400A7263643E"
 				item: "dishanhai:dark_energy_multiplier"
@@ -3315,15 +3315,14 @@
 		{
 			dependencies: ["0AE54F7EA5EB67EC"]
 			description: [
-				"72+ recipe classes plus one Chaos Synthesis recipe class. Chaos Synthesis runs every machine class (gtceu, gtlcore, gtladditions and gt_shanhai)"
+				"A joke machine, but &eDa Ming Technology&r needs one in its craft."
 				""
-				"&eAs the flavour text says: “Probability is not a random joke, it is the multiverse choosing a gift for you”"
-				""
-				"&cWarning: fusing many recipe classes with Chaos Synthesis causes severe recipe conflicts"
+				"It is a ULV machine with 1 item slot in, 1 item slot out and no fluids. It runs small recipes of a macerator, a furnace or a compressor, up to 8 EU/t."
+				"&cThe Chaos Synthesis and Disassembly modes never start."
 			]
 			id: "3DF6DA27953CFF4B"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Just kidding: it's a fun machine, don't take it too seriously"
+			subtitle: "72 recipe classes, and none of them useful"
 			tasks: [{
 				id: "31BD577440627A6E"
 				item: "gt_shanhai:seventy_two_changes"
@@ -3331,6 +3330,27 @@
 			}]
 			x: -9.5d
 			y: -10.5d
+		}
+		{
+			dependencies: ["3DF6DA27953CFF4B"]
+			description: [
+				"One machine for the recipes of 108 groups of machines. Choose the group in the machine."
+				""
+				"&eReal speed:&r a batch takes &e1 second&r, whatever the recipe. You can change it in the machine."
+				"&eReal parallels:&r 274,877,906,816, shared by up to 128 recipes at once."
+				"&eReal cost:&r the full EU of the recipes, from your wireless grid."
+			]
+			id: "5A1E0F5C0DE50011"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Infinity% faster, they say"
+			tasks: [{
+				id: "5A1E0F5C0DE50012"
+				item: "gt_shanhai:shanhai_nine_industrial"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -11.5d
 		}
 		{
 			dependencies: ["2D0BE813C8675556"]
@@ -3660,6 +3680,7 @@
 				"75284E01C88675C4"
 				"4F44426309BF4209"
 			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 16 Phantom Matter Modules in its Matter Module slot. They are not consumed."]
 			id: "2400B115523418FB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4204,6 +4225,7 @@
 				"3FF8EB0358A4E9C4"
 				"76B21EB95925EAEF"
 			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 4 Entry Matter Modules in its Matter Module slot. They are not consumed."]
 			id: "628EF3BC8311AA3C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4233,6 +4255,7 @@
 				"0847D3D95772DD9D"
 				"217109BB36CBCC0D"
 			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 64 Pinnacle Matter Modules in its Matter Module slot. They are not consumed."]
 			id: "06FCD74B64CBE2A8"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4263,6 +4286,7 @@
 				"6455673315D69269"
 				"06FCD74B64CBE2A8"
 			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 64 Ascension Matter Modules in its Matter Module slot. They are not consumed."]
 			id: "1F9DEFE274399056"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4274,7 +4298,11 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["275C851C1B602D16"]
+			dependencies: [
+				"275C851C1B602D16"
+				"06795792E774476F"
+			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 64 Chaos Matter Modules in its Matter Module slot. They are not consumed."]
 			id: "219D3AB87BA95373"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4344,7 +4372,7 @@
 			subtitle: "Five ways to end the story"
 			tasks: [{
 				id: "7F8126487F61A8EC"
-				title: "The Four Great Endings"
+				title: "The Five Endings"
 				type: "checkmark"
 			}]
 			title: "Ending"
@@ -4706,6 +4734,7 @@
 				"450194F36C3B9835"
 				"0060A9650DFD592B"
 			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 16 Matter Deduction Modules in its Matter Module slot. They are not consumed."]
 			id: "400D304B6777999A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4736,6 +4765,7 @@
 				"04AAAC655E620531"
 				"2400B115523418FB"
 			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 16 Transmutation Matter Modules in its Matter Module slot. They are not consumed."]
 			id: "5883A25AB4E55B6B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4762,7 +4792,11 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["1853D217A4BF3DE9"]
+			dependencies: [
+				"1853D217A4BF3DE9"
+				"62A6A3E4CB50DAA4"
+			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 16 Matter Recombination Modules in its Matter Module slot. They are not consumed."]
 			id: "4C8F9DC18C32762E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4793,6 +4827,7 @@
 				"15520C12FF202C56"
 				"2A9D43A44A7D3764"
 			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 64 Imaginary Matter Transition Reforging Modules in its Matter Module slot. They are not consumed."]
 			id: "584852085F6FFA97"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4823,6 +4858,7 @@
 				"7BE66225F5C5A152"
 				"1F9DEFE274399056"
 			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 64 Transfinite Matter Modules in its Matter Module slot. They are not consumed."]
 			id: "6D7CECFECA8797E4"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -4924,6 +4960,7 @@
 				"6CE6CDCBD7E3A6D8"
 				"584852085F6FFA97"
 			]
+			description: ["Cast in the Primordial Matter Caster. The recipe only runs with 64 Zeroing Matter Modules in its Matter Module slot. They are not consumed."]
 			id: "217109BB36CBCC0D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -4948,38 +4985,7 @@
 			}]
 			x: 30.0d
 			y: 1.0d
-		}
-		{
-			dependencies: ["7C6E4DD043AFCFDD"]
-			description: [""]
-			id: "3F2557E0898110AD"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "5AEA070EC3F67E64"
-				item: "dishanhai:bhd_hyper_seed"
-				type: "item"
-			}]
-			subtitle: "Beyond the event horizon, causality masters all things. Within it, the law of causality is annihilated. &l&cThe absolute tyrant of gravity, wielding the power of the event horizon"
-			tasks: [
-				{
-					id: "56445E3C16DCEED6"
-					item: "gt_shanhai:black_hole_containment"
-					type: "item"
-				}
-				{
-					id: "0104C21554433C4E"
-					item: "gtladditions:black_hole_seed"
-					type: "item"
-				}
-				{
-					id: "4BA80E788C0684D4"
-					item: "dishanhai:bhd_collapser"
-					type: "item"
-				}
-			]
-			x: 50.0d
-			y: 7.0d
-		}
+		}
 		{
 			dependencies: ["658D1CEC404603CF"]
 			id: "219983ECD7ADDCCA"
@@ -5059,6 +5065,10 @@
 		}
 		{
 			dependencies: ["176B093F7C0985E2"]
+			description: [
+				"A module, not a reactor on its own: bind it to the Workshop with a Data Module, and keep the Workshop fuelled."
+				"Its fusion recipes need no startup EU."
+			]
 			id: "21AD7655798AA3EA"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -5268,7 +5278,7 @@
 			dependencies: ["0CFCBADA589A5458"]
 			description: [
 				"The Shanhai shop sells items for &eSparks&r. Open it with the Shop Terminal or the Shanhai Wallet."
-				"&eTo get Sparks:&r sell First Light and other light items in Spark Exchange, or exchange coins in the Currency Center. Doge Coins cannot be exchanged: they come from Lucky Draws."
+				"&eTo get Sparks:&r sell First Light and other light items in Spark Exchange, or exchange coins in the Currency Center. Dogecoins cannot be sold. They come from Lucky Draws, or from the Exchange Center for an Infinity GT Coin and Sparks."
 				"&bTo buy faster:&r right-click a product to pin it or add it to your favorites. Ctrl + left-click puts it in the cart."
 				"&bWith AE:&r link the shop to your network with the Shop Terminal or the FTBQ AE Submitter. Costs are taken from your AE and products go into it."
 				"Some products are buy only or sell only. Purchase limits are shared by the whole server."
@@ -5315,53 +5325,9 @@
 		{
 			dependencies: ["0CFCBADA589A5458"]
 			description: [
-				"&l&eIncluding but not limited to: performance mixins for AE2, EAEP, FTBQ, GTCEu, KubeJS, GTLCore and more"
-				""
-				"&e&lExample (AE2): &aAE2 StorageService optimisation. AE2 calls storage.getAvailableStacks() every tick, using 9.97% of performance"
-				"-&7 **Incremental updates** (main thread): listen to NetworkStorage.insert/extract and record the delta"
-				"-&7**Async scan** (background thread): full scan every 100 ticks, the main thread reads the result without blocking"
-				"- &7**Hybrid strategy**: normal ticks use the delta, forced updates use a synchronous full scan"
-				"&a&lResult: 9.97% → gone completely  (from the high-usage entries in spark)"
-			]
-			icon: {
-				Count: 1
-				id: "ftbquests:custom_icon"
-				tag: {
-					Icon: "dishanhai_item:textures/guis/store2.png"
-				}
-			}
-			id: "179CCF6929B01DFA"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					id: "76820D874360B7AB"
-					item: "dishanhai:wzrm"
-					type: "item"
-				}
-				{
-					icon: "dishanhai:star_spark"
-					id: "12CDFA839A518127"
-					tags: ["sparks_1500"]
-					title: "1,500 Sparks"
-					type: "custom"
-				}
-			]
-			shape: "rsquare"
-			subtitle: "This Custom Content has been heavily optimised for performance"
-			tasks: [{
-				id: "27E3313A530B0BC1"
-				type: "checkmark"
-			}]
-			title: "Performance"
-			x: -10.5d
-			y: 7.0d
-		}
-		{
-			dependencies: ["0CFCBADA589A5458"]
-			description: [
-				"1. Coins from quests or from the Primordial Coin Forge can be exchanged for Sparks at the Currency Center."
+				"1. Coins from quests or from the Primordial Coin Forge can be exchanged for Sparks at the Currency Center. Each coin has a limit per period."
 				"2. You can sell First Light: 35 Sparks each, up to 1,000 per minute."
-				"3. Other items sell for 70% of their shop price."
+				"3. Only the Spark Exchange page buys items back. You receive 70% of the price shown there."
 			]
 			disable_toast: true
 			icon: {
@@ -5389,70 +5355,6 @@
 			title: "How do you get Spark☆?"
 			x: -10.5d
 			y: 5.0d
-		}
-		{
-			dependencies: ["0CFCBADA589A5458"]
-			description: [
-				"For example: &$+neon-This is a demo text"
-				"The details: &$+(colour style name)-"
-				""
-				"&a&lAdd your text after the -. FCS acts on the low level of MC text rendering, so it works on almost everything and automatically turns it into animated text"
-				""
-				"&l&eIf you don't fill in a colour style, the rainbow animation is used by default"
-				"{@pagebreak}"
-				"Title styles (style, fast animation):"
-				"  ultimate     Ultimate Rainbow    rainbow     Rainbow"
-				"  golden       Gold        fire        Fire"
-				"  water        Water        magic       Magic                                                                                                             "
-				"  nature       Nature        electric    Electric"
-				"  ice          Frost        lava        Lava        "
-				"  sunset       Sunset        aurora      Aurora"
-				"  crimson      Crimson        neon        Neon"
-				"  sakura       Sakura        "
-				"  obfuscatedRainbow  Obfuscated Rainbow"
-				""
-				"  Body styles (bodyStyle, slow and soft):"
-				"  bodySilvergolden       Gold        bodySilverfire        Fire"
-				"  bodySilverwater        Water        bodySilvermagic       Magic"
-				"  bodySilvernature       Nature        bodySilvercrimson     Crimson"
-				"  bodySilversilver       Silver        bodySilversunset      Sunset"
-				"  bodySilveraurora       Aurora        bodySilverneon        Neon"
-				"  bodySilverelectric     Electric        bodySilverice         Frost"
-				"  bodySilverlava         Lava"
-			]
-			icon: {
-				Count: 1
-				id: "ftbquests:custom_icon"
-				tag: {
-					Icon: "dishanhai_item:textures/guis/store5.png"
-				}
-			}
-			id: "34347DAE655F7478"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "6C35CF5E6944EE73"
-					table_id: 6520119980729262851L
-					type: "random"
-				}
-				{
-					icon: "dishanhai:star_spark"
-					id: "762AB3075E4F5230"
-					tags: ["sparks_1500"]
-					title: "1,500 Sparks"
-					type: "custom"
-				}
-			]
-			shape: "rsquare"
-			subtitle: "You can freely use the FCS inline animated text system"
-			tasks: [{
-				id: "0BF314B9DB9EAD99"
-				type: "checkmark"
-			}]
-			title: "FCS(FormattedCharSequence)"
-			x: -10.5d
-			y: 6.0d
 		}
 		{
 			dependencies: ["0CFCBADA589A5458"]
@@ -5489,6 +5391,42 @@
 			}]
 			title: "&$-Currency"
 			x: -10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5E4A1A21C717818C"]
+			description: [
+				"Three items of the Shanhai shop change the sky of the whole world: &6Eternal Noon&r, &9Eternal Midnight&r and &bClear Sky&r."
+				"Right-click to turn one on, right-click again for the normal sky. They are never used up, and they work for every player of the server."
+				""
+				"100,000 Sparks each, in General Goods > Tools."
+				"&7You only need one of them for this quest."
+			]
+			icon: "gtl_ultimate:eternal_noon"
+			id: "5A1E0F5C0DE50001"
+			min_required_tasks: 1
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Always day, always night, or no more rain"
+			tasks: [
+				{
+					id: "5A1E0F5C0DE50002"
+					item: "gtl_ultimate:eternal_noon"
+					type: "item"
+				}
+				{
+					id: "5A1E0F5C0DE50003"
+					item: "gtl_ultimate:eternal_midnight"
+					type: "item"
+				}
+				{
+					id: "5A1E0F5C0DE50004"
+					item: "gtl_ultimate:clear_sky"
+					type: "item"
+				}
+			]
+			title: "Change the Sky"
+			x: -11.5d
 			y: 3.0d
 		}
 		{
@@ -6182,7 +6120,7 @@
 			description: [""]
 			id: "0F09CF572BD7A952"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Don't forget the GT coins I gave you through quests, you can trade them for the Primordial Coin Forge"
+			subtitle: "It mints the coins of the Spark shop. Craft it from HV, or buy it from MV"
 			tasks: [{
 				id: "78D382DEECBA54A0"
 				item: "gt_shanhai:primordial_coin_forge"
@@ -6204,7 +6142,7 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["25255644BAF4A92F"]
+			dependencies: ["4F7C12D71833797C"]
 			description: ["Made in the Primordial Singularity Inversion Core, with 4 of each Nexus Satellite Factory (MK1 to MK4). It needs OpV power."]
 			id: "25EB9BEAD54DD92C"
 			quest_enhance_disable_scroll_paging: false
@@ -6213,8 +6151,8 @@
 				item: "gt_shanhai:primordial_critical_processing_module"
 				type: "item"
 			}]
-			x: -6.0d
-			y: -3.0d
+			x: -9.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["766599166A9C759E"]
@@ -6359,7 +6297,7 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["25255644BAF4A92F"]
+			dependencies: ["4F7C12D71833797C"]
 			id: "724024BE2EAACAAA"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "Crafted at UV in the Primordial Matter Recombinator: it is no longer sold or drawn in the shop"
@@ -6368,8 +6306,8 @@
 				item: "gt_shanhai:primordial_mass_energy_core"
 				type: "item"
 			}]
-			x: 1.0d
-			y: -3.0d
+			x: -9.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["4F7C12D71833797C"]
@@ -6854,7 +6792,7 @@
 			icon: "gt_shanhai:primordial_coin_forge"
 			id: "1F2D8B5AE5191BE9"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "Don't forget the GT coins I gave you through quests, you can trade them for the Coin Forge"
+			subtitle: "It mints the coins of the Spark shop. Craft it from HV, or buy it from MV"
 			tasks: [{
 				id: "4AAAA52F0DAFFF27"
 				title: "Primordial Coin Forge"
@@ -6904,21 +6842,13 @@
 		}
 		{
 			dependencies: ["7693869D7A33CBBE"]
+			description: ["A Pattern Box with 216 slots instead of 72. It also holds the ME Crafting Pattern Core."]
 			id: "255BBE5B1FF85A72"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "0B42E97F64DC3D04"
-				item: {
-					Count: 1
-					id: "gt_shanhai:advanced_pattern_box"
-					tag: {
-						PatternInv: {
-							Items: [ ]
-							Size: 216
-						}
-					}
-				}
+				item: "gt_shanhai:advanced_pattern_box"
 				type: "item"
 			}]
 			x: -9.5d
@@ -6926,18 +6856,13 @@
 		}
 		{
 			dependencies: ["7693869D7A33CBBE"]
+			description: ["The Copy and Cut tools of the Pattern Buffer in one item. It can also work on a whole multiblock at once."]
 			id: "0508BF42E834C50C"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "36ADCE248EBFF234"
-				item: {
-					Count: 1
-					id: "gt_shanhai:pattern_buffer_toolkit"
-					tag: {
-						GT.Behaviours: { }
-					}
-				}
+				item: "gt_shanhai:pattern_buffer_toolkit"
 				type: "item"
 			}]
 			x: -9.5d
@@ -7187,20 +7112,16 @@
 				""
 				"&bCatalytic Cascade Array: gives the bound host a 2x output multiplier, plus a 0.15x EU discount &aRequired"
 				""
-				"&bSpacetime Stasis Device: freezes the Forge's running time so no running time is deducted while it is stopped &dThe Nexus locks it at 114514h of runtime"
+				"&bSpacetime Stasis Device: freezes the Forge's running time so no running time is deducted while it is stopped"
 				""
 				"&bMagnetorheological Convergence Core: converts multiple fluid outputs into the total output of the first fluid &cZone, not very useful"
 				""
 				"&cAlso a requirement for the Star Ritual:"
 				"&eThe Recursive Reverse Array gate is active"
-				"&eThe Supratemporal Boosting Engine is running, not overheated, and within the optimal temperature range of 9.3wK-9.7wK"
+				"&eThe Supratemporal Boosting Engine is running, not overheated, and within the optimal temperature range of 93,000 to 97,000 K"
 				"&l&cOnly when these are met can the Star Ritual start, otherwise it will not"
 				"&7(The Star Ritual, also called the creative chest recipe, is the only way to get the Creative Chest in gtladditions)"
 				""
-				"&a&l###gt_shanhai config file"
-				"&6bypassModuleRestrictions &dWhether the Recursive Reverse Array removes the internal restrictions of connected submodules (disabled by default)"
-				"&cfalse=keep the original GTLAdditions logic: catalysts, focusing materials, temperature window and module running state are all checked normally"
-				"&atrue=only when a submodule is formed and connected to the Recursive Reverse Array, treat it as full for the recursive reversal bonus. This setting does not let modules running outside the array take part"
 			]
 			id: "1AC97F7D63F133C2"
 			quest_enhance_disable_scroll_paging: false
@@ -7242,7 +7163,7 @@
 		}
 		{
 			dependencies: ["0CFCBADA589A5458"]
-			description: ["The Primordial modules go in the Primordial Omega Engine. Some of them only come from draws in the Shanhai shop: Basic from IV, Intermediate from UV, Advanced from UXV."]
+			description: ["The Primordial modules go in the Primordial Omega Engine. Almost all of them can be crafted: check JEI. The shop also has draws: Basic from IV, Intermediate from UHV, Advanced from OpV."]
 			icon: "gt_shanhai:primordial_mass_energy_core"
 			id: "1FE3AB84753649F1"
 			quest_enhance_disable_scroll_paging: false
@@ -7256,17 +7177,14 @@
 		}
 		{
 			description: [
-				"&l&6ME Starry Stocking Input Assembly: auto pull:"
-				""
-				"&7Put patterns into the Starry assembly: it reads their input items/fluids and pulls the matching resources from the ME network"
-				""
-				"&7No more manual pulling. Combined with fast encoding, you can quickly write passive patterns and put them in the Starry assembly"
+				"Put patterns in it: it reads their inputs, pulls the same items and fluids from your ME network, and orders what is missing."
+				"It is one block for the work of the Requestable Dual Hatch, the Tag Filter Stock Bus and the ME Dual Hatch."
 			]
 			id: "1057055C3A6D4F73"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 16
+				count: 4
 				id: "2FAB3DB4FFED7FE3"
 				item: "gt_shanhai:me_stellar_stock_part_machine"
 				type: "item"
@@ -7530,10 +7448,14 @@
 		}
 		{
 			dependency_requirement: "one_completed"
+			description: [
+				"A single pattern that holds up to 4,096 recipes of one machine, for the Stellar Law Pattern Buffer."
+				"The Shanhai Pattern Generator makes it from the recipes you choose, and uses up nothing. Ready-made packs are also in the shop."
+			]
 			id: "60FD4347BFCECD59"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "You can buy wildcard Pattern packs in the shop"
+			subtitle: "One pattern for a whole family of recipes"
 			tasks: [{
 				id: "223FDDA25EBC36EA"
 				item: "gt_shanhai:selected_recipe_pattern"
@@ -7543,7 +7465,11 @@
 			y: 7.0d
 		}
 		{
-			dependencies: ["25255644BAF4A92F"]
+			dependencies: [
+				"25255644BAF4A92F"
+				"7C6E4DD043AFCFDD"
+			]
+			description: ["A module for the Primordial Omega Engine. Crafted at MAX in the Primordial Matter Recombinator. The shop also sells it."]
 			id: "7F83C708A42879FA"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "Runs Eye of Harmony recipes at the real cost: start-up EU, hydrogen and helium for every parallel"

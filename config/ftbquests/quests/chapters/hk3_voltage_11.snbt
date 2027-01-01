@@ -1,0 +1,1219 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_11"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_irv"
+	id: "4B595DD41265D085"
+	images: [
+		{
+			height: 10.76d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 15.68d
+			x: 5.20d
+			y: -0.20d
+		}
+		{
+			height: 1.52d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.17d
+			x: 5.20d
+			y: -5.60d
+		}
+		{
+			height: 4.68d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.64d
+			x: 18.70d
+			y: 0.00d
+		}
+		{
+			height: 1.14d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.13d
+			x: 18.70d
+			y: -2.80d
+		}
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.59d
+			x: 29.60d
+			y: 0.00d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 29.60d
+			y: -3.40d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 26.68d
+			x: 9.90d
+			y: 8.20d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 9.90d
+			y: 6.00d
+		}
+	]
+	order_index: 11
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4B526B218167CA96"
+			]
+			description: [
+				"After the research, combine the Divine Key Housing and the Imitation Reason Core in the Imitation Divine Key Assembly Center to craft the Imitation Void Archives. The Cryogenic Pressure Header is not consumed."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:imitation_void_archives"
+			id: "4B5B4E2E70BE302B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Install the Imitation Reason Core into the Divine Key Housing"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B57FBE594BC2BD0"
+					item: "hk3gtl:imitation_void_archives"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_imitation_void_archives"]
+					type: "item"
+				}
+			]
+			title: "Imitation Void Archives"
+			x: 0.00d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B5A928D87B43C2A"
+			]
+			description: [
+				"Combine the Divine Key Housing and the Imitation Binding Core in the Imitation Divine Key Assembly Center to craft the Imitation Oath Of Judah."
+				""
+				"§8Needs quests of other chapters: Imitation Oath Of Judah (research) (IMV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:imitation_oath_of_judah"
+			id: "4B585FD4ED211C2C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Install the Imitation Binding Core into the Divine Key Housing"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B58D5DE860C1DE1"
+					item: "hk3gtl:imitation_oath_of_judah"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_imitation_oath_of_judah"]
+					type: "item"
+				}
+			]
+			title: "Imitation Oath Of Judah"
+			x: 2.20d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B5A928D87B43C2A"
+			]
+			description: [
+				"Run this batch once in the Imitation Divine Key Assembly Center. The Imitation Binding Core stays in the machine."
+				"The research of the Wonder W12 needs it."
+				""
+				"§8Needs quests of other chapters: Imitation Oath Of Judah (research) (IMV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B572144C9B98E32"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Imitation Divine Key Assembly Center · Programmed Circuit 5 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:soulium_data_substrate"
+					id: "4B5BB4A0E8494CD1"
+					tags: ["hk3gtl_quest_existing_binding_worktest"]
+					title: "Complete one batch: Constraint Open/Close Cycle"
+					type: "custom"
+				}
+			]
+			title: "Constraint Open/Close Conditions"
+			x: 4.40d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B5C8D8E0D9C8913"
+			]
+			description: [
+				"In the Imaginary Space Anchoring Array, put in 4 Soulium Anchor Components, 2 Spatial Calibration Modules and Honkai Stabilization Medium. The components and the modules come back."
+				"The researches of the IWV chapter need this batch once."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:soulium_anchor_component"
+			id: "4B5F5CC41DB9BC86"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Imaginary Space Anchoring Array · Programmed Circuit 1 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:soulium_anchor_component"
+					id: "4B547CE288F104FA"
+					tags: ["hk3gtl_quest_existing_imaginary_anchor"]
+					title: "Complete one batch: Imaginary Anchoring Regime"
+					type: "custom"
+				}
+			]
+			title: "Imaginary Anchoring Conditions"
+			x: 6.60d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B5318E2082C834E"
+			]
+			description: [
+				"Send your Stable Simulated World Bubble and a Bubble Termination Charge into the Simulated World Bubble Termination and Recovery Machine. Construction, stabilization and termination must use the same bubble: this record is needed for Initial Observation of the Imaginary Link."
+				""
+				"§8Needs quests of other chapters: Simulated World Bubble Termination and Recovery Machine (ICV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:bubble_container_remnant"
+			id: "4B5BD7EC611C294E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Connect construction, stabilization, and recycling for the same batch"
+			tasks: [
+				{
+					icon: "hk3gtl:bubble_container_remnant"
+					id: "4B59F9B786633760"
+					tags: ["hk3gtl_quest_existing_simulated_world_termination" "hk3_batch_industrial_simulated_world_termination"]
+					title: "Complete one batch: Simulated World Bubble Termination & Recycling"
+					type: "custom"
+				}
+			]
+			title: "Simulated World Bubble Termination & Recycling"
+			x: 8.80d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B55DE40DABD7BDD"
+			]
+			description: [
+				"Send Spatial Probes, Soulium Data Substrates and Circuit Encapsulation Parts into the Unmanned Cross-World Route Relay Station with Stable Transport Medium. The Imitation Thousand Realms Beacon and the Seeded World Lattice Cartridge are not consumed. You get Spatial Calibration Modules."
+				""
+				"§8Needs quests of other chapters: Unmanned Cross-World Route Relay Station (ICV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:spatial_calibration_module"
+			id: "4B58ABAB7F336F17"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Fabricate a spatial calibration module for the transit equipment"
+			tasks: [
+				{
+					icon: "hk3gtl:spatial_calibration_module"
+					id: "4B52BD418C6B63BC"
+					tags: ["hk3gtl_quest_existing_route_relay_module" "hk3_batch_industrial_route_relay_module"]
+					title: "Complete one batch: Transit Relay Module Operating Conditions"
+					type: "custom"
+				}
+			]
+			title: "Transit Relay Module Operating Conditions"
+			x: 11.00d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B5C5F6C9A6EBA8C"
+			]
+			description: [
+				"Process a Honkai Reference Sample in the Legacy Technology Reverse Engineering Laboratory with Programmed Circuit 8. It compares three sources: liquid collection, simulated construction and imaginary observation."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:analyzed_honkai_sample"
+			id: "4B5BBAC5EA88F163"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Cross-check collection, simulated construction, and Imaginary observation separately"
+			tasks: [
+				{
+					icon: "hk3gtl:analyzed_honkai_sample"
+					id: "4B5266346FE208F4"
+					tags: ["hk3gtl_quest_existing_three_domain_analysis" "hk3_batch_industrial_three_domain_analysis"]
+					title: "Complete one batch: Three-Domain Source Comparison"
+					type: "custom"
+				}
+			]
+			title: "Three-Domain Source Comparison"
+			x: 13.20d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B56262CD0FE0662"
+			]
+			description: [
+				"The new material is an alloy: mix it first, then weld it, heat it and let it rest."
+				"This chapter also looks at Imaginary Space and builds the fourth Research Institute."
+			]
+			icon: "hk3gtl:voltage_machine_casing_icv"
+			id: "4B509B843BB675ED"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Alloy Reconstruction and Three-Domain Comparison"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B53A79AF97C1899"
+					item: "hk3gtl:voltage_machine_casing_icv"
+					type: "item"
+				}
+			]
+			title: "From ICV to IRV"
+			x: 0.00d
+			y: -3.00d
+		}
+		{
+			dependencies: [
+				"4B5858E0D29AF645"
+				"4B52BA4C892CF039"
+			]
+			description: [
+				"§bReconstruction Mapping Tile§r: Soulium Precision Processing Center · ICV Power"
+				"Also gives: Hot Honkai Coolant. Stays in the machine: Circuit Lithography Mask. Uses 80 HW/t."
+				"§bSegregated Media Exchange Block§r: Precision Assembler · ICV Power"
+				"Also gives: Hot Honkai Coolant. Uses 64 HW/t."
+				"§bReversible Topology Scheduler§r: Circuit Assembly Line · ICV Power"
+				"Uses 144 HW/t."
+				"§bIndexed Remanufacture Joint§r: Precision Assembler · ICV Power"
+				"Uses 80 HW/t."
+				""
+				"§8Needs quests of other chapters: Circuits · ICV (ICV)"
+			]
+			icon: "hk3gtl:segregated_media_exchange_block"
+			id: "4B5ACE2380A763DC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7DF8487E7F4FEF"
+					item: "hk3gtl:reconstruction_mapping_tile"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D0387477FA118"
+					item: "hk3gtl:reversible_topology_scheduler"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DAA2AB9C5642F"
+					item: "hk3gtl:indexed_remanufacture_joint"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D078C3D9E82CB"
+					item: "hk3gtl:segregated_media_exchange_block"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5700D5400727DB"
+					item: "hk3gtl:reconstruction_mapping_tile"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B56E51F72E0BE34"
+					item: "hk3gtl:reversible_topology_scheduler"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5276C165E37FF6"
+					item: "hk3gtl:indexed_remanufacture_joint"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5B17C37B1753CE"
+					item: "hk3gtl:segregated_media_exchange_block"
+					type: "item"
+				}
+			]
+			title: "Circuit components · IRV"
+			x: 27.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5ACE2380A763DC"
+			]
+			description: [
+				"§bImaginary Anchoring Processor Mainframe§r: Suprachronal Assembly Line · ICV Power"
+				"Uses 352 HW/t."
+				"§bImaginary Reconstruction Supercomputer§r: Circuit Assembly Line · ICV Power"
+				"Uses 256 HW/t."
+				"§bCausal Reconstruction Processor Assembly§r: Circuit Assembly Line · ICV Power"
+				"Uses 192 HW/t."
+				"§bWorld Weaving Processor§r: Circuit Assembly Line · ICV Power"
+				"Uses 160 HW/t."
+			]
+			icon: "hk3gtl:world_weaving_processor"
+			id: "4B5D9240452A2528"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DD172DC91EEE4"
+					item: "hk3gtl:imaginary_anchoring_processor_mainframe"
+					type: "item"
+				}
+				{
+					id: "5A7DC6E68F224185"
+					item: "hk3gtl:irv_computer"
+					type: "item"
+				}
+				{
+					id: "5A7D7E0E9A3FE659"
+					item: "hk3gtl:causal_reconstruction_assembly"
+					type: "item"
+				}
+				{
+					id: "5A7D86C0CB1C5C90"
+					item: "hk3gtl:world_weaving_processor"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "From the first processor to the mainframe"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B59FD5D25C7F569"
+					item: "hk3gtl:imaginary_anchoring_processor_mainframe"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5C7C3EA2AE0C16"
+					item: "hk3gtl:irv_computer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B53514E8CC97C17"
+					item: "hk3gtl:causal_reconstruction_assembly"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B51082AE7D8490B"
+					item: "hk3gtl:world_weaving_processor"
+					type: "item"
+				}
+			]
+			title: "Circuits · IRV"
+			x: 29.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B53BF5C8FB823E3"
+				"4B5D9240452A2528"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (IRV)§r: Assembler · ICV Power"
+				"Used for: Conveyor Module (IRV), Robot Arm (IRV), Electric Piston (IRV), Electric Pump (IRV), Electric Motor (IWV) and 3 more."
+				"§bElectric Piston (IRV)§r: Assembler · ICV Power"
+				"Used for: Robot Arm (IRV), Electric Piston (IWV), Imaginary Energy Rectification Hub, Civilization Energy Dispatch Hub."
+				"§bElectric Pump (IRV)§r: Assembler · ICV Power"
+				"Used for: Electric Pump (IWV), Fourth-Order Honkai Energy Collection Tower, Imaginary Energy Rectification Hub, Civilization Energy Dispatch Hub, Energy Honkai Detector and 1 more."
+				"§bConveyor Module (IRV)§r: Assembler · ICV Power"
+				"Used for: Conveyor Module (IWV)."
+				"§bRobot Arm (IRV)§r: Assembler · ICV Power"
+				"Used for: Robot Arm (IWV), Imaginary Energy Rectification Hub, Civilization Energy Dispatch Hub."
+				""
+				"§8Needs quests of other chapters: The five parts · ICV (ICV)"
+			]
+			icon: "hk3gtl:robot_arm_irv"
+			id: "4B5EEF4595E0877B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D33AE1A84DCEB"
+					item: "hk3gtl:electric_motor_irv"
+					type: "item"
+				}
+				{
+					id: "5A7DB2440298EDF7"
+					item: "hk3gtl:electric_piston_irv"
+					type: "item"
+				}
+				{
+					id: "5A7DF9C888636AB8"
+					item: "hk3gtl:electric_pump_irv"
+					type: "item"
+				}
+				{
+					id: "5A7D943915AD0D59"
+					item: "hk3gtl:conveyor_module_irv"
+					type: "item"
+				}
+				{
+					id: "5A7DE7E65C6DFE97"
+					item: "hk3gtl:robot_arm_irv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5BFB5E776A6672"
+					item: "hk3gtl:electric_motor_irv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5239BE6FA68B7C"
+					item: "hk3gtl:electric_piston_irv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B55586217D759ED"
+					item: "hk3gtl:electric_pump_irv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B58F1C749EBC8FD"
+					item: "hk3gtl:conveyor_module_irv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5A6BE6E5A6CFF0"
+					item: "hk3gtl:robot_arm_irv"
+					type: "item"
+				}
+			]
+			title: "The five parts · IRV"
+			x: 32.20d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5F472E0F24ECF5"
+				"4B5D9240452A2528"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (IRV)§r: Assembler · ICV Power"
+				"Used for: Field Generator (IRV), Sensor (IWV), Fourth-Order Honkai Energy Collection Tower, Imaginary Energy Rectification Hub, Civilization Energy Dispatch Hub and 2 more."
+				"§bEmitter (IRV)§r: Assembler · ICV Power"
+				"Used for: Field Generator (IRV), Emitter (IWV), Fourth-Order Honkai Energy Collection Tower, Imaginary Energy Rectification Hub, Civilization Energy Dispatch Hub and 1 more."
+				"§bField Generator (IRV)§r: Assembler · ICV Power"
+				"Used for: Field Generator (IWV), Fourth-Order Honkai Energy Collection Tower, Imaginary Energy Rectification Hub, Civilization Energy Dispatch Hub, Energy Honkai Detector and 1 more."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · ICV (ICV)"
+			]
+			icon: "hk3gtl:field_generator_irv"
+			id: "4B536F4EABD4A6C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D86F1B0880C00"
+					item: "hk3gtl:sensor_irv"
+					type: "item"
+				}
+				{
+					id: "5A7DB2196CB14A47"
+					item: "hk3gtl:emitter_irv"
+					type: "item"
+				}
+				{
+					id: "5A7DBE691E53DE31"
+					item: "hk3gtl:field_generator_irv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5089C7195196BD"
+					item: "hk3gtl:sensor_irv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B557B23475EDE03"
+					item: "hk3gtl:emitter_irv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5C6173DF492A49"
+					item: "hk3gtl:field_generator_irv"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · IRV"
+			x: 32.20d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5FCE050AB21FEF"
+				"4B5E95308F894527"
+			]
+			description: [
+				"§bReconstruction Composition Flux§r: Soulium Precursor Preparation Vessel · ICV Power"
+				"Uses 64 HW/t."
+				"§bReconstruction Composition Charge§r: Soulium Precision Processing Center · ICV Power"
+				"Uses 64 HW/t."
+				""
+				"§8Needs quests of other chapters: Imaginary Coupled Energy Band · all shapes (ICV)"
+			]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B592C39965F122F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "What its first steps use up"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5F35EB1EFF77DB"
+					item: "hk3gtl:reconstruction_composition_charge"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:nano_ceramic"
+					id: "4B58F7A7E23CCD36"
+					tags: ["hk3gtl_quest_irv_n02"]
+					title: "Complete 1 batch: Reconstruction Composition Flux"
+					type: "custom"
+				}
+			]
+			title: "Before the new material · IRV"
+			x: 14.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B592C39965F122F"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bImaginary Reconstructed Alloy Process Intermediate 1§r: Supercritical Crafting Unit · ICV Power"
+				"Uses 448 HW/t."
+				"§bImaginary Reconstructed Alloy Process Intermediate 2§r: Soulium Precursor Preparation Vessel · ICV Power"
+				"Uses 448 HW/t."
+				"§bImaginary Reconstructed Alloy Process Intermediate 3§r: Supercritical Crafting Unit · ICV Power"
+				"Uses 512 HW/t."
+				"§bImaginary Reconstructed Alloy Billet§r: Soulium Precision Processing Center · ICV Power"
+				"Also gives: Spent Stress Relief Conditioning Bath, Hot Honkai Coolant. Uses 320 HW/t."
+			]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_billet"
+			id: "4B564701EFE5A89C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7DF9CDBE5CBDEA"
+					item: "hk3gtl:imaginary_reconstructed_alloy_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B58C68EBC6B27BF"
+					item: "hk3gtl:imaginary_reconstructed_alloy_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B579462AB43DF85"
+					item: "hk3gtl:imaginary_reconstructed_alloy_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B52B798685FE740"
+					item: "hk3gtl:imaginary_reconstructed_alloy_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B57908768FAE8A7"
+					item: "hk3gtl:imaginary_reconstructed_alloy_billet"
+					type: "item"
+				}
+			]
+			title: "Imaginary Reconstructed Alloy Billet"
+			x: 17.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B564701EFE5A89C"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bImaginary Reconstructed Alloy: Plate, Rod, Frame Component, Ring, Foil, Composite Fine Wire§r: Soulium Precision Processing Center · ICV Power"
+				"Stays in the machine: Soulium Microstructure Template. Uses 288 HW/t."
+			]
+			icon: "hk3gtl:imaginary_reconstructed_alloy_fine_wire"
+			id: "4B5858E0D29AF645"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5F265BF52C43F4"
+					item: "hk3gtl:imaginary_reconstructed_alloy_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5AA1CB3F8931C6"
+					item: "hk3gtl:imaginary_reconstructed_alloy_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B53FC167692C249"
+					item: "hk3gtl:imaginary_reconstructed_alloy_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B54A150783323DF"
+					item: "hk3gtl:imaginary_reconstructed_alloy_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5442F896907604"
+					item: "hk3gtl:imaginary_reconstructed_alloy_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5277312ADD9DDF"
+					item: "hk3gtl:imaginary_reconstructed_alloy_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Imaginary Reconstructed Alloy · all shapes"
+			x: 20.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B56262CD0FE0662"
+				"4B5858E0D29AF645"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · ICV Power"
+				"Also gives: Hot Honkai Coolant. Uses 576 HW/t."
+				"Each one is built around 1 casing of the voltage before."
+				"§6Automate it:§r one of each HK3 machine takes about 4,000,000 of them in all. Each IWV Machine Casing also takes 1."
+				""
+				"§8Needs quests of other chapters: ICV Machine Casing (ICV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_irv"
+			id: "4B5047CFCF54095D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "51AF14D7F19FEB94"
+					item: "hk3gtl:voltage_machine_casing_irv"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Complete the IRV casing with fresh reconstruction alloy"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5ABFEE2674F674"
+					item: "hk3gtl:voltage_machine_casing_irv"
+					type: "item"
+				}
+			]
+			title: "IRV Machine Casing"
+			x: 22.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5047CFCF54095D"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 IRV Machine Casing gives back 1 ICV Machine Casing, 16 plates, 2 frame components, 16 rings and 28 Imaginary Reconstructed Alloy Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 64 scrap become 384 Recovered Fraction and 128 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Precision Processing Center, 64 Recovered Fraction and fresh material make 16 Imaginary Reconstructed Alloy Process Intermediate 1. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Fluid Solidifier turns 128 tailings into 16 Ashes."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:imaginary_reconstructed_alloy_classified_scrap"
+			id: "4B58D78CB6592823"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "352FD020F296CA04"
+					item: "hk3gtl:imaginary_reconstructed_alloy_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "IRV Recycling"
+			x: 15.40d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B53BF5C8FB823E3"
+				"4B5F472E0F24ECF5"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · ICV Power"
+				"The machines about Imaginary Space and the fourth institute need it."
+				""
+				"§8Needs quests of other chapters: The five parts · ICV (ICV), Sensor, Emitter, Field Generator · ICV (ICV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:imaginary_reference_resonator"
+			id: "4B5243C159E2EDD1"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Separate the observation reference from the active anchor field"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B58A74CBCE61C12"
+					item: "hk3gtl:imaginary_reference_resonator"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_irv_f01"]
+					type: "item"
+				}
+			]
+			title: "Imaginary Reference Resonator"
+			x: 17.60d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B5DECCFE43C883B"
+				"4B53BF5C8FB823E3"
+				"4B5F472E0F24ECF5"
+				"4B56262CD0FE0662"
+				"4B5243C159E2EDD1"
+				"4B5047CFCF54095D"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 1 · ICV Power"
+				"It looks at the Imaginary Tree. Its first batch also completes the next research."
+				"The structure needs 2,204,744 IRV Machine Casings."
+				""
+				"§8Needs quests of other chapters: The five parts · ICV (ICV), Sensor, Emitter, Field Generator · ICV (ICV), ICV Machine Casing (ICV)"
+			]
+			icon: "hk3gtl:i34_imaginary_tree_observation_array"
+			id: "4B54FCE963897479"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Reserve a calibration baseline for the first Imaginary observation"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B514F579FE4A825"
+					item: "hk3gtl:i34_imaginary_tree_observation_array"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_irv_k34"]
+					type: "item"
+				}
+			]
+			title: "Imaginary Tree Observation Array"
+			x: 2.60d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5A07D34090C572"
+				"4B5243C159E2EDD1"
+				"4B5047CFCF54095D"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 2 · ICV Power"
+				"It fixes points in Imaginary Space."
+				"The structure needs 1,803,981 IRV Machine Casings."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:i35_imaginary_space_anchoring_array"
+			id: "4B5C8D8E0D9C8913"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Connect positioning, coupling, and overload isolation"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B50C78D2F8D9230"
+					item: "hk3gtl:i35_imaginary_space_anchoring_array"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_irv_k35"]
+					type: "item"
+				}
+			]
+			title: "Imaginary Space Anchoring Array"
+			x: 19.80d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B5C5F6C9A6EBA8C"
+				"4B5243C159E2EDD1"
+				"4B5047CFCF54095D"
+			]
+			description: [
+				"Made in: Assembler · ICV Power"
+				"It is the tier 4 institute and does 8 researches at a time."
+				"The structure needs 4,543 IRV, 1,440 QEV and 1,046 HDV Machine Casings."
+			]
+			icon: "hk3gtl:s04_world_maintenance_institute"
+			id: "4B593B79B2C2A8E1"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Upgrade the research institute after completing the previous-tier research"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B529B37E7573336"
+					item: "hk3gtl:s04_world_maintenance_institute"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_irv_s04"]
+					type: "item"
+				}
+			]
+			title: "World Maintenance Research Institute"
+			x: 7.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B593B79B2C2A8E1"
+			]
+			description: [
+				"Put in: 1 Soulium Anchor Component and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imaginary Space Anchoring Array. All the circuits from WFV to CEV need this research."
+				"Research cost: 4040 Research Points, or ICV Circuit × 8 and Neutronium Plate × 104 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,111,062,325,329,920 EU/t (ICV), from your wireless grid. Institute: tier 4 or higher."
+			]
+			icon: "hk3gtl:soulium_anchor_component"
+			id: "4B5A07D34090C572"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-IAA · Imitation Divine Key Assembly Center · Programmed Circuit #3 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:soulium_anchor_component"
+					id: "4B5AFF1C41B5C06E"
+					tags: ["hk3gtl_quest_rn_iaa"]
+					title: "Complete Imaginary Space Anchoring"
+					type: "custom"
+				}
+			]
+			title: "Imaginary Space Anchoring"
+			x: 10.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B54FCE963897479"
+			]
+			description: [
+				"The first observation in the Imaginary Tree Observation Array completes this experiment: no second one is needed. The research unlocks the World Maintenance Research Institute (tier 4)."
+				"Research cost: 3030 research points, or ICV Circuit × 6, Naquadah Alloy Plate × 104 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,111,062,325,329,920 EU/t (ICV), from your wireless grid. Institute: tier 3 or higher."
+			]
+			icon: "hk3gtl:spatial_calibration_module"
+			id: "4B5C5F6C9A6EBA8C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-ILE · Imaginary Tree Observation Array · Programmed Circuit #1 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:spatial_calibration_module"
+					id: "4B5B766B6EBD6E9C"
+					tags: ["hk3gtl_quest_rn_ile"]
+					title: "Complete the Imaginary Research Institute Project"
+					type: "custom"
+				}
+			]
+			title: "Imaginary Research Institute Project"
+			x: 5.20d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5AC8840C9BC9EB"
+				"4B5BD7EC611C294E"
+			]
+			description: [
+				"Put in: 1 World Model Carrier and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"You need two things first: 2 different World Bubbles mined, and one simulated bubble that you built, stabilized and ended yourself."
+				"It unlocks the Imaginary Tree Observation Array."
+				"Research cost: 3030 research points, or ICV Circuit × 6, Naquadah Alloy Plate × 104 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,111,062,325,329,920 EU/t (ICV), from your wireless grid. Institute: tier 3 or higher."
+				""
+				"§8Needs quests of other chapters: Unmanned Cross-World Route Relay (ICV)"
+			]
+			icon: "hk3gtl:spatial_calibration_module"
+			id: "4B5DECCFE43C883B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-IOP · Legacy Technology Reverse Engineering Laboratory · Programmed Circuit 2 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:spatial_calibration_module"
+					id: "4B5374973DA0E79F"
+					tags: ["hk3gtl_quest_rn_iop"]
+					title: "Complete Initial Observation of the Imaginary Link"
+					type: "custom"
+				}
+			]
+			title: "Initial Observation of the Imaginary Link"
+			x: 0.00d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B526B218167CA96"
+				"4B5CA50A7DDB3C98"
+			]
+			description: [
+				"Put in: 1 World Mining Legacy Record and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First mine 2 different World Bubbles: each mission brings back 1 World Mining Legacy Record."
+				"It unlocks no machine, but the final review of HK3 asks for every research."
+				"Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (a higher-tier institute can ask for more materials)."
+				"Research power: 131,941,395,333,120 EU/t (QAV), from your wireless grid. Institute: tier 3 or higher."
+				""
+				"§8Needs quests of other chapters: Legacy Technology Reverse Engineering Laboratory (QAV)"
+			]
+			icon: "hk3gtl:reverse_engineering_specimen"
+			id: "4B5CDBDB34190D72"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-LTB · Legacy Technology Reverse Engineering Laboratory · Programmed Circuit 13 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:reverse_engineering_specimen"
+					id: "4B58ED9722B733A5"
+					tags: ["hk3gtl_quest_rn_ltb"]
+					title: "Complete Cross-Analysis of Otherworldly Data"
+					type: "custom"
+				}
+			]
+			title: "Cross-Analysis of Otherworldly Data"
+			x: 5.20d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+				"4B5407261AA82797"
+			]
+			description: [
+				"Put in: 1 Honkai Crystal Seed and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Reason Core, made in the Imitation Core Crystallization Chamber."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Imitation Core Crystallization (QSV), Circuit Packaging and Operating Condition Testing (QSV)"
+			]
+			icon: "hk3gtl:imitation_reason_core"
+			id: "4B5DA6E64F338B10"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-RCA · Honkai Sample Spectrum Analysis Array · Programmed Circuit 4 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:imitation_reason_core"
+					id: "4B5601807F5A49AC"
+					tags: ["hk3gtl_quest_rn_rca"]
+					title: "Complete the Imitation Reason Core"
+					type: "custom"
+				}
+			]
+			title: "Imitation Reason Core"
+			x: 0.00d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5CB334EBC7110A"
+				"4B583CD45E971C47"
+			]
+			description: [
+				"Put in: 1 Worn Work Drone and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"To get a Worn Work Drone, put an Industrial Work Drone, 8 Steel Plates and Lubricant in the Nanorobot Assembly Array."
+				"You also need one finished mining mission. The IRV and CEV materials need this research."
+				"Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (a higher-tier institute can ask for more materials)."
+				"Research power: 131,941,395,333,120 EU/t (QAV), from your wireless grid. Institute: tier 3 or higher."
+				""
+				"§8Needs quests of other chapters: Unmanned Real World Bubble Mining (QAV), Industrial Work Drone (QAV)"
+			]
+			icon: "hk3gtl:industrial_work_drone"
+			id: "4B5FCE050AB21FEF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-UPR · Nanorobot Assembly Array · Programmed Circuit #5 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:industrial_work_drone"
+					id: "4B51E5BB2F4FE219"
+					tags: ["hk3gtl_quest_rn_upr"]
+					title: "Complete Unmanned Unit Refurbishment"
+					type: "custom"
+				}
+			]
+			title: "Unmanned Unit Refurbishment"
+			x: 0.00d
+			y: 3.00d
+		}
+		{
+			dependencies: [
+				"4B5DA6E64F338B10"
+				"4B5128436BF42BF8"
+			]
+			description: [
+				"Put in: 1 Imitation Reason Core and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Void Archives. The research Cross-Analysis of Otherworldly Data needs it."
+				"Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,061,584,302,080 EU/t (QSV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Divine Key Housing (QCV)"
+			]
+			icon: "hk3gtl:imitation_void_archives"
+			id: "4B526B218167CA96"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-VAK · Imitation Divine Key Assembly Center · Programmed Circuit 14 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:imitation_void_archives"
+					id: "4B581EB4A5CE26BC"
+					tags: ["hk3gtl_quest_rn_vak"]
+					title: "Complete the Imitation Void Archives"
+					type: "custom"
+				}
+			]
+			title: "Imitation Void Archives (research)"
+			x: 2.60d
+			y: 1.00d
+		}
+	]
+	subtitle: ["Voltage 11 of 16 after MAX"]
+	title: "IRV · Reconstruction Voltage"
+}

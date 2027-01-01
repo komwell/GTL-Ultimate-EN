@@ -1,0 +1,1029 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_reactors"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:i20_medium_honkai_reactor"
+	id: "5A7D000000000017"
+	images: [
+		{
+			height: 10.30d
+			image: "gtl_ultimate:textures/quests/zone_power.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 64.35d
+			x: 26.00d
+			y: 0.00d
+		}
+		{
+			height: 2.34d
+			image: "gtl_ultimate:textures/quests/title_power.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 18.72d
+			x: 26.00d
+			y: -5.20d
+		}
+	]
+	order_index: 17
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4B5DDDF726D08AE2"
+				"4B533F8487401E97"
+				"4B500587A0E150CD"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · HCV Power"
+				"An Assembler can also make it, with MAX power."
+				"The empty shell of a fuel rod. Later you can make it from recycled shells: see Fuel Rod Recycling in the HDV chapter."
+				""
+				"§8Needs quests of other chapters: Honkai Fuel Blending (HCV), Constraint Gradient Composite · all shapes (HCV), Soulium Precision Processing Center (HRV)"
+			]
+			icon: "hk3gtl:honkai_fuel_rod_casing"
+			id: "4B539668270062C3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "First craft a rod casing that can be filled independently"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5ED15791B5658A"
+					item: "hk3gtl:honkai_fuel_rod_casing"
+					type: "item"
+				}
+			]
+			title: "Honkai Fuel Rod Casing"
+			x: 0.00d
+			y: -3.00d
+		}
+		{
+			dependencies: [
+				"4B5DDDF726D08AE2"
+				"4B533F8487401E97"
+			]
+			description: [
+				"Made in: Assembler · HCV Power"
+				"An Assembler can also make it with MAX power."
+				"It closes the fuel rods. Each filling uses some up."
+				""
+				"§8Needs quests of other chapters: Honkai Fuel Blending (HCV), Constraint Gradient Composite · all shapes (HCV)"
+			]
+			icon: "hk3gtl:fuel_encapsulation_part"
+			id: "4B54D07BC79BC82A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Seal the contact surface between the fuel and the outside world"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B560CC72A490B87"
+					item: "hk3gtl:fuel_encapsulation_part"
+					type: "item"
+				}
+			]
+			title: "Fuel Encapsulation Part"
+			x: 0.00d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B539668270062C3"
+				"4B54D07BC79BC82A"
+			]
+			description: [
+				"In a Canner, fill a Honkai Fuel Rod Casing with Liquid Honkai Fuel. You also need Fuel Encapsulation Parts."
+				"Keep 1 rod for the next research: it comes back."
+			]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5553E4033D414B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Made in a Canner"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B51CB1EB9D338C0"
+					item: "hk3gtl:honkai_fuel_rod"
+					type: "item"
+				}
+			]
+			title: "First batch of standard Honkai fuel rods"
+			x: 2.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5553E4033D414B"
+			]
+			description: [
+				"Put in: 1 Honkai Fuel Rod, 8 Paper and 16,000 mB Helium. Also leave 1 Honkai Reference Sample in the machine. Only the Paper and Helium are used up."
+				"It unlocks the Honkai Fuel Rod Encapsulation Array and six more fuels."
+				"Research cost: 50 research points, or MAX Circuit × 2, Steel Plate × 24 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,013,265,920 EU/t (MAX), from your wireless grid. Any Research Institute."
+			]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B527E9BB472CF89"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "RN-FRP · Honkai Sample Spectrum Analysis Array · Programmed Circuit 23 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_fuel_rod"
+					id: "4B50C0EBF2AFD393"
+					tags: ["hk3gtl_quest_rn_frp"]
+					title: "Complete Low-Tier Fuel Rod Packaging"
+					type: "custom"
+				}
+			]
+			title: "Low-Tier Fuel Rod Packaging"
+			x: 5.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B527E9BB472CF89"
+				"4B5A28EDC18413DB"
+			]
+			description: [
+				"Made in: Assembler · HCV Power"
+				"Used for: Honkai Fuel Rod Casing, Small Honkai Reactor."
+				""
+				"§8Needs quests of other chapters: Differential Resonance Bridge (HDV)"
+			]
+			icon: "hk3gtl:reactor_stabilizer"
+			id: "4B59C3A9C4AB2D35"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Bringing differential pressure, sensing and execution together"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5C402A19B82F09"
+					item: "hk3gtl:reactor_stabilizer"
+					type: "item"
+				}
+			]
+			title: "Reactor Stabilizer"
+			x: 7.80d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B59C3A9C4AB2D35"
+				"4B537C1393006CC9"
+				"4B57DD0F01E336D7"
+			]
+			description: [
+				"§b1. The research Small Reactor Engineering§r"
+				"RN-SRE · Honkai Sample Spectrum Analysis Array · Programmed Circuit 24 (not consumed)"
+				"Put in: 1 Honkai Fuel Rod Casing, 1 Honkai Fuel Rod, 1 Reactor Stabilizer, 8 Paper and 16,000 mB Helium. Also leave 1 Honkai Reference Sample in the machine. Only the Paper and Helium are used up."
+				"Research cost: 50 research points, or MAX Circuit × 2, Steel Plate × 24 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,013,265,920 EU/t (MAX), from your wireless grid. Any Research Institute."
+				"§b2. The machine§r: Suprachronal Assembly Line · HRV Power. The structure needs 133,646 HBV Machine Casings."
+				"It sends its EU straight to your wireless grid, and it also gives HW."
+				"Run one batch soon: several researches need it."
+				""
+				"§8Needs quests of other chapters: HRV Machine Casing (HRV), The five parts · HCV (HRV)"
+			]
+			icon: "hk3gtl:i19_small_honkai_reactor"
+			id: "4B5D6542097BD565"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D4D4967EA8161"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "The controller uses an HRV casing and HCV components"
+			tasks: [
+				{
+					icon: "hk3gtl:reactor_stabilizer"
+					id: "4B560ECC7D8DB607"
+					tags: ["hk3gtl_quest_rn_sre"]
+					title: "Complete Small Reactor Engineering"
+					type: "custom"
+				}
+				{
+					consume_items: false
+					id: "4B5B3B34399DF627"
+					item: "hk3gtl:i19_small_honkai_reactor"
+					type: "item"
+				}
+			]
+			title: "Small Honkai Reactor"
+			x: 10.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B527E9BB472CF89"
+				"4B56D75318E2AB67"
+				"4B57DD0F01E336D7"
+				"4B537C1393006CC9"
+				"4B523DAF3EE00C05"
+			]
+			description: [
+				"Made in: Suprachronal Assembly Line · HRV Power"
+				"It fills 8 rods at once, and gives back hot coolant."
+				"The structure needs 6,846 HBV Machine Casings."
+				""
+				"§8Needs quests of other chapters: Pulsation Buffer Valve Group (HDV), The five parts · HCV (HRV), HRV Machine Casing (HRV), Sensor, Emitter, Field Generator · HCV (HRV)"
+			]
+			icon: "hk3gtl:honkai_fuel_rod_encapsulation_array"
+			id: "4B5C00B54E7BE600"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DDBFA550322E8"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Prepare special equipment for continuous rod feeding"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5CD35D50E20E78"
+					item: "hk3gtl:honkai_fuel_rod_encapsulation_array"
+					type: "item"
+				}
+			]
+			title: "Honkai Fuel Rod Encapsulation Array"
+			x: 7.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B527E9BB472CF89"
+			]
+			description: [
+				"Made in: Assembler · MAX Power"
+				"A bundle counts as 4, 8 or 16 rods: more EU, and more cooling too."
+			]
+			icon: "hk3gtl:honkai_fuel_rod_16x"
+			id: "4B57430DC207E5B6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "4x, 8x and 16x"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B515006D1CE7F84"
+					item: "hk3gtl:honkai_fuel_rod_4x"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B50525227B7E355"
+					item: "hk3gtl:honkai_fuel_rod_8x"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5200B2DE4BEBE7"
+					item: "hk3gtl:honkai_fuel_rod_16x"
+					type: "item"
+				}
+			]
+			title: "Bundled Fuel Rods"
+			x: 7.80d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B50BFC4F68E1880"
+			]
+			description: [
+				"Burn one batch in the Small Honkai Reactor to get a Depleted Honkai Fuel Rod."
+				"Put in: 1 Depleted Honkai Fuel Rod and 8 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the recycling of spent rods in the Stabilization Medium Regeneration Tower. You get back a part of the materials."
+				"Research cost: 90 Research Points, or MAX Circuit × 2 and Steel Plate × 32 (a higher-tier institute can ask for more materials)."
+				"Research power: 8,053,063,680 EU/t (HBV), from your wireless grid. Any Research Institute."
+			]
+			icon: "hk3gtl:recovered_fuel_casing_material"
+			id: "4B5FCABEEB611F12"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-SFR · Honkai Sample Spectrum Analysis Array · Programmed Circuit #25 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:recovered_fuel_casing_material"
+					id: "4B52E786250589FA"
+					tags: ["hk3gtl_quest_rn_sfr"]
+					title: "Complete Deactivated Fuel Reprocessing"
+					type: "custom"
+				}
+			]
+			title: "Deactivated Fuel Reprocessing"
+			x: 20.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5D6542097BD565"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · Programmed Circuit 21 · HBV Power"
+				"Uses 2 HW/t."
+				"When preparing Resonance Activated Honkai Fuel, leave this tool in the Honkai Fuel Blending Plant. It is never used up."
+			]
+			icon: "hk3gtl:resonant_fuel_activation_fixture"
+			id: "4B54C944F42D95D6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Durable tooling for the Honkai Fuel Blending Plant"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B51034D1AB446C9"
+					item: "hk3gtl:resonant_fuel_activation_fixture"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_energy_t01"]
+					type: "item"
+				}
+			]
+			title: "Resonant Fuel Activation Fixture"
+			x: 13.00d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B54C944F42D95D6"
+			]
+			description: [
+				"The Honkai Fuel Blending Plant produces 16,000 mB of Resonance Activated Honkai Fuel per batch. Route the refining residue to a separate outlet."
+				"The Small Honkai Reactor uses 1 mB of it per fuel rod. A bundle counts as 4, 8 or 16 rods."
+			]
+			icon: "hk3gtl:resonant_fuel_activation_fixture"
+			id: "4B5C18F6D27F90AE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "High-energy operating regime of the Small Honkai Reactor"
+			tasks: [
+				{
+					icon: "hk3gtl:resonant_fuel_activation_fixture"
+					id: "4B53B0E35E66A568"
+					tags: ["hk3gtl_quest_energy_f01"]
+					title: "Complete one batch: Resonance Activated Honkai Fuel"
+					type: "custom"
+				}
+			]
+			title: "Resonance Activated Honkai Fuel"
+			x: 15.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5D6542097BD565"
+				"4B57430DC207E5B6"
+			]
+			description: [
+				"Use single rods or bundles, with coolant. The EU goes straight to your wireless grid, and you get HW too. Keep an output for the spent rods."
+				"This mode needs no activated fuel, but it makes far less EU/t than Programmed Circuit 2."
+			]
+			icon: "hk3gtl:depleted_honkai_fuel_rod"
+			id: "4B5187F9CD1460D6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Baseline mode · Programmed Circuit 1 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:depleted_honkai_fuel_rod"
+					id: "4B532AE3347724CD"
+					tags: ["hk3gtl_quest_energy_small_basic"]
+					title: "Complete one batch: Small Reactor Basic Energy Release"
+					type: "custom"
+				}
+			]
+			title: "Small Reactor Basic Energy Release"
+			x: 13.00d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5C18F6D27F90AE"
+				"4B57430DC207E5B6"
+			]
+			description: [
+				"Set the Small Honkai Reactor to §bProgrammed Circuit 2§r and run one batch of §bHonkai Fuel Rods§r. Any bundle size counts."
+				"Each batch takes 1 rod or bundle and Resonance Activated Honkai Fuel: 1 mB for single rods, 4 mB for 4x, 8 mB for 8x and 16 mB for 16x bundles."
+				"Circuit 1 needs no activated fuel, but it makes far less power."
+				"§615 fuels work in this reactor.§r From the least to the most EU/t with circuit 2: Zeolite, Honkai Fuel Rod, Carbon, Silica Gel, Boron Carbide, Silicon Carbide, Zirconia, PTFE Membrane, PBI Microcapsule, Diamond Copper, Graphene, Dense Honkai Fuel Rod, Alumina, Tungsten and Titanium Carbide."
+				"Most total EU per rod: Dense Honkai Fuel Rod, PBI Microcapsule, then Alumina."
+				"The reactor runs one batch at a time and does not overclock. Keep its cooling loop supplied. Spent rods leave by their own output: see Fuel Rod Recycling in the HDV chapter."
+			]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B50BFC4F68E1880"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Run one batch of Honkai Fuel Rods, then pick from 15 fuels"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_fuel_rod"
+					id: "4B55EC74249D2660"
+					tags: ["hk3gtl_quest_energy_i19_01"]
+					title: "Complete one batch: Small Honkai Reactor · Honkai Fuel Rod"
+					type: "custom"
+				}
+			]
+			title: "Small Honkai Reactor Fuels"
+			x: 18.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5407261AA82797"
+				"4B5BF2B664146748"
+				"4B527B01CFCEA646"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · HDV Power"
+				"Used for: Second-Order Honkai Energy Collection Tower, Medium Honkai Reactor, Honkai Reality Stabilization Anchor."
+				""
+				"§8Needs quests of other chapters: Circuit Packaging and Operating Condition Testing (QSV), The five parts · HDV (QSV), Sensor, Emitter, Field Generator · HDV (QSV)"
+			]
+			icon: "hk3gtl:reactor_instrumentation_header"
+			id: "4B524A7EBD920FBD"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Read hot zone, rod position and leakage signals separately"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5323BC2E214E14"
+					item: "hk3gtl:reactor_instrumentation_header"
+					type: "item"
+				}
+			]
+			title: "Reactor Instrumentation Header"
+			x: 0.00d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B544DD9CC0A571D"
+				"4B5FD3C3095F875E"
+				"4B524A7EBD920FBD"
+				"4B531C5843C8CA9D"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 1 · HDV Power"
+				"The structure needs 133,646 HBV and 152,970 QSV Machine Casings."
+				""
+				"§8Needs quests of other chapters: HDV Machine Casing (HDV), QSV Machine Casing (QSV)"
+			]
+			icon: "hk3gtl:i20_medium_honkai_reactor"
+			id: "4B5F95C3A9ADC01B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D7827FA1F149D"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Partition the fuel channel and temperature control loop"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5A57E8A9208BF6"
+					item: "hk3gtl:i20_medium_honkai_reactor"
+					type: "item"
+				}
+			]
+			title: "Medium Honkai Reactor"
+			x: 26.00d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B544DD9CC0A571D"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · Programmed Circuit 22 · HDV Power"
+				"Uses 8 HW/t."
+				"When formulating supercritical Honkai fuel, leave this tool in the Concentrated Honkai Fuel Refinery. It is never used up."
+			]
+			icon: "hk3gtl:supercritical_fuel_pressure_fixture"
+			id: "4B5BAE40F5AFC07D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Durable tooling for the Concentrated Honkai Fuel Refinery"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B59A313473024CD"
+					item: "hk3gtl:supercritical_fuel_pressure_fixture"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_energy_t02"]
+					type: "item"
+				}
+			]
+			title: "Supercritical Fuel Pressure Fixture"
+			x: 26.00d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5BAE40F5AFC07D"
+			]
+			description: [
+				"The Concentrated Honkai Fuel Refinery produces 32,000 mB of Supercritical Honkai Fuel per batch. Route the refining residue to a separate output."
+				"The Medium Honkai Reactor uses 2 mB of it per fuel rod. A bundle counts as 4, 8 or 16 rods."
+			]
+			icon: "hk3gtl:supercritical_fuel_pressure_fixture"
+			id: "4B5F99569660B4DB"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "High-energy regime of the Medium Honkai Reactor"
+			tasks: [
+				{
+					icon: "hk3gtl:supercritical_fuel_pressure_fixture"
+					id: "4B56C7A2F1A50E09"
+					tags: ["hk3gtl_quest_energy_f02"]
+					title: "Complete 1 batch: Supercritical Honkai Fuel"
+					type: "custom"
+				}
+			]
+			title: "Supercritical Honkai Fuel"
+			x: 28.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5F99569660B4DB"
+				"4B5F95C3A9ADC01B"
+			]
+			description: [
+				"Set the Medium Honkai Reactor to §bProgrammed Circuit 2§r and run one batch of §bHonkai Fuel Rods§r. Any bundle size counts."
+				"Each batch takes 2 rods or bundles and Supercritical Honkai Fuel: 4 mB for single rods, 16 mB for 4x, 32 mB for 8x and 64 mB for 16x bundles."
+				"Circuit 1 needs no activated fuel, but it makes far less power."
+				"§615 fuels work in this reactor.§r From the least to the most EU/t with circuit 2: Zeolite, Honkai Fuel Rod, Carbon, Silica Gel, Boron Carbide, Silicon Carbide, Zirconia, PTFE Membrane, PBI Microcapsule, Diamond Copper, Graphene, Dense Honkai Fuel Rod, Alumina, Tungsten and Titanium Carbide."
+				"Most total EU per rod: Dense Honkai Fuel Rod, PBI Microcapsule, then Alumina."
+				"The reactor runs one batch at a time and does not overclock. Keep its cooling loop supplied. Spent rods leave by their own output: see Fuel Rod Recycling in the HDV chapter."
+			]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B540C3CD6E1C789"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Run one batch of Honkai Fuel Rods, then pick from 15 fuels"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_fuel_rod"
+					id: "4B5EFF06B2155DF7"
+					tags: ["hk3gtl_quest_energy_i20_01"]
+					title: "Complete 1 batch: Medium Honkai Reactor · Honkai Fuel Rod"
+					type: "custom"
+				}
+			]
+			title: "Medium Honkai Reactor Fuels"
+			x: 31.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5BD9A686D81920"
+				"4B531C5843C8CA9D"
+			]
+			description: [
+				"§b1. The machine:§r build the Concentrated Honkai Fuel Refinery: Assembler, circuit in JEI, MAX power. Its structure needs 2,294 QSV Machine Casings."
+				"§b2. The test:§r run one batch in it with Programmed Circuit 6, with Liquid Honkai Fuel."
+				"The topic also needs the researches Solid-State Honkai Energy Harvesting and Low-Tier Fuel Rod Packaging."
+				"It unlocks the Dense Honkai Fuel Rod and seven more fuels."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Solid-State Honkai Energy Harvesting (QSV), QSV Machine Casing (QSV)"
+			]
+			icon: "hk3gtl:dense_honkai_fuel_rod"
+			id: "4B5BC3C3E40F76B6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "RN-CFR · Concentrated Honkai Fuel Refinery · Programmed Circuit #6 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:dense_honkai_fuel_rod"
+					id: "4B581BD8C7D3D831"
+					tags: ["hk3gtl_quest_rn_cfr"]
+					title: "Complete advanced fuel rods and enriched fuel refining"
+					type: "custom"
+				}
+			]
+			title: "Advanced Fuel Rods and Enriched Fuel Refining"
+			x: 0.00d
+			y: 3.00d
+		}
+		{
+			dependencies: [
+				"4B5BC3C3E40F76B6"
+				"4B5FCABEEB611F12"
+				"4B50B00190928E93"
+				"4B517C8BFA0855D3"
+			]
+			description: [
+				"Put in: 1 Fuel Encapsulation Part and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"Your team needs one batch of each of these recipes first:"
+				"§b1.§r Hot Coolant Reconditioning: Honkai Centrifugal Separation Center, Programmed Circuit 3."
+				"§b2.§r Spent fuel rod recycling: Stabilization Medium Regeneration Tower, Programmed Circuit 2."
+				"It unlocks the Medium Honkai Reactor."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Hot Coolant Reconditioning (HBV), Fuel Rod Recycling (HDV)"
+			]
+			icon: "hk3gtl:reactor_stabilizer"
+			id: "4B544DD9CC0A571D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "RN-MRE · Honkai Sample Spectrum Analysis Array · Programmed Circuit 1 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:reactor_stabilizer"
+					id: "4B570D1C8B682F0B"
+					tags: ["hk3gtl_quest_rn_mre"]
+					title: "Complete the medium reactor project"
+					type: "custom"
+				}
+			]
+			title: "Medium Reactor Engineering"
+			x: 23.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B52FD45022F2AFE"
+				"4B563E5F7F702155"
+				"4B524A0412C3A425"
+				"4B5792CC8C53B87D"
+				"4B589702DC029F9A"
+				"4B5B197DD2CD1C96"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 1 · QAV Power"
+				"The controller takes Differential Containment Liners."
+				"The structure needs 133,646 HBV, 152,970 QSV and 120,877 IMV Machine Casings."
+				""
+				"§8Needs quests of other chapters: The five parts · QAV (QAV), Sensor, Emitter, Field Generator · QAV (QAV), QAV Machine Casing (QAV), Differential Containment Liner (IMV), IMV Machine Casing (IMV)"
+			]
+			icon: "hk3gtl:i21_large_honkai_reactor"
+			id: "4B58B6FC383BF579"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Connect the segmented rod positions and high-pressure heat exchange interface"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B51D6556AD7D9D4"
+					item: "hk3gtl:i21_large_honkai_reactor"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_imv_k21"]
+					type: "item"
+				}
+			]
+			title: "Large Honkai Reactor"
+			x: 36.40d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B52FD45022F2AFE"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · Programmed Circuit 23 · QAV Power"
+				"Uses 32 HW/t."
+				"When preparing Imaginary Coupled Honkai Fuel, leave this tool in the Concentrated Honkai Fuel Refinery. It is never used up."
+			]
+			icon: "hk3gtl:imaginary_fuel_coupling_fixture"
+			id: "4B5BA171379664CC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Durable tooling for the Concentrated Honkai Fuel Refinery"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5FA383D72AC9DA"
+					item: "hk3gtl:imaginary_fuel_coupling_fixture"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_energy_t03"]
+					type: "item"
+				}
+			]
+			title: "Imaginary Fuel Coupling Fixture"
+			x: 36.40d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5BA171379664CC"
+			]
+			description: [
+				"The Concentrated Honkai Fuel Refinery produces 64,000 mB of Imaginary Coupled Honkai Fuel per batch. Route the refining residual liquor to a separate output."
+				"The Large Honkai Reactor uses 4 mB of it per fuel rod. A bundle counts as 4, 8 or 16 rods."
+			]
+			icon: "hk3gtl:imaginary_fuel_coupling_fixture"
+			id: "4B5FFE2FA5B8C97F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "High-energy operating regimes for the Large Honkai Reactor"
+			tasks: [
+				{
+					icon: "hk3gtl:imaginary_fuel_coupling_fixture"
+					id: "4B517A9C0867E464"
+					tags: ["hk3gtl_quest_energy_f03"]
+					title: "Complete 1 batch: Imaginary Coupled Honkai Fuel"
+					type: "custom"
+				}
+			]
+			title: "Imaginary Coupled Honkai Fuel"
+			x: 39.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5FFE2FA5B8C97F"
+				"4B58B6FC383BF579"
+			]
+			description: [
+				"Set the Large Honkai Reactor to §bProgrammed Circuit 2§r and run one batch of §bHonkai Fuel Rods§r. Any bundle size counts."
+				"Each batch takes 4 rods or bundles and Imaginary Coupled Honkai Fuel: 16 mB for single rods, 64 mB for 4x, 128 mB for 8x and 256 mB for 16x bundles."
+				"Circuit 1 needs no activated fuel, but it makes far less power."
+				"§615 fuels work in this reactor.§r From the least to the most EU/t with circuit 2: Zeolite, Honkai Fuel Rod, Carbon, Silica Gel, Boron Carbide, Silicon Carbide, Zirconia, PTFE Membrane, PBI Microcapsule, Diamond Copper, Graphene, Dense Honkai Fuel Rod, Alumina, Tungsten and Titanium Carbide."
+				"Most total EU per rod: Dense Honkai Fuel Rod, PBI Microcapsule, then Alumina."
+				"The reactor runs one batch at a time and does not overclock. Keep its cooling loop supplied. Spent rods leave by their own output: see Fuel Rod Recycling in the HDV chapter."
+			]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5D8B4510122249"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Run one batch of Honkai Fuel Rods, then pick from 15 fuels"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_fuel_rod"
+					id: "4B54E0188C577242"
+					tags: ["hk3gtl_quest_energy_i21_01"]
+					title: "Complete one batch: Large Honkai Reactor · Honkai Fuel Rod"
+					type: "custom"
+				}
+			]
+			title: "Large Honkai Reactor Fuels"
+			x: 41.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B50866329B1DB0E"
+				"4B540C3CD6E1C789"
+				"4B5DAE3681232992"
+				"4B5E7CF4C392AABC"
+			]
+			description: [
+				"Put in: 1 Fuel Encapsulation Part and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First run one batch in the Medium Honkai Reactor and one in the Honkai Phase Transition Generator."
+				"It unlocks the Large Honkai Reactor."
+				"Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (a higher-tier institute can ask for more materials)."
+				"Research power: 131,941,395,333,120 EU/t (QAV), from your wireless grid. Institute: tier 3 or higher."
+				""
+				"§8Needs quests of other chapters: Phase-Change Energy Release Engineering (QCV), Quantum Domain Research Institute (QEV), Honkai Phase Transition Generator (QCV)"
+			]
+			icon: "hk3gtl:reactor_stabilizer"
+			id: "4B52FD45022F2AFE"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "RN-LRE · Honkai Sample Spectrum Analysis Array · Programmed Circuit 2 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:reactor_stabilizer"
+					id: "4B5EC8B317D7A47D"
+					tags: ["hk3gtl_quest_rn_lre"]
+					title: "Complete the large reactor project"
+					type: "custom"
+				}
+			]
+			title: "Large Reactor Engineering"
+			x: 33.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5C00437CD0C5D8"
+				"4B580FDD510DA71E"
+				"4B53CEEEDE2C55DA"
+				"4B586D17875499F0"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 1 · WFV Power"
+				"The controller takes Segmented Thermal Barriers."
+				"The structure needs 121,481 HBV, 135,920 QSV, 120,229 IMV and 198,698 WSV Machine Casings."
+				""
+				"§8Needs quests of other chapters: WFV Machine Casing (WFV), Segmented Thermal Barrier (WSV), WSV Machine Casing (WSV)"
+			]
+			icon: "hk3gtl:i22_ultimate_honkai_reactor"
+			id: "4B55100945DBD11C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DD1E1B4F09D17"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Connect multi-zone thermal loads and emergency isolation interfaces"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5F5EDF0DCF35B5"
+					item: "hk3gtl:i22_ultimate_honkai_reactor"
+					type: "item"
+				}
+			]
+			title: "Ultimate Honkai Reactor"
+			x: 46.80d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5C00437CD0C5D8"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · Programmed Circuit 24 · WFV Power"
+				"Uses 128 HW/t."
+				"When preparing Continuity Confined Honkai Fuel, leave this tool in the Concentrated Honkai Fuel Refinery. It is never used up."
+			]
+			icon: "hk3gtl:continuity_fuel_confinement_fixture"
+			id: "4B5F2667B34BBF42"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Durable tooling for the Concentrated Honkai Fuel Refinery"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5997D4FE889CDB"
+					item: "hk3gtl:continuity_fuel_confinement_fixture"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_energy_t04"]
+					type: "item"
+				}
+			]
+			title: "Continuity Fuel Confinement Fixture"
+			x: 46.80d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5F2667B34BBF42"
+			]
+			description: [
+				"The Concentrated Honkai Fuel Refinery produces 128,000 mB of Continuity Confined Honkai Fuel per batch. Route refining residue to a separate output."
+				"The Ultimate Honkai Reactor uses 8 mB of it per fuel rod. A bundle counts as 4, 8 or 16 rods."
+			]
+			icon: "hk3gtl:continuity_fuel_confinement_fixture"
+			id: "4B5780CFA496A087"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "High-energy operating regime of the Ultimate Honkai Reactor"
+			tasks: [
+				{
+					icon: "hk3gtl:continuity_fuel_confinement_fixture"
+					id: "4B5D3BE6D9A38606"
+					tags: ["hk3gtl_quest_energy_f04"]
+					title: "Complete one batch: Continuity Confined Honkai Fuel"
+					type: "custom"
+				}
+			]
+			title: "Continuity Confined Honkai Fuel"
+			x: 49.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5780CFA496A087"
+				"4B55100945DBD11C"
+			]
+			description: [
+				"Set the Ultimate Honkai Reactor to §bProgrammed Circuit 2§r and run one batch of §bHonkai Fuel Rods§r. Any bundle size counts."
+				"Each batch takes 8 rods or bundles and Continuity Confined Honkai Fuel: 64 mB for single rods, 256 mB for 4x, 512 mB for 8x and 1024 mB for 16x bundles."
+				"Circuit 1 needs no activated fuel, but it makes far less power. Run it once anyway: the research Calamity Flame Stellar Forging (W08) only counts a batch made with Circuit 1."
+				"§615 fuels work in this reactor.§r From the least to the most EU/t with circuit 2: Zeolite, Honkai Fuel Rod, Carbon, Silica Gel, Boron Carbide, Silicon Carbide, Zirconia, PTFE Membrane, PBI Microcapsule, Diamond Copper, Graphene, Dense Honkai Fuel Rod, Alumina, Tungsten and Titanium Carbide."
+				"Most total EU per rod: Dense Honkai Fuel Rod, PBI Microcapsule, then Alumina."
+				"The reactor runs one batch at a time and does not overclock. Keep its cooling loop supplied. Spent rods leave by their own output: see Fuel Rod Recycling in the HDV chapter."
+			]
+			icon: "hk3gtl:honkai_fuel_rod"
+			id: "4B5674771C836BBE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Run one batch of Honkai Fuel Rods, then pick from 15 fuels"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_fuel_rod"
+					id: "4B5130479FCA8A9B"
+					tags: ["hk3gtl_quest_energy_i22_01"]
+					title: "Complete 1 batch: Ultimate Honkai Reactor · Honkai Fuel Rod"
+					type: "custom"
+				}
+			]
+			title: "Ultimate Honkai Reactor Fuels"
+			x: 52.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5D8B4510122249"
+				"4B5C61FAC45F68A8"
+				"4B537DFEF740AACB"
+			]
+			description: [
+				"Put in: 1 Extreme Casting Material and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First run one batch in the Large Honkai Reactor, with Circuit 1 or 2, and make one of the four composites in the Civilization Wonder Material Synthesis Center."
+				"It unlocks the Ultimate Honkai Reactor."
+				"Research cost: 6120 research points, or WFV Circuit × 8, Neutronium Plate × 128 (a higher-tier institute can ask for more materials)."
+				"Research power: 135,107,988,821,114,880 EU/t (WFV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Cognitive Composite (WFV), Extreme casting conditions (QAV)"
+			]
+			icon: "hk3gtl:reactor_stabilizer"
+			id: "4B5C00437CD0C5D8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "RN-URE · Legacy Technology Reverse Engineering Laboratory · Programmed Circuit #15 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:reactor_stabilizer"
+					id: "4B5B32F126E3F952"
+					tags: ["hk3gtl_quest_rn_ure"]
+					title: "Complete the Ultimate Reactor Project"
+					type: "custom"
+				}
+			]
+			title: "Ultimate Reactor Engineering"
+			x: 44.20d
+			y: 0.00d
+		}
+	]
+	subtitle: ["Four reactors and what they burn"]
+	title: "Reactors and fuels"
+}

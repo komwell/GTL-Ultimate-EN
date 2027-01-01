@@ -317,7 +317,7 @@
 		{
 			dependencies: ["5CE474BD971D9A4B"]
 			description: [
-				"§fKeep raw cooperite and bornite for the platinum line. Dust recipes are available too."
+				"§fKeep Raw Sheldonite and Raw Bornite for the platinum line. Dust recipes are available too."
 				"§fFor platinum and palladium alone, their own ores are quicker."
 			]
 			icon: "gtceu:raw_cooperite"
@@ -424,6 +424,7 @@
 			y: -7.0257d
 		}
 		{
+			dependencies: ["1E7344C133C99565"]
 			description: ["§fMissing epoxy? Check the HV distillation and cracking line for propene."]
 			id: "10CD26CBAC242280"
 			quest_enhance_disable_scroll_paging: false
@@ -956,7 +957,7 @@
 		}
 		{
 			dependencies: ["25F272243EB904D5"]
-			description: ["§fBuild this for a steady supply of wood or crops.\n§fThe market greenhouse bundle waits for §bBiosphere III§f."]
+			description: ["§fBuild this for a steady supply of wood or crops."]
 			id: "42CEF4F4DFBEAA3D"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -1117,7 +1118,7 @@
 			]
 			description: [
 				"§fSimulated gas production works across dimensions."
-				"§fPut a Vacuum Freezer in the input bus or buffer for liquid air."
+				"§fFor liquid air, put §bOverworld Data§f and a §bVacuum Freezer§f in the input bus or buffer. They are not consumed."
 			]
 			icon: "gtceu:large_gas_collector"
 			id: "650980AB3D2A6AF6"

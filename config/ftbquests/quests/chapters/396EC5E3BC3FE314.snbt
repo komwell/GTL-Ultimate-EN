@@ -173,8 +173,8 @@
 			dependencies: ["46F82A0A3D57C225"]
 			description: [
 				"§fFill and light the boiler, then build the Industrial Steam Platform."
-				"§fThe steam stage passes quickly. Aim to reach the §bAncient World§f,\n§fcollect quartz and claim the AE kit."
-				"§fThen use tool patterns and the assembly matrix to push on to MV."
+				"§fThe steam stage passes quickly. Aim to reach the §bAncient World§f,\n§fcollect quartz and start your ME network."
+				"§fThen use tool patterns and your Extended Molecular Assemblers to push on to MV."
 			]
 			id: "5F5F348E3A34827E"
 			quest_enhance_disable_scroll_paging: false
@@ -380,7 +380,7 @@
 		}
 		{
 			dependencies: ["19A588E594BEF4E9"]
-			description: ["§fPulsating iron is a ULV superconductor. Save it for the Ancient Reactor Core for now."]
+			description: ["§fPulsating iron is a ULV superconductor. Save it for the Reactor Core."]
 			id: "3D65D9712DFB63D9"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -399,7 +399,11 @@
 		}
 		{
 			dependencies: ["3D65D9712DFB63D9"]
-			description: ["§fLook up the local §bworld fragment§f when you reach a dimension. Bring it back for your collector."]
+			description: [
+				"§fThis block is the door to the §bAncient World§f. Place it, then put a §bBlock of Steel§f on each of its 4 sides and a §bBlock of Diamond§f in its 4 corners, all on the same level."
+				"§fRight-click the core with both hands empty to travel. A core waits for you there: right-click it to come back."
+				"§6The steel must be the GregTech one.§f Without the trip, the fragments of this quest already give the ores."
+			]
 			icon: "kubejs:reactor_core"
 			id: "00579BDA1FA1BEC6"
 			quest_enhance_disable_scroll_paging: false
@@ -486,7 +490,7 @@
 		}
 		{
 			dependencies: ["335ED39019FC62E7"]
-			description: ["§fInsert the Ancient World fragment into the collector.\n§fOnce you have §bCertus Quartz§f and §bNether Quartz§f, claim the ME kit."]
+			description: ["§fInsert the Ancient World fragment into the collector.\n§fWith §bCertus Quartz§f and §bNether Quartz§f, you can start your ME network."]
 			id: "12FE2B59FA86381C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -581,9 +585,8 @@
 					type: "item"
 				}
 				{
-					count: 64
 					id: "1A40CAE4E2C3F561"
-					item: "ae2:blank_pattern"
+					item: "expatternprovider:ex_molecular_assembler"
 					type: "item"
 				}
 			]
@@ -831,6 +834,26 @@
 			]
 			x: -3.4504d
 			y: -0.2711d
+		}
+		{
+			dependencies: ["5CE50DDC960340D8"]
+			description: [
+				"§fMade from 1 Cobblestone. Put the controller of a multiblock in it, then right-click it with a terminal: it shows the structure, or builds it."
+				"§7Useful to look at a big machine before you pay for it."
+			]
+			hide_dependency_lines: true
+			id: "5A1E0F5C0DE6000D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			subtitle: "See a multiblock before building it"
+			tasks: [{
+				id: "5A1E0F5C0DE6000E"
+				item: "gtceu:simulation_machine"
+				type: "item"
+			}]
+			x: -1.9500d
+			y: 1.2300d
 		}
 		{
 			dependencies: ["5CE50DDC960340D8"]
@@ -1178,7 +1201,7 @@
 		}
 		{
 			dependencies: ["19A588E594BEF4E9"]
-			description: ["§fCentrifuge sticky resin for glue and §bRaw Rubber Dust§f.\n§fSave enough for the quest check before using it for circuits."]
+			description: ["§fCentrifuge sticky resin for glue and §bRaw Rubber Pulp§f.\n§fSave enough for the quest check before using it for circuits."]
 			hide_dependency_lines: true
 			icon: "gtceu:glue_bucket"
 			id: "06285BE2396AB639"
@@ -1552,6 +1575,34 @@
 			title: "Closed for business"
 			x: 4.016d
 			y: -1.9431d
+		}
+		{
+			dependencies: ["19A588E594BEF4E9"]
+			description: [
+				"§fA furnace that smelts up to §b524,288 items at once§f, in an instant, with steam only. The Steam Platform stops at 64, and the Large Furnace starts at 128."
+				"§fThe building is mostly plain §bstone bricks, deepslate and bricks§f. Your item buses limit the batch, so use large ones."
+				"§6The hatch must hold the steam of the whole batch, or nothing starts.§f For big batches, use a Large Steam Input Hatch."
+			]
+			hide_dependency_lines: true
+			id: "696A957BF1A07B5D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "4FA0F7E11F4D9238"
+				tags: ["sparks_500"]
+				title: "500 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Half a million items per batch, no electricity"
+			tasks: [{
+				id: "695F669078920DDC"
+				item: "gtceu:dimensionally_transcendent_steam_oven"
+				type: "item"
+			}]
+			x: -7.6000d
+			y: 1.7500d
 		}
 	]
 	subtitle: ["{\"translate\":\"quest.gtl_enhancedcore.guide.tier.ulv\",\"fallback\":\"Tier 0.5 · ULV\"}"]

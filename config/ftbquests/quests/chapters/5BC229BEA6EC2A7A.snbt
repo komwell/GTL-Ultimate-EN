@@ -203,7 +203,7 @@
 			dependencies: ["27BA6EBA81622516"]
 			description: [
 				"§bTarget hatches receive power; source hatches send it.§f\n§fCheck the controller preview for valid ports."
-				"§fThe Nano Forge requires laser targets. Compact fusion accepts either\n§fenergy hatches or laser targets."
+				"§fThe Nano Forge requires laser targets. The Compressed Fusion Reactor accepts either\n§fenergy hatches or laser targets."
 			]
 			icon: "gtmadvancedhatch:iv_256a_net_laser_target_hatch"
 			id: "0E3F70831E273595"
@@ -474,6 +474,7 @@
 		{
 			dependencies: ["2AA63D77B0E86D2E"]
 			description: [
+				"§fIts polonium comes from the §bFission Reactor§f of the IV chapter: start it early."
 				"§fStay inside the recipe's neutron energy range. Use a neutron sensor and a machine control cover on the input."
 				"§fFor a 220–230 recipe, try §b222–228§f to leave a margin."
 			]
@@ -777,9 +778,11 @@
 			optional: true
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
+				icon: "dishanhai:star_spark"
 				id: "28963B62583C973A"
-				item: "gtlcore:virtual_ingredient"
-				type: "item"
+				tags: ["sparks_50000"]
+				title: "50,000 Sparks"
+				type: "custom"
 			}]
 			shape: "rsquare"
 			tasks: [{
@@ -861,7 +864,6 @@
 			description: [""]
 			icon: "gtmadvancedhatch:luv_2a_net_energy_input_hatch"
 			id: "00B9091E4824D78C"
-			min_required_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
@@ -883,10 +885,6 @@
 					id: "20C4C63653ED3480"
 					item: "gtmadvancedhatch:luv_2a_net_energy_input_hatch"
 					type: "item"
-				}
-				{
-					id: "426D2908B6A48DD3"
-					type: "checkmark"
 				}
 			]
 			title: "§dLuV§r Grid Energy Hatch"
@@ -924,10 +922,11 @@
 				"14396D30F281CE72"
 			]
 			description: [
-				"§fUpgrade the same controller tier by tier from §bLuV§f to §bUEV§f."
-				"§fStop the formed structure and turn in items in the sidebar to unlock the next tier.\n§fRebuild it as previewed, then press §6Activate§f."
-				"§fTier upgrades only cost items. Running still requires startup energy and EU/t."
-				"§fSneak-right-click the formed controller with an empty main hand,\n§fand check the record in §bProgress§f."
+				"§fOne controller for five tiers. To upgrade: stop it, carry the items, press Unlock in the §6Structure Upgrade§f tab, build the new section, then press §6Activate§f."
+				"§fA recipe needs startup EU. Each Energy Hatch stores §b10M EU§f at LuV, and twice as much at each tier: at LuV, Europium needs 15 hatches. It is paid once, then the heat only drops when the reactor is idle."
+				"§fThere is no slot for a Parallel Control Hatch. It already runs up to 128 recipes at once, 512 from tier 3, if the hatches give enough power."
+				"§fA UV hatch works from tier 1 to tier 3. Tier 4 takes only UHV or UEV hatches, tier 5 only UEV: build the new section before you swap them."
+				"§fAt each tier, sneak-right-click the formed controller with an empty main hand. Later quests need this record in §bProgress§f."
 			]
 			icon: "gtl_enhancedcore:fusion_reactor_series"
 			id: "118FDF6D9F868002"
@@ -1024,7 +1023,10 @@
 		}
 		{
 			dependencies: ["52DF531AFB3A07CE"]
-			description: ["§fTest the loop once by hand. Reserve the return feed before storing the surplus."]
+			description: [
+				"§fRaw Crystal Chips multiply. Break one in a §bForge Hammer§f: it gives 9 parts. In an §bAutoclave§f with a cleanroom, each part grows into a new chip."
+				"§fAlways keep a few chips to start the next round."
+			]
 			icon: "gtceu:raw_crystal_chip"
 			id: "4068B8F601B041D9"
 			quest_enhance_disable_scroll_paging: false
@@ -1044,6 +1046,10 @@
 		}
 		{
 			dependencies: ["4068B8F601B041D9"]
+			description: [
+				"§fFirst make the §bEngraved Crystal Chip§f in a blast furnace in §bzero gravity§f: fit a Gravity Control Hatch set to 0, in the maintenance hatch slot."
+				"§fThen engrave it with a cleanroom."
+			]
 			id: "7F649184083236E1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1065,9 +1071,10 @@
 		{
 			dependencies: ["52DF531AFB3A07CE"]
 			description: [
-				"§fCompact fusion uses its own LuV controller and upgrades tier by tier;\n§fits record is tracked separately from regular fusion."
-				"§fEnergy or Laser Target Hatches are both fine; at most one Parallel Control Hatch."
-				"§fStop, unlock, rebuild the outer ring and hatches, then activate. Check the §bactive tier§f."
+				"§fSame startup rule as the Fusion Reactor, but with its own LuV controller, its own upgrades and its own record."
+				"§fEnergy or Laser Target Hatches are both fine, of the active tier or more. A laser stores no more startup EU than an Energy Hatch, so you still need many of them."
+				"§fIt runs one recipe at a time until you fit a §bParallel Control Hatch§f. It takes only one."
+				"§fUpgrade it like the Fusion Reactor: unlock, build the outer ring, change the hatches below the new tier, activate. Check the §bactive tier§f."
 			]
 			hide_dependency_lines: true
 			icon: "gtl_enhancedcore:compressed_fusion_reactor_series"
@@ -1113,7 +1120,7 @@
 				"4604207A60F04214"
 				"4E1A28AFF661CED0"
 			]
-			description: ["§fPrepare §bCrystal Processors§f and §bMulti-layer Fiber-Reinforced Circuit Boards§f before starting.\nCheck JEI for recipes."]
+			description: ["§fPrepare §bCrystal CPUs§f and §bMulti-layer Fiber-Reinforced Printed Circuit Boards§f before starting."]
 			id: "5BB55AABB91EEF9D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -1301,6 +1308,115 @@
 			}]
 			x: 9.5684d
 			y: 0.951d
+		}
+		{
+			dependencies: ["7F92A8EE58AD5BA2"]
+			description: [
+				"§fThree machines in a row: ISA Mill, Industrial Flotation Cell, Vacuum Drying Furnace. Enriched naquadah ore gives §bnaquadria and trinium dust§f directly. Platinum ore gives iridium, osmium and palladium."
+				"§6The grinding ball goes in the slot of the ISA Mill controller, not in a bus.§f It wears out, and the mill stops without it. Soapstone balls give a third more than aluminium ones, but work half as fast."
+				"§fIt drinks a lot of turpentine. In UV, one machine replaces the first two and needs no ball."
+			]
+			hide_dependency_lines: true
+			id: "53FACD381D6EC160"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "1C983DF6C0A83806"
+				tags: ["sparks_50000"]
+				title: "50,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "Rare dusts without the long chemistry"
+			tasks: [
+				{
+					id: "6CFFE5B25693A6C3"
+					item: "gtceu:isa_mill"
+					type: "item"
+				}
+				{
+					id: "4A2F99E428650BC0"
+					item: "gtceu:flotation_cell_regulator"
+					type: "item"
+				}
+				{
+					id: "3C90F5F31CFB68B1"
+					item: "gtceu:vacuum_drying_furnace"
+					type: "item"
+				}
+			]
+			title: "The ore froth line"
+			x: -1.4200d
+			y: 5.4000d
+		}
+		{
+			dependencies: [
+				"118FDF6D9F868002"
+				"24CE67689DD540B7"
+			]
+			description: [
+				"§fPut §bfusion plasma§f through a Heat Exchanger and burn the supercritical steam here. You get 3 times the EU of a plasma turbine, and 15 times with silver, mithril or orichalcum plasma."
+				"§fStart with the small §bSupercritical Steam Turbine§f: it burns the same steam, for 131,072 EU/t before the bonus of its rotor. The Mega one makes 32 times more, and takes 8 small ones to craft."
+				"§fThe turbine gives back all the distilled water that the exchanger uses. The cooled fluid comes back too: drain it."
+				"§6The steam flow is enormous. Use ME hatches on both machines: with an ordinary hatch the turbine barely turns.§f All its rotors must be the same."
+			]
+			hide_dependency_lines: true
+			id: "669A993C81F8EDB4"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "35D0EB7B807696DD"
+				tags: ["sparks_50000"]
+				title: "50,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "The best way to burn plasma"
+			tasks: [
+				{
+					id: "2EBCC8607BF4379E"
+					item: "gtceu:supercritical_mega_steam_turbine"
+					type: "item"
+				}
+				{
+					id: "5A1E0F5C0DE60087"
+					item: "gtceu:supercritical_steam_turbine"
+					type: "item"
+				}
+			]
+			x: 0.9000d
+			y: 5.4000d
+		}
+		{
+			dependencies: ["4ECACC2A6159D332"]
+			description: [
+				"§fYou do not have to build it: its controller makes the §bConversion Simulation Card§f. In any Chemical Reactor, the card is not consumed and turns Bone Blocks into Essence Blocks."
+				"§fFrom UHV, it also turns Infused Obsidian into Charged Draconium Blocks: 1 Draconium Dust comes back as 9."
+				"§fThe built room makes sculk, moss and Nether stems too. §6Without a card, it only changes blocks placed inside it, a few at random each time."
+				"§fThe §bLarge Block Conversion Room§f (ZPM) changes 64 blocks per tier instead of 4. With a card, it converts what you send in its buses."
+			]
+			hide_dependency_lines: true
+			id: "74CAC0EDF6E938EE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "1F7E35B7D8A0158F"
+				tags: ["sparks_50000"]
+				title: "50,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "One card for essence and draconium"
+			tasks: [{
+				id: "38B6EA8473FED403"
+				item: "gtceu:block_conversion_room"
+				type: "item"
+			}]
+			x: 3.2000d
+			y: 5.4000d
 		}
 	]
 	subtitle: ["{\"translate\":\"quest.gtl_enhancedcore.guide.tier.luv\",\"fallback\":\"Tier 6 · LuV\"}"]

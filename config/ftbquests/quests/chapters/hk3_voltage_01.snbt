@@ -1,0 +1,1118 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_01"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_hbv"
+	id: "4B512CCEA32E6B1B"
+	images: [
+		{
+			height: 17.78d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 33.93d
+			x: 13.00d
+			y: -0.20d
+		}
+		{
+			height: 1.61d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 13.00d
+			y: -8.60d
+		}
+		{
+			height: 4.68d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.59d
+			x: 33.00d
+			y: 0.00d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 33.00d
+			y: -2.80d
+		}
+	]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"This is the first quest of HK3. Next, craft the Personal Communication Terminal and read the letter of Otto: it starts the story and the first research."
+				"Then you build the first Collection Tower, which takes Honkai Energy out of liquid air."
+				"This quest gives the Akashic Nexus, a big controller for your AE network, with most of its blocks. It is optional."
+			]
+			icon: "minecraft:book"
+			id: "4B5599133D72B718"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "4B50496FDF16F000"
+					item: "hk3gtl:ae_nexus"
+					type: "item"
+				}
+				{
+					count: 2428
+					id: "4B54FE1B9448E888"
+					item: "ae2:sky_stone_block"
+					type: "item"
+				}
+				{
+					count: 1265
+					id: "4B5F9E1F34E52511"
+					item: "minecraft:smooth_quartz"
+					type: "item"
+				}
+				{
+					count: 1214
+					id: "4B5C9D66055CC10B"
+					item: "ae2:fluix_block"
+					type: "item"
+				}
+				{
+					count: 606
+					id: "4B5E34A856422894"
+					item: "gtceu:computer_casing"
+					type: "item"
+				}
+				{
+					count: 117
+					id: "4B5E12733C1450CA"
+					item: "gtceu:computer_heat_vent"
+					type: "item"
+				}
+				{
+					count: 463
+					id: "4B5DD4E0B34FEF34"
+					item: "hk3gtl:casing_colored_purple"
+					type: "item"
+				}
+				{
+					count: 509
+					id: "4B5093F5F9F7B95E"
+					item: "hk3gtl:casing_colored_cyan"
+					type: "item"
+				}
+				{
+					count: 125
+					id: "4B5C912B26BBD263"
+					item: "hk3gtl:glass_honkai_stabilized"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "4B5A9D1B820B13DB"
+					item: "minecraft:sea_lantern"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Otto's Atmospheric Observation Data"
+			tasks: [
+				{
+					id: "4B53D67DB22F6091"
+					tags: ["hk3gtl_quest_guide_start"]
+					title: "Read the Getting Started Guide"
+					type: "checkmark"
+				}
+			]
+			title: "Beyond MAX"
+			x: 0.00d
+			y: -6.00d
+		}
+		{
+			dependencies: [
+				"4B5599133D72B718"
+				"4B55BDE780E69245"
+			]
+			description: [
+				"§b1. Personal Communication Terminal§r: Suprachronal Assembly Line · MAX Power. It is made from the three parts of the quest The Terminal's Three Component Sets."
+				"Charge it, hold it and right-click to open it."
+				"§b2. Otto's First Letter§r: open it in the message center and go to the last page."
+				"No letter yet? Take one MAX circuit from your AE system into your inventory and wait a little."
+				"§6Reply to it, yes or no.§r Both answers are fine, and you can do it later, but the research of the first Wonder needs a reply."
+				"§b3. Cryogenic Sampling Chamber§r: Precision Assembler · MAX Power. A normal Assembler does not have the recipe."
+				"§b4. Differential Measurement Component§r: Suprachronal Assembly Line · MAX Power."
+			]
+			icon: "hk3gtl:cryogenic_sampling_chamber"
+			id: "4B51A5DD7757E7FA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D7E60CFE18885"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "The terminal, the letter and two parts for the first tower"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5DF92470253E7E"
+					item: "hk3gtl:personal_phone"
+					type: "item"
+				}
+				{
+					icon: "minecraft:writable_book"
+					id: "4B5A102F6C83D9E2"
+					tags: ["hk3gtl_quest_otto_first_contact_read"]
+					title: "Read Otto's First Letter"
+					type: "custom"
+				}
+				{
+					consume_items: false
+					id: "4B5C8A6C4E508531"
+					item: "hk3gtl:cryogenic_sampling_chamber"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5092B0FBB50B21"
+					item: "hk3gtl:differential_measurement_component"
+					type: "item"
+				}
+			]
+			title: "Sampling and Measurement Components"
+			x: 2.60d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5599133D72B718"
+			]
+			description: [
+				"Made in: Suprachronal Assembly Line · MAX Power"
+				"Make one of each. They are the parts of the Personal Communication Terminal."
+			]
+			icon: "hk3gtl:phone_optical_touch_panel"
+			id: "4B55BDE780E69245"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Make these before the terminal"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5B2E71FF105FEE"
+					item: "hk3gtl:phone_optical_touch_panel"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5380A55BB50CFE"
+					item: "hk3gtl:phone_duplex_interconnect_module"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B52362CECE0FCA6"
+					item: "hk3gtl:phone_isolated_lv_power_module"
+					type: "item"
+				}
+			]
+			title: "The Terminal's Three Component Sets"
+			x: 2.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B51A5DD7757E7FA"
+			]
+			description: [
+				"Use the Suprachronal Assembly Line to install the Cryogenic Sampling Chamber and Differential Measurement Component into the detector. The Collection Tower uses it to detect Honkai Energy in liquid air, and it can be reused for every sampling batch."
+			]
+			icon: "hk3gtl:prototype_honkai_detector"
+			id: "4B5146F8FCC2CB66"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Reusable tooling for the Collection Tower"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5DA6B439B42E27"
+					item: "hk3gtl:prototype_honkai_detector"
+					type: "item"
+				}
+			]
+			title: "Prototype Honkai Detector"
+			x: 5.20d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B51A5DD7757E7FA"
+			]
+			description: [
+				"Made in: Suprachronal Assembly Line · MAX Power"
+				"Build the Collection Tower according to its structure and connect the Liquid Air input and Liquid Honkai Energy output separately. Leave the Prototype Honkai Detector inside the tower. The structure needs 465 HBV Machine Casings. An Assembler makes them from MAX Machine Casings: see the quest HBV Machine Casing."
+			]
+			icon: "hk3gtl:i01_honkai_collection_tower"
+			id: "4B5D3AE78A2F4B44"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D5A79FC4AE25A"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Connect liquid air and MAX power"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B527F35045CA57E"
+					item: "hk3gtl:i01_honkai_collection_tower"
+					type: "item"
+				}
+			]
+			title: "First-Order Honkai Energy Collection Tower"
+			x: 5.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5D3AE78A2F4B44"
+				"4B5146F8FCC2CB66"
+				"4B54B1712D2ED530"
+				"4B5225A9FF2B7BE2"
+			]
+			description: [
+				"§b1. The first liquid.§r Read Otto's letter. Put the Prototype Honkai Detector in the Collection Tower with Programmed Circuit 1, and give it 1,000,000 mB of Liquid Air. You get 100 mB of Liquid Honkai Energy."
+				"§b2. The research§r Honkai Energy Identification: finish it in the Honkai Phenomena Research Institute."
+				"§b3. The sample.§r In a Canner, fill a Reusable Honkai Optical Ampoule with Liquid Honkai Energy."
+			]
+			icon: "hk3gtl:honkai_analysis_sample"
+			id: "4B538C8A0EA657E0"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Encapsulate Liquid Honkai Energy using a Canner"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_analysis_sample"
+					id: "4B546F275EF1842E"
+					tags: ["hk3gtl_quest_rn_hed"]
+					title: "Complete Honkai Energy Identification"
+					type: "custom"
+				}
+				{
+					consume_items: false
+					id: "4B5E002492E3F2F3"
+					item: "hk3gtl:honkai_analysis_sample"
+					type: "item"
+				}
+			]
+			title: "Honkai Analysis Sample"
+			x: 7.80d
+			y: 0.00d
+		}
+		{
+			dependencies: ["4B5599133D72B718"]
+			description: [
+				"Made in: Suprachronal Assembly Line · MAX Power"
+				"It holds Liquid Honkai Energy for the spectrum tests. It comes back empty, so you can fill it again."
+			]
+			icon: "hk3gtl:reusable_honkai_optical_ampoule"
+			id: "4B5225A9FF2B7BE2"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Returned after the spectral experiment completes"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5C868A741A6871"
+					item: "hk3gtl:reusable_honkai_optical_ampoule"
+					type: "item"
+				}
+			]
+			title: "Reusable Honkai Optical Ampoule"
+			x: 0.00d
+			y: -4.00d
+		}
+		{
+			dependencies: ["4B5599133D72B718"]
+			description: [
+				"Made in: Forming Press · MAX Power"
+				"The first spectrum test uses up 4 films. Later tests use some too."
+			]
+			icon: "hk3gtl:honkai_spectral_calibration_film"
+			id: "4B5427A9682A52A5"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Each batch of the initial spectral experiment consumes 4 sheets"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B577098367A7BC7"
+					item: "hk3gtl:honkai_spectral_calibration_film"
+					type: "item"
+				}
+			]
+			title: "Honkai Spectral Calibration Film"
+			x: 0.00d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B51A5DD7757E7FA"
+			]
+			description: [
+				"Made in: Suprachronal Assembly Line · MAX Power"
+				"Make one more Differential Measurement Component for the controller."
+				"You will use this machine for a large part of the researches of HK3."
+			]
+			icon: "hk3gtl:i02_spectrum_analysis_array"
+			id: "4B5972DD84BD42B0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DACB78FD9D1B3"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "The controller also requires the differential measurement component"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B542370B6ACA72F"
+					item: "hk3gtl:i02_spectrum_analysis_array"
+					type: "item"
+				}
+			]
+			title: "Honkai Sample Spectrum Analysis Array"
+			x: 5.20d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5427A9682A52A5"
+				"4B538C8A0EA657E0"
+				"4B5972DD84BD42B0"
+			]
+			description: [
+				"Put 1 Honkai Analysis Sample and 4 Honkai Spectral Calibration Films in the Honkai Sample Spectrum Analysis Array, with Programmed Circuit 1. A MAX Sensor must also be in an Input Bus. The circuit and the sensor are not used up."
+				"Then finish Sample Spectrum Analysis in the Research Institute. It unlocks the Honkai Centrifugal Separation Center."
+			]
+			icon: "hk3gtl:analyzed_honkai_sample"
+			id: "4B5CF2EB987405D1"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "The MAX Sensor goes in an Input Bus and is not consumed"
+			tasks: [
+				{
+					icon: "hk3gtl:analyzed_honkai_sample"
+					id: "4B5169BE3F15D266"
+					tags: ["hk3gtl_quest_rn_hsa"]
+					title: "Complete Sample Spectrum Analysis"
+					type: "custom"
+				}
+			]
+			title: "Sample Spectrum Analysis"
+			x: 10.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5CF2EB987405D1"
+			]
+			description: [
+				"§bHonkai Centrifugal Separation Center§r: Suprachronal Assembly Line · MAX Power"
+				"§bHonkai Selective Extractant§r: Honkai Centrifugal Separation Center · MAX Power"
+				"Also gives: Unrecoverable Process Effluent."
+				"Every step of the liquid is made in this one machine. Keep a separate output for each liquid it gives."
+			]
+			icon: "hk3gtl:honkai_selective_extractant_bucket"
+			id: "4B5EFBBF652DADD7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D3DFCDC84D7D8"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Prepare a batch of fresh liquid before fractionating"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5BD17C909DBA36"
+					item: "hk3gtl:liquid_honkai_fractionation_center"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:honkai_selective_extractant_bucket"
+					id: "4B5CA2E4D4CBB2DD"
+					tags: ["hk3gtl_quest_hbv_extractant"]
+					title: "Complete one batch: Fresh Selective Extractant"
+					type: "custom"
+				}
+			]
+			title: "Fresh Honkai Selective Extractant"
+			x: 13.00d
+			y: 0.00d
+		}
+		{
+			dependencies: ["4B5599133D72B718"]
+			description: [
+				"§bSeparation Filter§r: Assembler · MAX Power"
+				"§bDirectional Crystallization Matrix§r: Suprachronal Assembly Line · MAX Power"
+				"The next two machines use them up at each batch, so make plenty."
+			]
+			icon: "hk3gtl:separation_filter"
+			id: "4B5A8BA1982E056E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Both separation and stabilization require replenishing consumables"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B51C11D7EE37538"
+					item: "hk3gtl:separation_filter"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B50A86307A08F61"
+					item: "hk3gtl:directional_crystallization_matrix"
+					type: "item"
+				}
+			]
+			title: "Separation Filter Cartridge and Crystal Matrix"
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5EFBBF652DADD7"
+				"4B5A8BA1982E056E"
+			]
+			description: [
+				"In the Honkai Centrifugal Separation Center, with Programmed Circuit 4, turn Liquid Honkai Energy and Honkai Selective Extractant into six things. Keep an output for each:"
+				"§bCrude Honkai Energy§r: the part you want. It goes to the Stabilization Tower."
+				"§bHonkai Mother Liquor§r, Honkai Analysis Reagent, Concentrated Honkai Impurity and Separation Residue: for the next quest."
+				"§bSpent extractant§r: you can clean it, see Honkai Selective Extractant Regeneration."
+				"Then finish Liquid Separation Process in the Research Institute."
+			]
+			icon: "hk3gtl:separation_filter"
+			id: "4B5932E463E1338F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Collect the crude liquid, mother liquor, and byproducts separately"
+			tasks: [
+				{
+					icon: "hk3gtl:separation_filter"
+					id: "4B5FF1B1CEED8B2B"
+					tags: ["hk3gtl_quest_rn_lse"]
+					title: "Complete Liquid Separation Process"
+					type: "custom"
+				}
+			]
+			title: "Liquid Separation Process"
+			x: 15.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5932E463E1338F"
+			]
+			description: [
+				"Made in: Honkai Centrifugal Separation Center · Programmed Circuit 5 · MAX Power"
+				"Use the Honkai Mother Liquor, the impurity and the residue of the last quest. You get Raw Honkai Particles for the crystal seeds, and Honkai Separation Medium."
+				"Keep the medium: the next two quests need it."
+			]
+			icon: "hk3gtl:raw_honkai_particle"
+			id: "4B5613CC20ED2AED"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "For the crystal seeds and the stabilization medium"
+			tasks: [
+				{
+					consume_items: false
+					count: 320L
+					id: "4B5AC2EE0A4C0444"
+					item: "hk3gtl:raw_honkai_particle"
+					type: "item"
+				}
+			]
+			title: "Mother Liquor Purification and Particle Separation"
+			x: 18.20d
+			y: -3.00d
+		}
+		{
+			dependencies: [
+				"4B5613CC20ED2AED"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 5 · MAX Power"
+				"It uses Honkai Separation Medium. Do not use it all: the Stabilization Medium needs it too."
+			]
+			icon: "hk3gtl:honkai_crystal_seed"
+			id: "4B5333987B6B5A43"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "The Stabilization Tower consumes seed crystals each batch"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B53A338E00C194F"
+					item: "hk3gtl:honkai_crystal_seed"
+					type: "item"
+				}
+			]
+			title: "Honkai Crystal Seed"
+			x: 20.80d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5613CC20ED2AED"
+			]
+			description: [
+				"Mix Honkai Separation Medium with fresh feedstock to produce Stabilizing Medium. Once the Stabilization Tower discharges spent medium, route it into the regeneration line."
+			]
+			icon: "hk3gtl:honkai_stabilization_medium_bucket"
+			id: "4B50E15FA6696E03"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "The first batch can be mixed directly from fresh ingredients"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_stabilization_medium_bucket"
+					id: "4B5FF7EDB65419F2"
+					tags: ["hk3gtl_quest_hbv_stabilization_medium"]
+					title: "Complete one batch: Fresh Stabilization Medium"
+					type: "custom"
+				}
+			]
+			title: "Fresh Honkai Stabilization Medium"
+			x: 20.80d
+			y: 0.00d
+		}
+		{
+			dependencies: ["4B5599133D72B718"]
+			description: [
+				"Use a Mixer to prepare fresh coolant. Hot coolant is discharged separately from the stabilization tower; store it in a tank before sending it for conditioning."
+			]
+			icon: "hk3gtl:honkai_coolant_bucket"
+			id: "4B55EB47DE47E9B6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Cooling loop of the Stabilization Tower"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_coolant_bucket"
+					id: "4B544F79877EE0D7"
+					tags: ["hk3gtl_quest_hbv_coolant"]
+					title: "Complete one batch: Honkai Coolant"
+					type: "custom"
+				}
+			]
+			title: "Honkai Coolant"
+			x: 0.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5932E463E1338F"
+			]
+			description: [
+				"Made in: Suprachronal Assembly Line · MAX Power"
+				"Give it crystal seeds, crystallization matrices and four liquids: Crude Honkai Energy, Honkai Stabilization Medium, Honkai Coolant and Fullerene Polymer Matrix Pulp."
+			]
+			icon: "hk3gtl:liquid_honkai_stabilization_tower"
+			id: "4B54265A0F8156B7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D3862946FF814"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Input the crude liquid, stabilizing medium, and coolant through separate lines"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5C34EEF1D35D26"
+					item: "hk3gtl:liquid_honkai_stabilization_tower"
+					type: "item"
+				}
+			]
+			title: "Liquid Honkai Energy Stabilization Tower"
+			x: 18.20d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B55EB47DE47E9B6"
+				"4B5333987B6B5A43"
+				"4B54265A0F8156B7"
+				"4B50E15FA6696E03"
+			]
+			description: [
+				"In the Liquid Honkai Energy Stabilization Tower, with Programmed Circuit 1, make the first batch. You get Stabilized Liquid Honkai Energy and Honkai Energy Crystals."
+				"Keep an output for each by-product: spent medium, crystallization liquid, hot coolant and residue."
+				"Then finish Liquid Honkai Energy Stabilization in the Research Institute. The next chapter needs it."
+			]
+			icon: "hk3gtl:honkai_energy_crystal"
+			id: "4B5BE03D48DB244E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Stabilizing liquid is used to impregnate Soulium"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_energy_crystal"
+					id: "4B5158267B22C05A"
+					tags: ["hk3gtl_quest_rn_les"]
+					title: "Complete Liquid Honkai Energy Stabilization"
+					type: "custom"
+				}
+			]
+			title: "Liquid Honkai Energy Stabilization"
+			x: 23.40d
+			y: 0.00d
+		}
+		{
+			dependencies: ["4B5599133D72B718"]
+			description: [
+				"§bSoulium Structural Preform, Soulium Gradient Foil Pack§r: Forming Press · MAX Power"
+				"Both go in the Supercritical Crafting Unit, for the first step of the billet."
+			]
+			icon: "hk3gtl:soulium_structural_preform"
+			id: "4B517CFE24713919"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Two preforms for Supercritical Crafting Unit initial mixing"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B56C03C1B7C31C0"
+					item: "hk3gtl:soulium_structural_preform"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5F34B2F63E60F7"
+					item: "hk3gtl:soulium_gradient_foil_pack"
+					type: "item"
+				}
+			]
+			title: "Soulium Base and Interface Foil Pack"
+			x: 0.00d
+			y: 4.00d
+		}
+		{
+			dependencies: [
+				"4B517CFE24713919"
+				"4B5BE03D48DB244E"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bAbyss Impregnated Soulium Process Intermediate 1§r: Supercritical Crafting Unit · circuit in JEI · MAX Power"
+				"§bAbyss Impregnated Soulium Process Intermediate 2§r: Supercritical Crafting Unit · Programmed Circuit 1 · MAX Power"
+				"§bAbyss Impregnated Soulium Billet§r: Supercritical Crafting Unit · MAX Power"
+				"§bFaster way:§r with HBV power, one recipe makes the billet straight from Process Intermediate 1."
+			]
+			icon: "hk3gtl:abyss_impregnated_soulium_billet"
+			id: "4B5445E64EC79ED6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7D4BBA33D138AA"
+					item: "hk3gtl:abyss_impregnated_soulium_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B50C64BC1D04FC3"
+					item: "hk3gtl:abyss_impregnated_soulium_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5D1B668871D773"
+					item: "hk3gtl:abyss_impregnated_soulium_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5A083186C5464F"
+					item: "hk3gtl:abyss_impregnated_soulium_billet"
+					type: "item"
+				}
+			]
+			title: "Abyss Impregnated Soulium Billet"
+			x: 30.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5445E64EC79ED6"
+			]
+			description: [
+				"Press the billet into plates and rods in a Forming Press. The frame component is made of rods."
+				"The Soulium recipe of the HBV Machine Casing needs plates and frame components."
+				"§bAbyss Impregnated Soulium: Plate, Rod§r: Forming Press · MAX Power"
+				"§bAbyss Impregnated Soulium Frame Component§r: Assembler · MAX Power"
+				"§bFaster way:§r with HBV power, a Forming Press presses 2 billets at a time."
+			]
+			icon: "hk3gtl:abyss_impregnated_soulium_frame"
+			id: "4B5F1B1509FB936A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod and frame component"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5E51C2EBFCA87B"
+					item: "hk3gtl:abyss_impregnated_soulium_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5EAB6B9FD2105F"
+					item: "hk3gtl:abyss_impregnated_soulium_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5CAF21C3F6F136"
+					item: "hk3gtl:abyss_impregnated_soulium_frame"
+					type: "item"
+				}
+			]
+			title: "Abyss Impregnated Soulium · all shapes"
+			x: 33.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5F1B1509FB936A"
+			]
+			description: [
+				"There are two recipes, both with MAX power:"
+				"§b1. The cheap one:§r Assembler, from MAX Machine Casings, without Soulium. Use this one."
+				"§b2. The Soulium one:§r Assembler · Programmed Circuit 8, with plates and frame components."
+				"§6Automate the cheap recipe.§r The machines of the HCV and HRV chapters take about 46,000 HBV Machine Casings, because HRV and HDV Machine Casings are first made from them."
+			]
+			icon: "hk3gtl:voltage_machine_casing_hbv"
+			id: "4B5CE12B258170FA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "75CE73A29286363E"
+					item: "hk3gtl:voltage_machine_casing_hbv"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Initial crafting uses MAX power"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5C4562571D7B19"
+					item: "hk3gtl:voltage_machine_casing_hbv"
+					type: "item"
+				}
+			]
+			title: "HBV Machine Casing"
+			x: 35.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5599133D72B718"
+			]
+			description: [
+				"§b1. Industrial Port Casing§r: Assembler · Programmed Circuit 1, from MAX Machine Casings."
+				"§b2. Honkai Phenomena Research Institute§r: Suprachronal Assembly Line · MAX Power. Then build the structure around it."
+				"Run the test of a research first. Then open the Institute and pay with Research Points or materials: they are taken from your own inventory."
+				"It does one research at a time."
+			]
+			icon: "hk3gtl:abyss_research_analysis_matrix"
+			id: "4B54B1712D2ED530"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "All four starter projects are researched here"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5A0B2E755FA7F7"
+					item: "hk3gtl:abyss_research_analysis_matrix"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5D31020029F580"
+					item: "hk3gtl:industrial_port_casing"
+					type: "item"
+				}
+			]
+			title: "Research Institute and Industrial Casing"
+			x: 2.60d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5613CC20ED2AED"
+			]
+			description: [
+				"Send the purified clarified mother liquor back to the Separation Center to extract another batch of crude liquid and byproducts. Mother liquor only becomes available to recycle after the first separation batch."
+			]
+			icon: "hk3gtl:crude_honkai_energy_bucket"
+			id: "4B5D6484B5CE7D14"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Separation Center · Programmed Circuit 1 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:crude_honkai_energy_bucket"
+					id: "4B5780F09B8ACEDC"
+					tags: ["hk3gtl_quest_hbv_mother_reflux"]
+					title: "Complete one batch: Clarified Mother Liquor Reflux"
+					type: "custom"
+				}
+			]
+			title: "Clarified Mother Liquor Reflux"
+			x: 20.80d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5BE03D48DB244E"
+			]
+			description: [
+				"Recover part of the stabilizing medium from the spent medium and return it to the Stabilization Tower. Store the remaining process waste fluid separately."
+			]
+			icon: "hk3gtl:honkai_stabilization_medium_bucket"
+			id: "4B55059A70EA0AD8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Separation Center · Programmed Circuit 2 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_stabilization_medium_bucket"
+					id: "4B5B2D5373A5D7D6"
+					tags: ["hk3gtl_quest_hbv_medium_recycle"]
+					title: "Complete one batch: Spent Stabilization Medium Regeneration"
+					type: "custom"
+				}
+			]
+			title: "Spent Stabilizing Medium Regeneration"
+			x: 26.00d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5BE03D48DB244E"
+			]
+			description: [
+				"Return hot industrial coolant to the Separation Center for conditioning. Recovery is lower than consumption, so make up the difference from the mixer."
+			]
+			icon: "hk3gtl:honkai_coolant_bucket"
+			id: "4B50B00190928E93"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Separation Center · Programmed Circuit 3 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_coolant_bucket"
+					id: "4B59932140F0060F"
+					tags: ["hk3gtl_quest_hbv_coolant_recycle"]
+					title: "Complete one batch: Hot Coolant Reconditioning"
+					type: "custom"
+				}
+			]
+			title: "Hot Coolant Reconditioning"
+			x: 26.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5BE03D48DB244E"
+			]
+			description: [
+				"Route the crystallization raffinate discharged by the Stabilization Tower back to the Separation Center. Recovered medium can make crystal seeds; pipe process waste fluid into a separate tank."
+			]
+			icon: "hk3gtl:honkai_separation_medium_bucket"
+			id: "4B59A15358465868"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Recover Honkai Separation Medium"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_separation_medium_bucket"
+					id: "4B5777C8779B0729"
+					tags: ["hk3gtl_quest_hbv_residual_recycle"]
+					title: "Complete one batch: Crystallization Residual Liquor Recovery"
+					type: "custom"
+				}
+			]
+			title: "Crystallization Residue Recovery"
+			x: 26.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5932E463E1338F"
+			]
+			description: [
+				"Spent extraction fluid can only be partially regenerated; make up the loss with fresh selective extraction fluid."
+			]
+			icon: "hk3gtl:honkai_selective_extractant_bucket"
+			id: "4B5335F3E77C71D6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Send the regenerated fluid back to primary fractional distillation"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_selective_extractant_bucket"
+					id: "4B5845310EDA8506"
+					tags: ["hk3gtl_quest_hbv_extractant_recycle"]
+					title: "Complete one batch: Selective Extractant Regeneration"
+					type: "custom"
+				}
+			]
+			title: "Honkai Selective Extractant Regeneration"
+			x: 18.20d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5932E463E1338F"
+			]
+			description: [
+				"This is only to empty your tanks."
+				"§b1.§r A Mixer turns Unrecoverable Process Effluent into Inactive Fuel Residue."
+				"§b2.§r The Honkai Centrifugal Separation Center turns this residue into Ashes, water and a little more waste liquid."
+			]
+			icon: "gtceu:ash_dust"
+			id: "4B523278A94C800E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "A small amount of waste liquid still remains after separation"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5E2EBAD60BFF93"
+					item: "hk3gtl:inactive_fuel_residue"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_hbv_effluent_solidification"]
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5E74B07F696579"
+					item: "gtceu:ash_dust"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_hbv_residue_separation"]
+					type: "item"
+				}
+			]
+			title: "Inert Residue Separation"
+			x: 18.20d
+			y: 3.00d
+		}
+		{
+			dependencies: [
+				"4B5CE12B258170FA"
+			]
+			description: ["The HCV chapter needs many Soulium plates, rods, foils, rings and fine wires for its circuits. Keep the Soulium line running before you go on."]
+			icon: "hk3gtl:voltage_machine_casing_hbv"
+			id: "4B5FB7AE702E80CA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Save the next batch of Soulium for lattice circuits"
+			tasks: [
+				{
+					id: "4B5B440858270FF7"
+					tags: ["hk3gtl_quest_hbv_foundation"]
+					title: "Read Lattice Circuit Prep Notes"
+					type: "checkmark"
+				}
+			]
+			title: "First Batch of Honkai Voltage Casings"
+			x: 0.00d
+			y: 6.00d
+		}
+	]
+	subtitle: ["Voltage 1 of 16 after MAX"]
+	title: "HBV · Honkai Voltage"
+}

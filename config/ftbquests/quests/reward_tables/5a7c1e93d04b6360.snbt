@@ -1,0 +1,13 @@
+{
+	id: "5A7C1E93D04B6360"
+	loot_size: 1
+	order_index: 60
+	rewards: [
+		{ item: "dishanhai:csj", weight: 0.05f }
+		{ item: "dishanhai:big_tear", weight: 0.05f }
+		{ item: "dishanhai:bridge_and_gate", weight: 5.0f }
+		{ item: "dishanhai:gate_and_bridg", weight: 10.0f }
+		{ item: "dishanhai:collapse_tear", weight: 10.0f }
+	]
+	title: "Pick-Your-Own Endgame Item"
+}

@@ -170,7 +170,7 @@
 			]
 			description: [
 				"§fFit the Universal Joint Factory with a §bCleaning Maintenance Hatch§f\n§fbefore making the Microprocessor Mainframe."
-				"§fSet up the vacuum freezer before the Moon trip; you will need it for titanium."
+				"§fSet up the vacuum freezer before the Tier 1 Rocket: the Moon fragments give titanium ores, and hot titanium needs the freezer."
 			]
 			icon: "kubejs:hv_universal_circuit"
 			id: "1A48D2DB936FF632"
@@ -1154,7 +1154,7 @@
 			dependencies: ["1A48D2DB936FF632"]
 			description: [
 				"§fPlace an §bEnd Crystal§f above the §bHV End Crystal Resonator§f; it is not consumed."
-				"§fIt makes 65,536 EU/t, four times the MV one."
+				"§fIt makes 65,536 EU/t, eight times the MV one."
 			]
 			icon: "gtl_enhancedcore:hv_crystal_resonator"
 			id: "33B057D830449C50"

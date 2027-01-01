@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "gtlcore:pattern_box"
+    },
+    {
+      "item": "gtlcore:pattern_box"
+    },
+    {
+      "item": "gtlcore:pattern_box"
+    },
+    {
+      "item": "ae2:engineering_processor"
+    }
+  ],
+  "result": {
+    "item": "gt_shanhai:advanced_pattern_box",
+    "count": 1
+  }
+}

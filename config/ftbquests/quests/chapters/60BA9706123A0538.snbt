@@ -541,11 +541,11 @@
 			id: "2658C31A89CF5B24"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
-				count: 3
-				id: "101CC9E4ADDEDAC3"
-				item: "gtmthings:wireless_energy_monitor"
-				type: "item"
-			}]
+					count: 4
+					id: "101CC9E4ADDEDAC3"
+					item: "gtceu:lv_field_generator"
+					type: "item"
+				}]
 			tasks: [{
 				id: "0786C711E7F795CE"
 				type: "checkmark"
@@ -560,7 +560,7 @@
 				"51B9A72C19F84F0E"
 			]
 			description: [
-				"§f1. Make ender pearl dust in an §bLV Lightning Processor§f."
+				"§f1. Make ender pearl dust in an §bLV Lightning Processor§f. It needs nitrogen: see the quest §bNitrogen and oxygen§f of this chapter."
 				"§f2. Melt it in an §bExtractor§f, then make pearl blocks in a §bFluid Solidifier§f."
 				"§f3. Break the blocks with a Forge Hammer: each one gives 9 pearls. This wastes less than implosion does."
 			]
@@ -1740,8 +1740,9 @@
 		{
 			dependencies: ["27A9D4E765101CB9"]
 			description: [
-				"§fUse ethanol and sulfuric acid to make ethylene, then polyethylene."
-				"§fOil, raw oil and light oil also work. Heavy oil needs an MV distillery."
+				"§fPolyethylene is made from §bethylene§f and oxygen. There are 2 ways to get ethylene."
+				"§b1. With oil, in LV:§f distil oil, raw oil or light oil, remove its sulfur with hydrogen, crack it with steam in a Chemical Reactor, then distil it again. Heavy oil needs an MV Distillery."
+				"§b2. With ethanol and sulfuric acid:§f this step needs an §bMV§f Chemical Reactor."
 			]
 			icon: "gtceu:polyethylene_bucket"
 			id: "0037D6BA6A4ABB72"
@@ -1816,7 +1817,7 @@
 		}
 		{
 			dependencies: ["4EBCDD1E943F7350"]
-			description: ["§fKeep some manganese phosphide for the slaughterhouse wiring."]
+			description: ["§fThe §bIndustrial Slaughterhouse§f needs an §bLV World Accelerator§f, made with 4 of these generators. Keep enough manganese phosphide for them."]
 			id: "0BBC0C3FB2E8C800"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1883,7 +1884,7 @@
 				"5D4ADE3F2E57635C"
 			]
 			description: [
-				"§fReact §bSulfur Dust§f with §bRaw Rubber Dust§f in a chemical reactor,\nthen extract the rubber."
+				"§fReact §bSulfur Dust§f with §bRaw Rubber Pulp§f in a chemical reactor,\nthen extract the rubber."
 				"§fRubber bars and sheets can go straight into the extractor."
 			]
 			icon: "gtceu:rubber_bucket"
@@ -1949,7 +1950,7 @@
 				"335ED39019FC62E7"
 				"51B9A72C19F84F0E"
 			]
-			description: ["§fFind §bSulfur Dust§f in the §bAncient World§f;\ncentrifuge sticky resin for §bRaw Rubber Dust§f."]
+			description: ["§fFind §bSulfur Dust§f in the §bAncient World§f;\ncentrifuge sticky resin for §bRaw Rubber Pulp§f."]
 			hide_dependency_lines: true
 			id: "5D4ADE3F2E57635C"
 			quest_enhance_disable_scroll_paging: false
@@ -1978,7 +1979,7 @@
 					type: "item"
 				}
 			]
-			title: "Sulfur and Raw Rubber Dust"
+			title: "Sulfur and Raw Rubber Pulp"
 			x: 7.6375d
 			y: 2.7d
 		}
@@ -2125,7 +2126,10 @@
 		}
 		{
 			dependencies: ["5C12B96341807611"]
-			description: ["§fStore nitrogen and oxygen separately;\n§fthe quest checks for both."]
+			description: [
+				"§fThe Gas Collector only gives air. Put the air in a §bCentrifuge§f to get nitrogen and oxygen."
+				"§fStore them separately: the quest checks for both."
+			]
 			icon: "gtceu:nitrogen_bucket"
 			id: "05707E2FF325F723"
 			quest_enhance_disable_scroll_paging: false
@@ -2164,7 +2168,7 @@
 		}
 		{
 			dependencies: ["51B9A72C19F84F0E"]
-			description: ["§fSave a §bConductive Iron Ingot§f for §bAerospace Iron Plate§f later."]
+			description: ["§fKeep making it: one §bAerospace Iron Plate§f takes a whole block, so 9 ingots. That plate needs HV power."]
 			hide_dependency_lines: true
 			id: "44DD16023AF842F1"
 			quest_enhance_disable_scroll_paging: false
@@ -2246,7 +2250,6 @@
 			]
 			hide_dependency_lines: true
 			id: "62A978538C87ED8A"
-			min_required_tasks: 3
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
@@ -2508,6 +2511,34 @@
 			title: "Stock up"
 			x: 10.2375d
 			y: 0.95d
+		}
+		{
+			dependencies: ["51B9A72C19F84F0E"]
+			description: [
+				"§fPut up to §b16 small generators§f of one kind in its slot. It runs them all at double power from one fuel hatch: 16 LV generators give 8,192 EU/t, like 8 LV End Crystal Resonators."
+				"§fTurn on §bwireless mode§f in its screen and the power goes straight to your grid."
+				"§6Higher-tier generators get less out of each bucket of fuel§f, except Naquadah Reactors, which get more."
+			]
+			hide_dependency_lines: true
+			id: "2D6D65C060DFBD6C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				icon: "dishanhai:star_spark"
+				id: "4C031CEEFEB7F8D0"
+				tags: ["sparks_1000"]
+				title: "1,000 Sparks"
+				type: "custom"
+			}]
+			shape: "rsquare"
+			subtitle: "16 generators in one small multiblock"
+			tasks: [{
+				id: "1DBA800A8368AADB"
+				item: "gtceu:generator_array"
+				type: "item"
+			}]
+			x: -3.2000d
+			y: -5.8000d
 		}
 	]
 	subtitle: ["{\"translate\":\"quest.gtl_enhancedcore.guide.tier.lv\",\"fallback\":\"Tier 1 · LV\"}"]

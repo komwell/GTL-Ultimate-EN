@@ -1,0 +1,1070 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_12"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_iwv"
+	id: "4B543F89AF0A5106"
+	images: [
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 21.76d
+			x: 7.80d
+			y: -0.20d
+		}
+		{
+			height: 1.61d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 7.80d
+			y: -3.60d
+		}
+		{
+			height: 4.68d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.64d
+			x: 23.90d
+			y: 0.00d
+		}
+		{
+			height: 1.14d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.13d
+			x: 23.90d
+			y: -2.80d
+		}
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.59d
+			x: 34.80d
+			y: 0.00d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 34.80d
+			y: -3.40d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 16.38d
+			x: 5.50d
+			y: 6.40d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 5.50d
+			y: 4.20d
+		}
+	]
+	order_index: 12
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4B5047CFCF54095D"
+			]
+			description: [
+				"The new material has four layers: ceramic, conductor, support and repair. Make the four of them, then join them."
+				"The Civilization Energy Dispatch Hub of this chapter halves the EU of all your multiblocks, if it stays formed and loaded."
+			]
+			icon: "hk3gtl:voltage_machine_casing_irv"
+			id: "4B550793D401AB93"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Four reinforcement layers and energy dispatching"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B512C34237CF11D"
+					item: "hk3gtl:voltage_machine_casing_irv"
+					type: "item"
+				}
+			]
+			title: "From IRV to IWV"
+			x: 0.00d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B583341EE7E3E10"
+				"4B5D9240452A2528"
+			]
+			description: [
+				"§bMultiaxial Worldweave Backplane§r: Soulium Precision Processing Center · IRV Power"
+				"Also gives: Hot Honkai Coolant. Stays in the machine: Circuit Lithography Mask. Uses 88 HW/t."
+				"§bSegmented Repair Coolant Jacket§r: Precision Assembler · IRV Power"
+				"Also gives: Hot Honkai Coolant. Uses 72 HW/t."
+				"§bFour Domain Consensus Core§r: Circuit Assembly Line · IRV Power"
+				"Uses 160 HW/t."
+				"§bTendon Balance Actuator§r: Precision Assembler · IRV Power"
+				"Uses 88 HW/t."
+				""
+				"§8Needs quests of other chapters: Circuits · IRV (IRV)"
+			]
+			icon: "hk3gtl:segmented_repair_coolant_jacket"
+			id: "4B5093F6E877F42E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7D10A8B7A245C5"
+					item: "hk3gtl:multiaxial_worldweave_backplane"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D66C61BB2C6B3"
+					item: "hk3gtl:four_domain_consensus_core"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D606BD7E991F8"
+					item: "hk3gtl:tendon_balance_actuator"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DCC5EA331C4DE"
+					item: "hk3gtl:segmented_repair_coolant_jacket"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5FE8336857F40E"
+					item: "hk3gtl:multiaxial_worldweave_backplane"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B51E80F49B00BE6"
+					item: "hk3gtl:four_domain_consensus_core"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5E1B8BCC3C8B31"
+					item: "hk3gtl:tendon_balance_actuator"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B52359BF7319629"
+					item: "hk3gtl:segmented_repair_coolant_jacket"
+					type: "item"
+				}
+			]
+			title: "Circuit components · IWV"
+			x: 32.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5093F6E877F42E"
+			]
+			description: [
+				"§bImaginary Reconstruction Mainframe§r: Suprachronal Assembly Line · IRV Power"
+				"Uses 368 HW/t."
+				"§bCausal Reconstruction Supercomputer§r: Circuit Assembly Line · IRV Power"
+				"Uses 272 HW/t."
+				"§bWorld Weaving Processor Assembly§r: Circuit Assembly Line · IRV Power"
+				"Uses 208 HW/t."
+				"§bTerminal Computation Processor§r: Circuit Assembly Line · IRV Power"
+				"Uses 176 HW/t."
+			]
+			icon: "hk3gtl:terminal_computation_processor"
+			id: "4B57E56EA35B69F4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D8E04FA6D0880"
+					item: "hk3gtl:iwv_processor_mainframe"
+					type: "item"
+				}
+				{
+					id: "5A7DDF172E81ECE0"
+					item: "hk3gtl:causal_reconstruction_computer"
+					type: "item"
+				}
+				{
+					id: "5A7D1280401A4BE1"
+					item: "hk3gtl:world_weaving_assembly"
+					type: "item"
+				}
+				{
+					id: "5A7D3E524FC387E0"
+					item: "hk3gtl:terminal_computation_processor"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "From the first processor to the mainframe"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5D275B89773F18"
+					item: "hk3gtl:iwv_processor_mainframe"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5108D0D486299E"
+					item: "hk3gtl:causal_reconstruction_computer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5053ABB2260F09"
+					item: "hk3gtl:world_weaving_assembly"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B594D78255F52AA"
+					item: "hk3gtl:terminal_computation_processor"
+					type: "item"
+				}
+			]
+			title: "Circuits · IWV"
+			x: 34.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5EEF4595E0877B"
+				"4B57E56EA35B69F4"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (IWV)§r: Assembler · IRV Power"
+				"Used for: Robot Arm (IWV), Electric Pump (IWV), Conveyor Module (IWV), Electric Piston (IWV), Wonder Component Prefabrication Factory and 3 more."
+				"§bElectric Piston (IWV)§r: Assembler · IRV Power"
+				"Used for: Robot Arm (IWV), Wonder Component Prefabrication Factory, Civilization Wonder Material Synthesis Center, World Maintenance Trial Platform, Electric Piston (WFV)."
+				"§bElectric Pump (IWV)§r: Assembler · IRV Power"
+				"Used for: Structural Load Transfer Node, Wonder Component Prefabrication Factory, Civilization Wonder Material Synthesis Center, World Maintenance Trial Platform, Electric Pump (WFV)."
+				"§bConveyor Module (IWV)§r: Assembler · IRV Power"
+				"Used for: Conveyor Module (WFV)."
+				"§bRobot Arm (IWV)§r: Assembler · IRV Power"
+				"Used for: Wonder Component Prefabrication Factory, Civilization Wonder Material Synthesis Center, World Maintenance Trial Platform, Robot Arm (WFV)."
+				""
+				"§8Needs quests of other chapters: The five parts · IRV (IRV)"
+			]
+			icon: "hk3gtl:robot_arm_iwv"
+			id: "4B5944B034A510E0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DA9071EA652FF"
+					item: "hk3gtl:electric_motor_iwv"
+					type: "item"
+				}
+				{
+					id: "5A7DD65B2D9C4765"
+					item: "hk3gtl:electric_piston_iwv"
+					type: "item"
+				}
+				{
+					id: "5A7DAA861AC9C5F4"
+					item: "hk3gtl:electric_pump_iwv"
+					type: "item"
+				}
+				{
+					id: "5A7DDEA82119A04F"
+					item: "hk3gtl:conveyor_module_iwv"
+					type: "item"
+				}
+				{
+					id: "5A7DFF920D25D423"
+					item: "hk3gtl:robot_arm_iwv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5F1B8CDC2BC233"
+					item: "hk3gtl:electric_motor_iwv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5070234B9DD2DE"
+					item: "hk3gtl:electric_piston_iwv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5A3D9AC4ED9545"
+					item: "hk3gtl:electric_pump_iwv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B560604A0FA4A39"
+					item: "hk3gtl:conveyor_module_iwv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5CF6C0ACEE9C37"
+					item: "hk3gtl:robot_arm_iwv"
+					type: "item"
+				}
+			]
+			title: "The five parts · IWV"
+			x: 37.40d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B536F4EABD4A6C1"
+				"4B57E56EA35B69F4"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (IWV)§r: Assembler · IRV Power"
+				"Used for: Structural Load Transfer Node, Field Generator (IWV), Wonder Component Prefabrication Factory, Civilization Wonder Material Synthesis Center, World Maintenance Trial Platform and 1 more."
+				"§bEmitter (IWV)§r: Assembler · IRV Power"
+				"Used for: Field Generator (IWV), Wonder Component Prefabrication Factory, Civilization Wonder Material Synthesis Center, World Maintenance Trial Platform, Emitter (WFV)."
+				"§bField Generator (IWV)§r: Assembler · IRV Power"
+				"Used for: Structural Load Transfer Node, Wonder Component Prefabrication Factory, Civilization Wonder Material Synthesis Center, World Maintenance Trial Platform, Field Generator (WFV)."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · IRV (IRV)"
+			]
+			icon: "hk3gtl:field_generator_iwv"
+			id: "4B58094B09D418D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DF8613F69610B"
+					item: "hk3gtl:sensor_iwv"
+					type: "item"
+				}
+				{
+					id: "5A7DCC85B857D78D"
+					item: "hk3gtl:emitter_iwv"
+					type: "item"
+				}
+				{
+					id: "5A7D3122FBC8F702"
+					item: "hk3gtl:field_generator_iwv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5BEEC97ECA2455"
+					item: "hk3gtl:sensor_iwv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B59BA7F63B3A85F"
+					item: "hk3gtl:emitter_iwv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5389A00F94294E"
+					item: "hk3gtl:field_generator_iwv"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · IWV"
+			x: 37.40d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5C62FF4A7DBDB8"
+				"4B5858E0D29AF645"
+			]
+			description: [
+				"§bMultiaxial Cocure Infusion Resin§r: Soulium Precursor Preparation Vessel · IRV Power"
+				"Uses 64 HW/t."
+				"§bStitched Multiaxial Z Binder§r: Soulium Precision Processing Center · IRV Power"
+				"Uses 64 HW/t."
+				""
+				"§8Needs quests of other chapters: Unstable Simulated World Bubble (research) (ICV), Imaginary Reconstructed Alloy · all shapes (IRV)"
+			]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B512AFF5875857B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "What its first steps use up"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5C54BD3666C44F"
+					item: "hk3gtl:stitched_multiaxial_z_binder"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:nano_ceramic"
+					id: "4B5325F19E5677D8"
+					tags: ["hk3gtl_quest_iwv_n02"]
+					title: "Complete one batch: Multiaxial Cocure Infusion Resin"
+					type: "custom"
+				}
+			]
+			title: "Before the new material · IWV"
+			x: 20.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B512AFF5875857B"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bWorldweave Multiaxial Composite Process Intermediate 1§r: Honkai-Resistant Coating Array · IRV Power"
+				"Also gives: Spent Honkai Interface Carrier. Uses 384 HW/t."
+				"§bWorldweave Multiaxial Composite Process Intermediate 2§r: Soulium Precision Processing Center · IRV Power"
+				"Uses 384 HW/t."
+				"§bWorldweave Multiaxial Composite Process Intermediate 3§r: Soulium Polymerization Die Caster · IRV Power"
+				"Uses 384 HW/t."
+				"§bWorldweave Multiaxial Composite Process Intermediate 4§r: Honkai-Resistant Coating Array · IRV Power"
+				"Uses 384 HW/t."
+				"§bWorldweave Multiaxial Composite Process Intermediate 5§r: Soulium Polymerization Die Caster · IRV Power"
+				"Uses 512 HW/t."
+				"§bWorldweave Multiaxial Composite Billet§r: Soulium Precision Processing Center · IRV Power"
+				"Also gives: Hot Honkai Coolant, Spent Honkai Interface Carrier. Uses 384 HW/t."
+			]
+			icon: "hk3gtl:worldweave_multiaxial_composite_billet"
+			id: "4B5E237BE9D5295C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7D3BEF28535963"
+					item: "hk3gtl:worldweave_multiaxial_composite_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B569B1240FC24BC"
+					item: "hk3gtl:worldweave_multiaxial_composite_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B56BD71C915656C"
+					item: "hk3gtl:worldweave_multiaxial_composite_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5437354AFEF847"
+					item: "hk3gtl:worldweave_multiaxial_composite_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5AE8FA9B665C85"
+					item: "hk3gtl:worldweave_multiaxial_composite_stage_4"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5F7AF16C8BDE5C"
+					item: "hk3gtl:worldweave_multiaxial_composite_stage_5"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5FB6C6BD9E2DAD"
+					item: "hk3gtl:worldweave_multiaxial_composite_billet"
+					type: "item"
+				}
+			]
+			title: "Worldweave Multiaxial Composite Billet"
+			x: 22.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5E237BE9D5295C"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bWorldweave Multiaxial Composite: Plate, Rod, Frame Component, Ring, Foil, Composite Fine Wire§r: Soulium Precision Processing Center · IRV Power"
+				"Stays in the machine: Soulium Microstructure Template. Uses 320 HW/t."
+			]
+			icon: "hk3gtl:worldweave_multiaxial_composite_fine_wire"
+			id: "4B583341EE7E3E10"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B585E6AD0F6975B"
+					item: "hk3gtl:worldweave_multiaxial_composite_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5DA34B10A35BE5"
+					item: "hk3gtl:worldweave_multiaxial_composite_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B527B0F70FCEF66"
+					item: "hk3gtl:worldweave_multiaxial_composite_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5350D48852D728"
+					item: "hk3gtl:worldweave_multiaxial_composite_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5FAE9BE50B8BB0"
+					item: "hk3gtl:worldweave_multiaxial_composite_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5300E5071CE5AC"
+					item: "hk3gtl:worldweave_multiaxial_composite_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Worldweave Multiaxial Composite · all shapes"
+			x: 25.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5047CFCF54095D"
+				"4B583341EE7E3E10"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · IRV Power"
+				"Also gives: Hot Honkai Coolant. Uses 640 HW/t."
+				"Each one is built around 1 casing of the voltage before."
+				"§6Automate it:§r one of each HK3 machine takes about 9,400,000 of them in all. Each WFV Machine Casing also takes 1."
+				""
+				"§8Needs quests of other chapters: IRV Machine Casing (IRV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_iwv"
+			id: "4B50F2B1C6384AFB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "54532B44036B43BE"
+					item: "hk3gtl:voltage_machine_casing_iwv"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Assemble the four Worldweave layers into the casing"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B594CD6B6688030"
+					item: "hk3gtl:voltage_machine_casing_iwv"
+					type: "item"
+				}
+			]
+			title: "IWV Machine Casing"
+			x: 27.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B50F2B1C6384AFB"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 IWV Machine Casing gives back 1 IRV Machine Casing, 16 plates, 2 frame components, 16 rings and 28 Worldweave Multiaxial Composite Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 64 scrap become 384 Recovered Fraction and 128 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Precision Processing Center, 64 Recovered Fraction and fresh material make 4 of each Worldweave Multiaxial Composite Process Intermediate from 1 to 4. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Fluid Solidifier turns 128 tailings into 16 Ashes."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:worldweave_multiaxial_composite_classified_scrap"
+			id: "4B5F389F4A583D51"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "32622157452ED2DD"
+					item: "hk3gtl:worldweave_multiaxial_composite_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "IWV Recycling"
+			x: 0.00d
+			y: 6.40d
+		}
+		{
+			dependencies: [
+				"4B5EEF4595E0877B"
+				"4B536F4EABD4A6C1"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · IRV Power"
+				"Used for: Fourth-Order Honkai Energy Collection Tower, Imaginary Energy Rectification Hub, Civilization Energy Dispatch Hub, Depleted Gas Filter and 1 more."
+				""
+				"§8Needs quests of other chapters: The five parts · IRV (IRV), Sensor, Emitter, Field Generator · IRV (IRV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:rectifier_switching_stack"
+			id: "4B56FADB5DACAA9F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Leave an independent cutoff channel for reverse energy flow"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5CB4DE99C27086"
+					item: "hk3gtl:rectifier_switching_stack"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_iwv_f01"]
+					type: "item"
+				}
+			]
+			title: "Rectifier Switching Stack"
+			x: 2.20d
+			y: 6.40d
+		}
+		{
+			dependencies: [
+				"4B57F2B27363DE28"
+				"4B5EEF4595E0877B"
+				"4B536F4EABD4A6C1"
+				"4B5047CFCF54095D"
+				"4B56FADB5DACAA9F"
+				"4B50F2B1C6384AFB"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 1 · IRV Power"
+				"It turns Gaseous Honkai Energy or Honkai Crystals into HW."
+				"The structure needs 3,541,002 IWV Machine Casings."
+				""
+				"§8Needs quests of other chapters: The five parts · IRV (IRV), Sensor, Emitter, Field Generator · IRV (IRV), IRV Machine Casing (IRV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:i38_imaginary_energy_rectification_hub"
+			id: "4B5E623A97B45459"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Connect rectification, reverse blocking, and waste-heat exhaust"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B56F32BDD7728AC"
+					item: "hk3gtl:i38_imaginary_energy_rectification_hub"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_iwv_k38"]
+					type: "item"
+				}
+			]
+			title: "Imaginary Energy Rectification Hub"
+			x: 4.40d
+			y: 6.40d
+		}
+		{
+			dependencies: [
+				"4B5E3DA7F13B68CF"
+				"4B56FADB5DACAA9F"
+				"4B50F2B1C6384AFB"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 2 · IRV Power"
+				"Keep it formed and chunk-loaded: the multiblocks of your team then use half as much EU. Two hubs do not add up."
+				"The structure needs 5,889,692 IWV Machine Casings."
+			]
+			icon: "hk3gtl:i41_civilization_energy_dispatch_hub"
+			id: "4B5CDCC7C5310141"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Actual EU consumption of the same team's multiblocks is automatically halved"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5D7A68C08A5FA0"
+					item: "hk3gtl:i41_civilization_energy_dispatch_hub"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_iwv_k41"]
+					type: "item"
+				}
+			]
+			title: "Civilization Energy Dispatch Hub"
+			x: 10.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B57F2B27363DE28"
+				"4B5EEF4595E0877B"
+				"4B536F4EABD4A6C1"
+				"4B5814457AA6BFBC"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · IRV Power"
+				"It is made from the Gaseous Honkai Detector."
+				"The Fourth-Order Honkai Energy Collection Tower needs it."
+				""
+				"§8Needs quests of other chapters: The five parts · IRV (IRV), Sensor, Emitter, Field Generator · IRV (IRV), Gaseous Honkai Detector (QCV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:energy_honkai_detector"
+			id: "4B537F2A387BAC7A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Retain the sampling and differential parts from the first three tiers"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5E4E5DC2F61A97"
+					item: "hk3gtl:energy_honkai_detector"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_iwv_d01"]
+					type: "item"
+				}
+			]
+			title: "Energy Honkai Detector"
+			x: 6.60d
+			y: 6.40d
+		}
+		{
+			dependencies: [
+				"4B57F2B27363DE28"
+				"4B5EEF4595E0877B"
+				"4B536F4EABD4A6C1"
+				"4B5047CFCF54095D"
+				"4B56FADB5DACAA9F"
+				"4B537F2A387BAC7A"
+				"4B50F2B1C6384AFB"
+			]
+			description: [
+				"Made in: Assembler · IRV Power"
+				"It collects Honkai Energy as pure energy. Keep your other towers running."
+				"The structure needs 4,257 IWV, 2,104 QCV, 670 QSV and 465 HBV Machine Casings."
+				""
+				"§8Needs quests of other chapters: The five parts · IRV (IRV), Sensor, Emitter, Field Generator · IRV (IRV), IRV Machine Casing (IRV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:i01_4_honkai_collection_tower"
+			id: "4B53803FCB6ED34E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Build a dedicated tower for energy-state harvesting"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5CD248A39066AA"
+					item: "hk3gtl:i01_4_honkai_collection_tower"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_iwv_d02"]
+					type: "item"
+				}
+			]
+			title: "Fourth-Order Honkai Energy Collection Tower"
+			x: 8.80d
+			y: 6.40d
+		}
+		{
+			dependencies: [
+				"4B56104221CAD9C4"
+				"4B5E623A97B45459"
+			]
+			description: [
+				"Process Gaseous Honkai Energy with a Process Gas Filter in the Imaginary Energy Rectification Hub (Programmed Circuit 2). The Rectifier Switching Stack is not consumed. Collect the Depleted Gas Filter, the Hot Soulium Exhaust and the Hot Honkai Coolant."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:depleted_gas_filter"
+			id: "4B59E838F2B595FA"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Fit filter cartridges and cooling outlets for gaseous media"
+			tasks: [
+				{
+					icon: "hk3gtl:depleted_gas_filter"
+					id: "4B5178F9EDE2DCB7"
+					tags: ["hk3gtl_quest_existing_energy_rectification_gas" "hk3_batch_industrial_energy_rectification_gas"]
+					title: "Complete one batch: Gaseous Honkai Energy Rectification"
+					type: "custom"
+				}
+			]
+			title: "Gaseous Honkai Energy Rectification"
+			x: 11.00d
+			y: 6.40d
+		}
+		{
+			dependencies: [
+				"4B56104221CAD9C4"
+				"4B5E623A97B45459"
+			]
+			description: [
+				"Process Honkai Crystals with a Separation Filter in the Imaginary Energy Rectification Hub (Programmed Circuit 1), with Honkai Coolant. Collect the Inactive Fuel Residue, the Separation Residue and the Hot Honkai Coolant."
+			]
+			icon: "hk3gtl:inactive_fuel_residue"
+			id: "4B555AA9979ADAFC"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Process the solid core and separate the residue"
+			tasks: [
+				{
+					icon: "hk3gtl:inactive_fuel_residue"
+					id: "4B59E3456F20CC7B"
+					tags: ["hk3gtl_quest_existing_energy_rectification_core" "hk3_batch_industrial_energy_rectification_core"]
+					title: "Complete one batch: Compressed Core Rectification"
+					type: "custom"
+				}
+			]
+			title: "Compressed Core Rectification"
+			x: 5.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B555AA9979ADAFC"
+			]
+			description: [
+				"Put in: 1 Soulium Data Substrate and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First run one batch in the Imaginary Energy Rectification Hub. Then one HK3 multiblock bound to you must use EU and HW at the same time."
+				"It unlocks the Civilization Energy Dispatch Hub."
+				"Research cost: 4680 research points, or IRV Circuit × 8, Neutronium Plate × 112 (a higher-tier institute can ask for more materials)."
+				"Research power: 8,444,249,301,319,680 EU/t (IRV), from your wireless grid. Institute: tier 4 or higher."
+			]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B5E3DA7F13B68CF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-CED · Legacy Technology Reverse Engineering Laboratory · Programmed Circuit 4 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:conducting_composite"
+					id: "4B5D02BE6DEF6E9C"
+					tags: ["hk3gtl_quest_rn_ced"]
+					title: "Complete Civilization Energy Dispatch"
+					type: "custom"
+				}
+			]
+			title: "Civilization Energy Dispatch"
+			x: 7.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5B07B90B75E8EC"
+			]
+			description: [
+				"Put in: 1 Soulium Data Substrate and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First, while the Civilization Energy Dispatch Hub is active, let two different HK3 multiblocks of your team finish one recipe each."
+				"It unlocks no machine, but the final review of HK3 asks for every research."
+				"Research cost: 5380 Research Points, or IWV Circuit × 8 and Neutronium Plate × 120 (a higher-tier institute can ask for more materials)."
+				"Research power: 33,776,997,205,278,720 EU/t (IWV), from your wireless grid. Institute: tier 4 or higher."
+			]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B5A778130252AF5"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-ELC · Legacy Technology Reverse Engineering Laboratory · Programmed Circuit 5 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:conducting_composite"
+					id: "4B5544C1C8919E9B"
+					tags: ["hk3gtl_quest_rn_elc"]
+					title: "Complete Energy Load Coordination"
+					type: "custom"
+				}
+			]
+			title: "Energy Load Coordination"
+			x: 15.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5F5CC41DB9BC86"
+			]
+			description: [
+				"Put in: 1 Soulium Data Substrate and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Energy Honkai Detector and the Fourth-Order Honkai Energy Collection Tower."
+				"Research cost: 4680 research points, or IRV Circuit × 8, Neutronium Plate × 112 (a higher-tier institute can ask for more materials)."
+				"Research power: 8,444,249,301,319,680 EU/t (IRV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Imaginary Anchoring Conditions (IRV)"
+			]
+			icon: "hk3gtl:energy_honkai_detector"
+			id: "4B57F2B27363DE28"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-ESC · Imitation Divine Key Assembly Center · Programmed Circuit 1 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:energy_honkai_detector"
+					id: "4B5E715948D9EC09"
+					tags: ["hk3gtl_quest_rn_esc"]
+					title: "Complete Energy-State Honkai Energy Harvesting"
+					type: "custom"
+				}
+			]
+			title: "Energy-State Honkai Energy Harvesting"
+			x: 0.00d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B57F2B27363DE28"
+				"4B53803FCB6ED34E"
+			]
+			description: [
+				"Put in: 1 Soulium Data Substrate and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First run one batch in the Fourth-Order Honkai Energy Collection Tower."
+				"It unlocks the two recipes of the Imaginary Energy Rectification Hub."
+				"Research cost: 4680 research points, or IRV Circuit × 8, Neutronium Plate × 112 (a higher-tier institute can ask for more materials)."
+				"Research power: 8,444,249,301,319,680 EU/t (IRV), from your wireless grid. Institute: tier 4 or higher."
+			]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B56104221CAD9C4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-HER · Imitation Divine Key Assembly Center · Programmed Circuit 2 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:conducting_composite"
+					id: "4B58EFE839586552"
+					tags: ["hk3gtl_quest_rn_her"]
+					title: "Complete Imaginary Energy Rectification"
+					type: "custom"
+				}
+			]
+			title: "Imaginary Energy Rectification"
+			x: 2.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5CDCC7C5310141"
+				"4B585FD4ED211C2C"
+			]
+			description: [
+				"Put in: 1 Soulium Anchor Component and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"You need two things first:"
+				"§b1.§r Put an Imitation Oath Of Judah in the Honkai Reality Stabilization Anchor and let it run with QSV power. The Oath is not used up."
+				"§b2.§r While the Civilization Energy Dispatch Hub is active, let one HK3 multiblock of your team finish a recipe."
+				"It unlocks the World Maintenance Trial Platform."
+				"Research cost: 5380 Research Points, or IWV Circuit × 8 and Neutronium Plate × 120 (a higher-tier institute can ask for more materials)."
+				"Research power: 33,776,997,205,278,720 EU/t (IWV), from your wireless grid. Institute: tier 4 or higher."
+				""
+				"§8Needs quests of other chapters: Imitation Oath Of Judah (IRV)"
+			]
+			icon: "hk3gtl:world_maintenance_specimen"
+			id: "4B5B07B90B75E8EC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-WME · Imitation Divine Key Assembly Center · Programmed Circuit 4 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:world_maintenance_specimen"
+					id: "4B5C445C5C1DA4CB"
+					tags: ["hk3gtl_quest_rn_wme"]
+					title: "Complete the World Maintenance Experiment"
+					type: "custom"
+				}
+			]
+			title: "World Maintenance Experiment"
+			x: 13.00d
+			y: 0.00d
+		}
+	]
+	subtitle: ["Voltage 12 of 16 after MAX"]
+	title: "IWV · World-Weaving Voltage"
+}

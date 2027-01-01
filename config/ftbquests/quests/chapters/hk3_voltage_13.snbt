@@ -1,0 +1,1287 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_13"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_wfv"
+	id: "4B5878BF7B7C20E6"
+	images: [
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 27.85d
+			x: 10.40d
+			y: -0.20d
+		}
+		{
+			height: 1.61d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 10.40d
+			y: -3.60d
+		}
+		{
+			height: 6.32d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.59d
+			x: 27.80d
+			y: 0.30d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 27.80d
+			y: -3.20d
+		}
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 18.72d
+			x: 41.30d
+			y: 0.00d
+		}
+		{
+			height: 1.61d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 41.30d
+			y: -3.40d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 13.81d
+			x: 4.40d
+			y: 6.80d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 4.40d
+			y: 4.60d
+		}
+	]
+	order_index: 13
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4B58A95952974374"
+			]
+			description: [
+				"Put the World Model Carrier and the Structural Load Transfer Node in the World Maintenance Trial Platform: they are not consumed. Feed in Soulium Anchor Components, Controlled Nano Swarms, Soulium Plates and World Stabilization Medium."
+				"When the sample is produced, your team also receives the \"World Maintenance\" record."
+				"After this batch you can hold the second review: type /hk3review to see what is missing, then /hk3review second. The end of HK3 needs it."
+			]
+			icon: "hk3gtl:world_maintenance_specimen"
+			id: "4B5A173AE878AE95"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Each batch produces 4 engineering samples"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B54C2D13D82DA40"
+					item: "hk3gtl:world_maintenance_specimen"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_world_maintenance"]
+					type: "item"
+				}
+			]
+			title: "World Maintenance Prototype Operation"
+			x: 5.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5750C272E75E18"
+				"4B5FC4B53A78C492"
+				"4B5266CE4AF9372D"
+				"4B563C2684E9ADDF"
+			]
+			description: [
+				"Feed the four composites (conduction, confinement, reconstruction, and cognition) along with IRV Casings into the Wonder Component Prefabrication Factory (Programmed Circuit 1). This batch is also needed for the research Civilization Engineering Acceptance Methodology."
+			]
+			icon: "hk3gtl:wonder_prefabricated_component"
+			id: "4B52CD74565E718E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Assemble the four composites into universal prefabricated components"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B596DD146B3BBAB"
+					item: "hk3gtl:wonder_prefabricated_component"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_prefabrication"]
+					type: "item"
+				}
+			]
+			title: "Civilization Wonder Prefabricated Component"
+			x: 18.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5BD6FAD33255FB"
+				"4B5D34D3CE84E89A"
+			]
+			description: [
+				"In the Civilization Wonder Material Synthesis Center (Programmed Circuit 2), process Soulium Data Substrates, a World Maintenance Specimen and an IRV Machine Casing. The Polarized Electromagnetic Material and the Structural Load Transfer Node are not consumed."
+				""
+				"§8Needs quests of other chapters: Electromagnetic response working conditions (QAV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:conducting_composite"
+			id: "4B5750C272E75E18"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "The composite that carries energy"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B57DAE19ED3A9DD"
+					item: "hk3gtl:conducting_composite"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_composite_conducting"]
+					type: "item"
+				}
+			]
+			title: "Conducting Composite"
+			x: 0.00d
+			y: 6.80d
+		}
+		{
+			dependencies: [
+				"4B5D34D3CE84E89A"
+			]
+			description: [
+				"In the Civilization Wonder Material Synthesis Center (Programmed Circuit 3), process Soulium Data Substrates, a World Maintenance Specimen and an IRV Machine Casing. The Imitation Binding Core and the Structural Load Transfer Node are not consumed."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:confining_composite"
+			id: "4B5FC4B53A78C492"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Establish a dedicated composite branch for constraint applications"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B525D9D4BC63CF4"
+					item: "hk3gtl:confining_composite"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_composite_confining"]
+					type: "item"
+				}
+			]
+			title: "Confining Composite"
+			x: 2.20d
+			y: 6.80d
+		}
+		{
+			dependencies: [
+				"4B5DA6E64F338B10"
+				"4B5D34D3CE84E89A"
+			]
+			description: [
+				"In the Civilization Wonder Material Synthesis Center (Programmed Circuit 4), process Soulium Data Substrates, a World Maintenance Specimen and an IRV Machine Casing. The Imitation Reason Core and the Structural Load Transfer Node are not consumed."
+				""
+				"§8Needs quests of other chapters: Imitation Reason Core (IRV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:reconstructing_composite"
+			id: "4B5266CE4AF9372D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Prepare specialized composite for reconstruction applications"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B51AE64AB9066F1"
+					item: "hk3gtl:reconstructing_composite"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_composite_reconstructing"]
+					type: "item"
+				}
+			]
+			title: "Reconstructing Composite"
+			x: 4.40d
+			y: 6.80d
+		}
+		{
+			dependencies: [
+				"4B5B5795A0A0443D"
+				"4B5D34D3CE84E89A"
+			]
+			description: [
+				"In the Civilization Wonder Material Synthesis Center (Programmed Circuit 1), process Soulium Data Substrates, a World Maintenance Specimen and an IRV Machine Casing. The Imitation Corruption Core and the Structural Load Transfer Node are not consumed."
+				""
+				"§8Needs quests of other chapters: Imitation Corruption Core (ICV)"
+			]
+			icon: "hk3gtl:cognitive_composite"
+			id: "4B5C61FAC45F68A8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Prepare an independent material for cognitive engineering"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B57CDAAA5272BB3"
+					item: "hk3gtl:cognitive_composite"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_composite_cognitive"]
+					type: "item"
+				}
+			]
+			title: "Cognitive Composite"
+			x: 13.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5750C272E75E18"
+			]
+			description: [
+				"Process Conducting Composite, Soulium Data Substrates and Fine Niobium Titanium Wire in the Civilization Energy Dispatch Hub. The Imitation Thunder Core and the Rectifier Switching Stack are not consumed."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:polarized_electromagnetic_material"
+			id: "4B54648CE5DE4B8D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Process the energy-conducting composite into polarized electromagnetic material"
+			tasks: [
+				{
+					icon: "hk3gtl:polarized_electromagnetic_material"
+					id: "4B5AD609E3354A91"
+					tags: ["hk3gtl_quest_existing_dispatch_conductor" "hk3_batch_industrial_dispatch_conductor"]
+					title: "Complete one batch: Energy Dispatch Conductor Preparation"
+					type: "custom"
+				}
+			]
+			title: "Energy Dispatch Conductor Preparation"
+			x: 6.60d
+			y: 6.80d
+		}
+		{
+			dependencies: [
+				"4B50F2B1C6384AFB"
+			]
+			description: [
+				"For the initial build, set Programmed Circuit 16 in the Soulium Precision Processing Center and convert IWV casings into the platform's starting shell."
+				"After the platform produces World Maintenance Specimens, research Civilization Wonder Materials and switch to the gradient-fiber mass-production recipe."
+			]
+			icon: "hk3gtl:voltage_machine_casing_iwv"
+			id: "4B50F00E0E9881D7"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Build the World Maintenance Trial Platform first"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5B59F15FF2C8B2"
+					item: "hk3gtl:voltage_machine_casing_iwv"
+					type: "item"
+				}
+			]
+			title: "From IWV to WFV"
+			x: 0.00d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B583DDDF7D38C97"
+			]
+			description: [
+				"§bCivilization Endurance Dielectric Film§r: Honkai-Resistant Coating Array · IWV Power"
+				"Uses 16 HW/t."
+				"§bCivilization Endurance Oriented Interconnect Mesh§r: Soulium Precision Processing Center · IWV Power"
+				"Uses 24 HW/t."
+				"§bCivilization Endurance Circuit Substrate§r: Assembler · IWV Power"
+				"Uses 32 HW/t."
+				"§bCivilization Endurance Printed Circuit Board§r: Chemical Bath · IWV Power"
+				"Also gives: Spent Honkai Etchant. Uses 8 HW/t."
+			]
+			icon: "hk3gtl:civilization_endurance_printed_circuit_board"
+			id: "4B510BEB9E372C04"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5A7DEDFF8F1F1751"
+					item: "hk3gtl:civilization_endurance_printed_circuit_board"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "From the film to the finished board"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B505B0B3E8BBFE6"
+					item: "hk3gtl:civilization_endurance_dielectric_film"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B539878BF28078F"
+					item: "hk3gtl:civilization_endurance_interconnect_mesh"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5D63B6054F2176"
+					item: "hk3gtl:civilization_endurance_circuit_substrate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B58A694CDAA04D9"
+					item: "hk3gtl:civilization_endurance_printed_circuit_board"
+					type: "item"
+				}
+			]
+			title: "Civilization Endurance · circuit board"
+			x: 34.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B585951EDE64C1B"
+			]
+			description: [
+				"§bCivilization Endurance Epitaxial Wafer§r: Assembler · IWV Power"
+				"Uses 48 HW/t."
+				"§bCivilization Endurance Logic Wafer§r: Laser Engraver · IWV Power"
+				"Stays in the machine: Circuit Lithography Mask. Uses 16 HW/t."
+				"§bCivilization Endurance RAM Wafer§r: Forming Press · IWV Power"
+				"Stays in the machine: Circuit Lithography Mask. Uses 24 HW/t."
+				"§bCivilization Endurance: Logic Die, RAM Chip§r: Cutter · IWV Power"
+				"Also gives: Hot Honkai Coolant."
+				"§bCivilization Endurance CPU§r: Circuit Assembly Line · IWV Power"
+				"Uses 64 HW/t."
+			]
+			icon: "hk3gtl:civilization_endurance_cpu"
+			id: "4B5C12E8A340718A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5A7D0B29047F4BDB"
+					item: "hk3gtl:civilization_endurance_cpu"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Grow the wafer, cut it, then build the CPU"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B54F932645A182E"
+					item: "hk3gtl:civilization_endurance_epitaxial_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B518CE71B545CCE"
+					item: "hk3gtl:civilization_endurance_logic_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5AD0B0E3BB91C2"
+					item: "hk3gtl:civilization_endurance_logic_die"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5DC145F9AB38BE"
+					item: "hk3gtl:civilization_endurance_ram_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5D978E968DE50A"
+					item: "hk3gtl:civilization_endurance_ram_chip"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B5063E18201D401"
+					item: "hk3gtl:civilization_endurance_cpu"
+					type: "item"
+				}
+			]
+			title: "Civilization Endurance · chips and CPU"
+			x: 40.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B510BEB9E372C04"
+			]
+			description: [
+				"§bCivilization Endurance SMD: Capacitor, Diode, Resistor, Transistor, Inductor§r: Assembler · IWV Power"
+				"Uses 16 HW/t."
+				"§bCivilization Endurance SMD Functional Array§r: Circuit Assembly Line · IWV Power"
+				"Uses 24 HW/t."
+			]
+			icon: "hk3gtl:civilization_endurance_smd_array"
+			id: "4B585951EDE64C1B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5A7D02C989BABEBF"
+					item: "hk3gtl:civilization_endurance_smd_array"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "The small parts and the array that holds them"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B57A37851E6A97C"
+					item: "hk3gtl:civilization_endurance_smd_capacitor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B536A20FC93423B"
+					item: "hk3gtl:civilization_endurance_smd_diode"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5B410C33F95B92"
+					item: "hk3gtl:civilization_endurance_smd_resistor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5527BC1A2D7ADE"
+					item: "hk3gtl:civilization_endurance_smd_transistor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5B9C04E343C4D9"
+					item: "hk3gtl:civilization_endurance_smd_inductor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5E24608F2CBE26"
+					item: "hk3gtl:civilization_endurance_smd_array"
+					type: "item"
+				}
+			]
+			title: "Civilization Endurance · SMD parts"
+			x: 37.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5C12E8A340718A"
+			]
+			description: [
+				"§bStaged Leak Isolation Valve§r: Precision Assembler · IWV Power"
+				"Also gives: Hot Honkai Coolant. Uses 80 HW/t."
+				"§bWorld Topology Routing Tile§r: Soulium Precision Processing Center · IWV Power"
+				"Also gives: Hot Honkai Coolant. Stays in the machine: Circuit Lithography Mask. Uses 96 HW/t."
+				"§bCivilization State Checkpoint Core§r: Circuit Assembly Line · IWV Power"
+				"Uses 176 HW/t."
+				"§bGradient Path Formation Head§r: Precision Assembler · IWV Power"
+				"Uses 96 HW/t."
+			]
+			icon: "hk3gtl:staged_leak_isolation_valve"
+			id: "4B5E6B8B68D9B5DA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7DBD49588C8D46"
+					item: "hk3gtl:world_topology_routing_tile"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D7990CBEDBCEB"
+					item: "hk3gtl:civilization_state_checkpoint_core"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D983D58C90862"
+					item: "hk3gtl:gradient_path_formation_head"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DCE697AE83EC5"
+					item: "hk3gtl:staged_leak_isolation_valve"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B52834405226331"
+					item: "hk3gtl:world_topology_routing_tile"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B5E66CF703FED22"
+					item: "hk3gtl:civilization_state_checkpoint_core"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5CA52FD8C3FD3D"
+					item: "hk3gtl:gradient_path_formation_head"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B571B0B2731038A"
+					item: "hk3gtl:staged_leak_isolation_valve"
+					type: "item"
+				}
+			]
+			title: "Circuit components · WFV"
+			x: 42.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5E6B8B68D9B5DA"
+			]
+			description: [
+				"§bCausal Reconstruction Processor Mainframe§r: Suprachronal Assembly Line · IWV Power"
+				"Used for: W01 · Civilization Cooperation Archive, W06 · Cryogenic Condensation, Civilization Engineering Acceptance Center, Ultimate Honkai Reactor, W02 · Autonomous Fabrication and 3 more."
+				"§bWorld Weaving Supercomputer§r: Circuit Assembly Line · IWV Power"
+				"Used for: World Weaving Mainframe."
+				"§bTerminal Computation Processor Assembly§r: Circuit Assembly Line · IWV Power"
+				"Used for: Terminal Computation Supercomputer."
+				"§bCivilization Endurance Processor§r: Circuit Assembly Line · IWV Power"
+				"Used for: Civilization Endurance Processor Assembly, Field Generator (WFV), Emitter (WFV), Sensor (WFV), Robot Arm (WFV) and 5 more."
+			]
+			icon: "hk3gtl:wfv_processor"
+			id: "4B51716ACB713DCE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DD031DF1405EC"
+					item: "hk3gtl:causal_reconstruction_processor_mainframe"
+					type: "item"
+				}
+				{
+					id: "5A7DA370739E0C3F"
+					item: "hk3gtl:world_weaving_computer"
+					type: "item"
+				}
+				{
+					id: "5A7D853532CD8379"
+					item: "hk3gtl:terminal_computation_assembly"
+					type: "item"
+				}
+				{
+					id: "5A7D310E44D56D43"
+					item: "hk3gtl:wfv_processor"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "From the first processor to the mainframe"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5AEFA1DD154BD0"
+					item: "hk3gtl:causal_reconstruction_processor_mainframe"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5ACD2C4E8EE8DB"
+					item: "hk3gtl:world_weaving_computer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5EB8CEC9BCE706"
+					item: "hk3gtl:terminal_computation_assembly"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B557715F5575871"
+					item: "hk3gtl:wfv_processor"
+					type: "item"
+				}
+			]
+			title: "Circuits · WFV"
+			x: 45.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B51716ACB713DCE"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (WFV)§r: Assembler · IWV Power"
+				"Used for: Electric Motor (WSV), W01 · Civilization Cooperation Archive, W06 · Cryogenic Condensation, Civilization Engineering Acceptance Center, Ultimate Honkai Reactor and 10 more."
+				"§bElectric Piston (WFV)§r: Assembler · IWV Power"
+				"Used for: Electric Piston (WSV), Civilization Engineering Acceptance Center, Ultimate Honkai Reactor, Robot Arm (WSV), Robot Arm (WFV)."
+				"§bElectric Pump (WFV)§r: Assembler · IWV Power"
+				"Used for: Electric Pump (WSV), W01 · Civilization Cooperation Archive, W06 · Cryogenic Condensation, Civilization Engineering Acceptance Center, Ultimate Honkai Reactor and 4 more."
+				"§bConveyor Module (WFV)§r: Assembler · IWV Power"
+				"Used for: Conveyor Module (WSV)."
+				"§bRobot Arm (WFV)§r: Assembler · IWV Power"
+				"Used for: Robot Arm (WSV), W01 · Civilization Cooperation Archive, W06 · Cryogenic Condensation, Civilization Engineering Acceptance Center, Ultimate Honkai Reactor and 3 more."
+			]
+			icon: "hk3gtl:robot_arm_wfv"
+			id: "4B5E853D08F25D97"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D771B9963A386"
+					item: "hk3gtl:electric_motor_wfv"
+					type: "item"
+				}
+				{
+					id: "5A7DF67E170AE9E7"
+					item: "hk3gtl:electric_piston_wfv"
+					type: "item"
+				}
+				{
+					id: "5A7D93A6FBBE8ACD"
+					item: "hk3gtl:electric_pump_wfv"
+					type: "item"
+				}
+				{
+					id: "5A7D6E8CCBD459DE"
+					item: "hk3gtl:conveyor_module_wfv"
+					type: "item"
+				}
+				{
+					id: "5A7DC2E0FFFC3EDA"
+					item: "hk3gtl:robot_arm_wfv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5208E39917BAEB"
+					item: "hk3gtl:electric_motor_wfv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B54A9CD0DA3B9B5"
+					item: "hk3gtl:electric_piston_wfv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5B10190AEF5AF7"
+					item: "hk3gtl:electric_pump_wfv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B54CAC5354C2DFC"
+					item: "hk3gtl:conveyor_module_wfv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B51753CC7E4C5B6"
+					item: "hk3gtl:robot_arm_wfv"
+					type: "item"
+				}
+			]
+			title: "The five parts · WFV"
+			x: 47.80d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B51716ACB713DCE"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (WFV)§r: Assembler · IWV Power"
+				"Used for: Sensor (WSV), W01 · Civilization Cooperation Archive, W06 · Cryogenic Condensation, Civilization Engineering Acceptance Center, Ultimate Honkai Reactor and 5 more."
+				"§bEmitter (WFV)§r: Assembler · IWV Power"
+				"Used for: Emitter (WSV), W01 · Civilization Cooperation Archive, W06 · Cryogenic Condensation, Civilization Engineering Acceptance Center, Ultimate Honkai Reactor and 4 more."
+				"§bField Generator (WFV)§r: Assembler · IWV Power"
+				"Used for: Field Generator (WSV), W01 · Civilization Cooperation Archive, W06 · Cryogenic Condensation, Civilization Engineering Acceptance Center, Ultimate Honkai Reactor and 4 more."
+			]
+			icon: "hk3gtl:field_generator_wfv"
+			id: "4B5189A9A37FFDAE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DCCA26A20F731"
+					item: "hk3gtl:sensor_wfv"
+					type: "item"
+				}
+				{
+					id: "5A7D95CB83F359DC"
+					item: "hk3gtl:emitter_wfv"
+					type: "item"
+				}
+				{
+					id: "5A7D05FCF85B682F"
+					item: "hk3gtl:field_generator_wfv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B51DBE455E6F34B"
+					item: "hk3gtl:sensor_wfv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5853ECFA749B45"
+					item: "hk3gtl:emitter_wfv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B50B6E50F6B3509"
+					item: "hk3gtl:field_generator_wfv"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · WFV"
+			x: 47.80d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5793B57FF95411"
+			]
+			description: [
+				"§bGradient Fiber Sizing Sleeve§r: Soulium Precision Processing Center · IWV Power"
+				"Uses 64 HW/t."
+				"§bGradient Fiber Sizing Bath§r: Soulium Precursor Preparation Vessel · IWV Power"
+				"Uses 64 HW/t."
+			]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B523CE7A995B4FF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "What its first steps use up"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B57770C2B1F35E1"
+					item: "hk3gtl:gradient_fiber_sizing_sleeve"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:nano_ceramic"
+					id: "4B575B3BA508589B"
+					tags: ["hk3gtl_quest_wfv_n02"]
+					title: "Complete one batch: Gradient Fiber Sizing Bath"
+					type: "custom"
+				}
+			]
+			title: "Before the new material · WFV"
+			x: 25.20d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B523CE7A995B4FF"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bWorldforming Gradient Fiber Process Intermediate 1§r: Soulium Precision Processing Center · IWV Power"
+				"Uses 448 HW/t."
+				"§bWorldforming Gradient Fiber Process Intermediate 2§r: Honkai-Resistant Coating Array · IWV Power"
+				"Uses 512 HW/t."
+				"§bWorldforming Gradient Fiber Process Intermediate 3§r: Soulium Polymerization Die Caster · IWV Power"
+				"Uses 512 HW/t."
+				"§bWorldforming Gradient Fiber Billet§r: Soulium Precision Processing Center · IWV Power"
+				"Also gives: Hot Honkai Coolant. Uses 384 HW/t."
+			]
+			icon: "hk3gtl:worldforming_gradient_fiber_billet"
+			id: "4B56476707608210"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7DBB3BB50CA7C0"
+					item: "hk3gtl:worldforming_gradient_fiber_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5F1108DD6F1001"
+					item: "hk3gtl:worldforming_gradient_fiber_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B56BC18682EA6EB"
+					item: "hk3gtl:worldforming_gradient_fiber_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B57EF3F8213F6F4"
+					item: "hk3gtl:worldforming_gradient_fiber_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5F0CE534B43EEC"
+					item: "hk3gtl:worldforming_gradient_fiber_billet"
+					type: "item"
+				}
+			]
+			title: "Worldforming Gradient Fiber Billet"
+			x: 27.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B56476707608210"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bWorldforming Gradient Fiber: Plate, Rod, Frame Component, Ring, Foil, Composite Fine Wire§r: Soulium Precision Processing Center · IWV Power"
+				"Stays in the machine: Soulium Microstructure Template. Uses 352 HW/t."
+			]
+			icon: "hk3gtl:worldforming_gradient_fiber_fine_wire"
+			id: "4B583DDDF7D38C97"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5AD4EFD637BC36"
+					item: "hk3gtl:worldforming_gradient_fiber_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B56B6528174A548"
+					item: "hk3gtl:worldforming_gradient_fiber_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B57E87B952ED07E"
+					item: "hk3gtl:worldforming_gradient_fiber_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5DE0500289FB59"
+					item: "hk3gtl:worldforming_gradient_fiber_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B50AC143557ECF0"
+					item: "hk3gtl:worldforming_gradient_fiber_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B53025B09A6C950"
+					item: "hk3gtl:worldforming_gradient_fiber_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Worldforming Gradient Fiber · all shapes"
+			x: 30.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5B07B90B75E8EC"
+				"4B50F2B1C6384AFB"
+			]
+			description: [
+				"First casings: after the World Maintenance Experiment, set Programmed Circuit 16 in the Soulium Precision Processing Center. 2 IWV Machine Casings and other materials make 1 WFV Machine Casing, for the World Maintenance Trial Platform."
+				"Mass production: after the researches Civilization Wonder Materials and World Bubble Coordinate Analysis, use gradient fiber plates, frame components and rings. Each casing then needs only 1 IWV Machine Casing."
+				"§6Automate it:§r one of each HK3 machine takes about 14,700,000 of them in all, the most of any casing."
+				""
+				"§8Needs quests of other chapters: World Maintenance Experiment (IWV), IWV Machine Casing (IWV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_wfv"
+			id: "4B580FDD510DA71E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "53B0F5A67D633CDE"
+					item: "hk3gtl:voltage_machine_casing_wfv"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Initial build uses 4 IWV Casings per block; mass production uses only 1"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5F1DF3D6C7D8E4"
+					item: "hk3gtl:voltage_machine_casing_wfv"
+					type: "item"
+				}
+			]
+			title: "WFV Machine Casing"
+			x: 25.20d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B580FDD510DA71E"
+				"4B5793B57FF95411"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 WFV Machine Casing gives back 1 IWV Machine Casing, 16 plates, 2 frame components, 16 rings and 28 Worldforming Gradient Fiber Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 64 scrap become 384 Recovered Fraction and 128 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Precision Processing Center, 64 Recovered Fraction and fresh material make 16 Worldforming Gradient Fiber Process Intermediate 1. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Fluid Solidifier turns 128 tailings into 16 Ashes."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:worldforming_gradient_fiber_classified_scrap"
+			id: "4B592BD1312EA808"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "730D821EB2D53554"
+					item: "hk3gtl:worldforming_gradient_fiber_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "WFV Recycling"
+			x: 8.80d
+			y: 6.80d
+		}
+		{
+			dependencies: [
+				"4B5944B034A510E0"
+				"4B58094B09D418D5"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · IWV Power"
+				"Used for: World Maintenance Specimen, Cognitive Composite, Conducting Composite, Confining Composite and 5 more."
+				""
+				"§8Needs quests of other chapters: The five parts · IWV (IWV), Sensor, Emitter, Field Generator · IWV (IWV)"
+			]
+			icon: "hk3gtl:structural_load_transfer_node"
+			id: "4B56C50E895C73C6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Unite beams, anchors, and swap interfaces into load-bearing nodes"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5615B0F3B75A2F"
+					item: "hk3gtl:structural_load_transfer_node"
+					type: "item"
+				}
+			]
+			title: "Structural Load Transfer Node"
+			x: 0.00d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5B07B90B75E8EC"
+				"4B50F2B1C6384AFB"
+				"4B56C50E895C73C6"
+				"4B580FDD510DA71E"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 1 · IWV Power"
+				"The structure needs 5,119,536 WFV Machine Casings."
+				"Make them in the Soulium Precision Processing Center with Programmed Circuit 16. Each one takes 2 IWV Machine Casings, so about 10.2 million in all: the normal recipe opens only after this platform has run."
+				""
+				"§8Needs quests of other chapters: World Maintenance Experiment (IWV), IWV Machine Casing (IWV)"
+			]
+			icon: "hk3gtl:i37_world_maintenance_trial_platform"
+			id: "4B58A95952974374"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DAB42BC4DF4A2"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "The platform shell uses WFV Machine Casings"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B59C4248C38ED66"
+					item: "hk3gtl:i37_world_maintenance_trial_platform"
+					type: "item"
+				}
+			]
+			title: "World Maintenance Trial Platform"
+			x: 2.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5793B57FF95411"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 2 · IWV Power"
+				"It makes the four composites of the Wonders: conducting, confining, reconstructing and cognitive."
+				"The structure needs 4,878,258 WFV Machine Casings."
+			]
+			icon: "hk3gtl:i40_civilization_wonder_material_synthesis_center"
+			id: "4B5D34D3CE84E89A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D5F02B271007B"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Feed the four functional material series separately"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5F5EAB04531841"
+					item: "hk3gtl:i40_civilization_wonder_material_synthesis_center"
+					type: "item"
+				}
+			]
+			title: "Civilization Wonder Material Synthesis Center"
+			x: 10.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5C61FAC45F68A8"
+				"4B5750C272E75E18"
+			]
+			description: [
+				"§b1. The research: Civilization Wonder Prefabricated Component§r"
+				"RN-WPF · Legacy Technology Reverse Engineering Laboratory · Programmed Circuit #17 (not consumed)"
+				"Put in: 1 Conducting Composite and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the recipes of the Wonder Component Prefabrication Factory."
+				"Research cost: 5380 Research Points, or IWV Circuit × 8 and Neutronium Plate × 120 (a higher-tier institute can ask for more materials)."
+				"Research power: 33,776,997,205,278,720 EU/t (IWV), from your wireless grid. Institute: tier 4 or higher."
+				"§b2. The machine§r: Assembler · Programmed Circuit 3 · IWV Power. The structure needs 4,683,049 WFV Machine Casings."
+				"It also makes the controller of the first Wonder, W01."
+			]
+			icon: "hk3gtl:i42_wonder_component_prefabrication_factory"
+			id: "4B563C2684E9ADDF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D563979F85A43"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Prepare alignment and load-bearing interfaces for megastructure prefabs"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B569981C02941EC"
+					item: "hk3gtl:i42_wonder_component_prefabrication_factory"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:extreme_casting_material"
+					id: "4B543BBCB8E79D3B"
+					tags: ["hk3gtl_quest_rn_wpf"]
+					title: "Complete Wonder Component Prefabrication"
+					type: "custom"
+				}
+			]
+			title: "Wonder Component Prefabrication Factory"
+			x: 15.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B52CD74565E718E"
+			]
+			description: [
+				"Put in: 1 World Maintenance Specimen and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Civilization Engineering Acceptance Center. The CIV material needs this research too."
+				"Research cost: 6120 research points, or WFV Circuit × 8, Neutronium Plate × 128 (a higher-tier institute can ask for more materials)."
+				"Research power: 135,107,988,821,114,880 EU/t (WFV), from your wireless grid. Institute: tier 4 or higher."
+			]
+			icon: "hk3gtl:world_maintenance_specimen"
+			id: "4B5D42853DBE1968"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-CEE · Legacy Technology Reverse Engineering Laboratory · Programmed Circuit #7 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:world_maintenance_specimen"
+					id: "4B5244CE407F4FC8"
+					tags: ["hk3gtl_quest_rn_cee"]
+					title: "Complete Civilization Engineering Acceptance Methodology"
+					type: "custom"
+				}
+			]
+			title: "Civilization Engineering Acceptance Methodology"
+			x: 20.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5A173AE878AE95"
+			]
+			description: [
+				"Put in: 1 World Maintenance Specimen and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First run one batch in the World Maintenance Trial Platform."
+				"It unlocks the Civilization Wonder Material Synthesis Center, and the WFV, WSV and CEV materials need it."
+				"Research cost: 5380 Research Points, or IWV Circuit × 8 and Neutronium Plate × 120 (a higher-tier institute can ask for more materials)."
+				"Research power: 33,776,997,205,278,720 EU/t (IWV), from your wireless grid. Institute: tier 4 or higher."
+			]
+			icon: "hk3gtl:civilization_singularity"
+			id: "4B5793B57FF95411"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-WMS · Legacy Technology Reverse Engineering Laboratory · Programmed Circuit 6 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:civilization_singularity"
+					id: "4B58A1F33D3C2C30"
+					tags: ["hk3gtl_quest_rn_wms"]
+					title: "Complete Civilization Wonder Materials"
+					type: "custom"
+				}
+			]
+			title: "Civilization Wonder Materials"
+			x: 7.80d
+			y: 0.00d
+		}
+	]
+	subtitle: ["Voltage 13 of 16 after MAX"]
+	title: "WFV · World-Forming Voltage"
+}

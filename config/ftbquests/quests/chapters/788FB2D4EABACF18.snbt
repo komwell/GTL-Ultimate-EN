@@ -124,7 +124,7 @@
 	quests: [
 		{
 			description: [
-				"§fWelcome to §6GTL Enhanced§f. Tick this box to begin."
+				"§fWelcome to §6GTL-Ultimate-EN§f. Tick this box to begin."
 				"§fFirst time here? Take the upper path. Returning players take the lower one.\n§fClaim your supplies; both paths meet at §bOff we go§f."
 			]
 			icon: "minecraft:player_head"
@@ -355,18 +355,18 @@
 				"§6The GTL-EL starter kits are removed:§f they skipped part of the early game. NOTE.md explains how to bring them back."
 				"§6The Creative Chest is only a trophy here.§f With HK3GTL it cannot be opened in survival or connected to ME. It can still be crafted and used as an ingredient."
 				"{@pagebreak}"
-				"§b§lBalance changes (v5.4)"
+				"§b§lBalance changes (v5.5)"
 				""
 				"§6Removed or disabled:§f Spear of Void; the Worldline Stripping Oscillation Generator, the Vacuum Zero-Point Energy Generator and 4 Primordial modules (World Fragment Collector, Chaotic Ephemeral Furnace, Assembly Line Module, All-Phenomena Derivation Core)."
 				"§6Endgame Convergence Hub:§f it no longer bypasses any requirement, and the shop no longer sells it."
 				"§6Spacetime Wave Matrix:§f no 15x output bonus, and its recipes use their EU."
 				"§6Eternal GregTech Workshop:§f its modules use their EU."
-				"§6Universe Simulation Core and Workshop Eye of Harmony module:§f every parallel costs the start-up EU, hydrogen and helium of the real Eye of Harmony. The core only comes from the shop: its LV craft is gone."
+				"§6Universe Simulation Core and Workshop Eye of Harmony module:§f every parallel costs the start-up EU, hydrogen and helium of the real Eye of Harmony. The LV craft of the core is gone: it is now an endgame craft."
 				"§6Divergence Engines:§f their threads divide the EU by 4 at most."
 				"§6Platinum Refining Matrix and Lanthanide Refining Hub:§f lower yields, about a quarter to a third of before."
 				"§6Generator Array:§f it is back, with its original GTL recipe."
 				"§6Primordial Mass-Energy Core:§f crafted at UV, no longer sold in the shop. It makes at most 268,435,456 EU/t, whatever the Matter Module."
-				"§6Shop:§f First Light and ULV circuit sales are limited to 1,000 per minute, the Logical Compute Hatch is gone (its craft is now UXV), steam can no longer be sold, Infinity Cells can no longer be resold for Sparks, and the free Steam Oven, the wireless network terminals and the 10,000,000 Sparks module draw are gone. The free ME Hatch Disk Array only holds the ME Input Bus, Input Hatch and Output Bus."
+				"§6Shop:§f First Light and ULV circuit sales are limited to 1,000 per minute, the Logical Compute Hatch is gone (its craft is now UXV), steam can no longer be sold, Infinity Cells can no longer be resold for Sparks, and the free Steam Oven, the wireless network terminals and the 10,000,000 Sparks module draw are gone. The free ME Hatch Disk Array only holds the ME Input Bus, Input Hatch, Output Bus and Output Hatch."
 				"§6Dimensional Worldline Fragment:§f it now uses 2 of each Plus machine, because the old plants cannot be crafted."
 				"§6Polyethylene and acids:§f the carbon and water recipe is now HV, and the 7 acids from air are now EV."
 				"§6Recipes:§f the easy recipes of the Matrix and the Astral Array duplication cost more."
@@ -389,6 +389,23 @@
 				"§6Shop draws (v5.3):§f the cover draws now give Grid Energy Hatches, and covers are no longer sold. Thread Items and the Pick-Your-Own of the endgame open after the quests of their best items. The Creative ME Cells, the Infinity Upgrade and the unused Ad Astra rockets are gone."
 				"§6JEI and /playtime (v5.2):§f multiblock previews show the normal hatches again. The command /playtime counts the time played and the time away (AFK) apart."
 				"§6Research and Pattern Buffers (v5.4):§f JEI shows the Scanner or Research Station tab again for the Grid Hatches and the Fusion Reactors. The catalyst slot of a Pattern Buffer accepts a charged item, like the HV Item Magnet."
+				"§6Twin recipes (v5.5):§f recipes with the same items hid each other, and some never ran, like two HK3 machines. They now have a circuit number, shown in JEI."
+				"§6Icons and patterns (v5.5):§f the Fusion Control Components have their own icons, and the Machine Patterns of the shop ask for the blocks of the real structures."
+				"§6Quest book (v5.5):§f about 400 quests corrected, most of them in HK3. They now give the real item names, the circuit numbers and the required steps that were hidden. 5 Shanhai quests moved to the tier where their item can be made."
+				"§6Machines (v5.5):§f Da Ming Technology can be built at last, with High Power Casings. The Metastable Black Hole Containment Field, which had no recipe, and the Cosmic Fragment reward are gone."
+				"§6Shop (v5.5):§f about 85 prices changed, tier by tier circuits and Voltage Coils, and a quest to reach before the strongest draws and machines. New in Tools: Eternal Noon, Eternal Midnight and Clear Sky."
+				"§6Crafts (v5.5):§f the Tiny Spacetime Fluid Pipe, the Advanced Pattern Box, the Pattern Buffer Toolkit, the Stellar Requestable Tag Stock Input Assembly and the Primordial Universe Simulation Core no longer need the shop."
+				"§6Power and machines (v5.5):§f the Extreme Reactor gives 81,920 A of MAX instead of 232,831, the ASTERIA digs much more, and the Neutron Activator no longer explodes."
+				"§6JEI (v5.5):§f raising the tier on a recipe page now raises the chance of its products too. Above 100%, the rest is a chance to get one more. The Infinity Cells no longer fill the search."
+				"§6Server (v5.5):§f the Tag Filter ME Stock Bus and Hatch no longer read the whole ME network again at each update, incomplete multiblocks are no longer checked every second, and the ME network is no longer read in full at each change. This helps large bases."
+				"§6Lost recipes (v5.5):§f about forty recipes hid each other, and some worked only every other day: Actinium and Radium, HBV parts, 8x Honkai Fuel Rod, Stem Cells, Worldline Boards by 16. They have a circuit number now: make their ME patterns again."
+				"§6Storms (v5.5):§f five recipes of the Lightning Processor give 4 times more while it thunders. The Weather Anchor (ZPM) keeps the storm."
+				"§6New mods (v5.5):§f Spark and Observable show what slows a base down. Commands: §b/spark profiler§f and §b/observable run 30§f."
+				"§6Useful machines (v5.5):§f optional quests now show the Weather Controller, the Advanced Multi Smelter, the Precision Assembler, the Suprachronal Assembly Line Module, the Multiblock Simulation Machine, the large turbines, the Supercritical Steam Turbine, the Subatomic Transmutation Core and the Arcanic Armillary."
+				"§6Chaos Computation Controller (v5.5):§f it has a use now. While it runs, the Causality Reconstruction Terminal succeeds 2 times in 1,000 instead of 1."
+				"§6Miners (v5.5):§f the Steam Miner and the Digital Miners are hidden in JEI, because they find nothing on an island. The Void Miners and the World Fragments give their ores."
+				"§6Shop coins (v5.5):§f every coin has a sale limit per 3 minutes."
+				"§6Translations (v5.5):§f the HK3 phone and the Applied Energistics 2 guide are in English."
 				"§6Pattern Buffers (v5.1):§f they no longer lose the circuits of their patterns after a restart."
 				"§6Early game (v5.1):§f a Shanhai Wallet comes with the quest Off we go and can be crafted. The Ender Pearl and Annealed Copper quests need one quest less, the free ME Hatch Disk Array also has the ME Output Hatch, and Lucky Draws up to LuV no longer give Pattern Providers and Interfaces."
 				"§6Tooltips:§f wide tooltips stay inside the screen."
@@ -1090,7 +1107,7 @@
 		}
 		{
 			dependencies: ["2DC6C5D7DDA578F7"]
-			description: ["§fSave iron for a hammer. Use a bender for bulk plates.\n§fLook at the same §biron block§f for 1 wrought iron ingot every 5 ticks."]
+			description: ["§fSave iron for a hammer. Use a bender for bulk plates.\n§fKeep looking at an §biron block§f to get wrought iron ingots."]
 			id: "2C6F506ADD78F277"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -1124,7 +1141,7 @@
 		{
 			dependencies: ["2C6F506ADD78F277"]
 			description: [
-				"§fWhen encoding a pattern, you can use tools from the\n§bFragile Tool Component Pack§f as the tool ingredient."
+				"§fWhen encoding a pattern, you can use tools from the\n§bFragile Tool Cell Pack§f as the tool ingredient."
 				"§fEach lasts one craft. Supply enough for the full order."
 			]
 			icon: {

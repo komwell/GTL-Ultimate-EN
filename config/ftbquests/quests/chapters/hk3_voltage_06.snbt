@@ -1,0 +1,1247 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_06"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_qcv"
+	id: "4B515114941CD050"
+	images: [
+		{
+			height: 12.64d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 18.72d
+			x: 6.50d
+			y: 0.00d
+		}
+		{
+			height: 1.61d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 6.50d
+			y: -6.20d
+		}
+		{
+			height: 4.68d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.64d
+			x: 21.30d
+			y: 0.00d
+		}
+		{
+			height: 1.14d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.13d
+			x: 21.30d
+			y: -2.80d
+		}
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.59d
+			x: 32.20d
+			y: 0.00d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 32.20d
+			y: -3.40d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.19d
+			x: 2.00d
+			y: 9.20d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 2.00d
+			y: 7.00d
+		}
+	]
+	order_index: 6
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4B531C5843C8CA9D"
+			]
+			description: [
+				"§6Before the new material:§r finish the research Imitation Ice Core (RN-ICA). Every recipe of the QCV material and of the QCV Machine Casing needs it. It has its own quest, just before the material."
+				"This chapter also has the third Collection Tower, for gaseous Honkai Energy, and the machine that makes the Divine Keys."
+			]
+			icon: "hk3gtl:voltage_machine_casing_qsv"
+			id: "4B5A4EE36C5768ED"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Coherent microgrids and cryogenic packaging"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B590A81896539BC"
+					item: "hk3gtl:voltage_machine_casing_qsv"
+					type: "item"
+				}
+			]
+			title: "From QSV to QCV"
+			x: 0.00d
+			y: -3.00d
+		}
+		{
+			dependencies: [
+				"4B54610F11B937EC"
+				"4B5FB4B284823B4C"
+				"4B5A550E2AF96DEE"
+			]
+			description: [
+				"§bInterferometric Path Router§r: Soulium Precision Processing Center · QSV Power"
+				"Also gives: Hot Honkai Coolant. Stays in the machine: Circuit Lithography Mask. Uses 40 HW/t."
+				"§bVacuum Return Flow Manifold§r: Precision Assembler · QSV Power"
+				"Also gives: Hot Honkai Coolant. Uses 24 HW/t."
+				"§bPhase Difference Decoder§r: Circuit Assembly Line · QSV Power"
+				"Uses 64 HW/t."
+				"§bOptical Encoder Drive Pack§r: Precision Assembler · QSV Power"
+				"Uses 40 HW/t."
+				""
+				"§8Needs quests of other chapters: Circuits · QSV (2/2) (QSV), Active Quiet Bearing Cartridge (QSV)"
+			]
+			icon: "hk3gtl:vacuum_return_flow_manifold"
+			id: "4B578111155CA2B0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7DBBCFADCE6066"
+					item: "hk3gtl:interferometric_path_router"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DE96271CE4787"
+					item: "hk3gtl:phase_difference_decoder"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D4147D599C8AB"
+					item: "hk3gtl:optical_encoder_drive_pack"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DEFFEA41C141A"
+					item: "hk3gtl:vacuum_return_flow_manifold"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5FD6931665DA56"
+					item: "hk3gtl:interferometric_path_router"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B5E95434497E6CE"
+					item: "hk3gtl:phase_difference_decoder"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5C65BBAA6995FD"
+					item: "hk3gtl:optical_encoder_drive_pack"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5CA62F434F0B03"
+					item: "hk3gtl:vacuum_return_flow_manifold"
+					type: "item"
+				}
+			]
+			title: "Circuit components · QCV"
+			x: 29.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B578111155CA2B0"
+			]
+			description: [
+				"§bHonkai Resonance Mainframe§r: Suprachronal Assembly Line · QSV Power"
+				"Used for: Spatial Probe, Quadrature Phase Receiver, World Bubble Coordinate Analysis Center, Quantum Anomaly Observation Array, Quantum Domain Research Institute."
+				"§bQuantum Bridge Supercomputer§r: Circuit Assembly Line · QSV Power"
+				"Used for: Quantum Bridge Processor Mainframe."
+				"§bQuantum Coherence Processor Assembly§r: Circuit Assembly Line · QSV Power"
+				"Used for: Quantum Coherence Supercomputer, Entanglement Anchor Processor, Paired Syndrome Decoder, Electric Motor (QCV), Electric Piston (QCV) and 6 more."
+				"§bQuantum Interference Processor§r: Circuit Assembly Line · QSV Power"
+				"Used for: Quantum Interference Processor Assembly."
+			]
+			icon: "hk3gtl:quantum_interference_processor"
+			id: "4B520FFA3A70A471"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D09D3604DF473"
+					item: "hk3gtl:honkai_resonance_processor_mainframe"
+					type: "item"
+				}
+				{
+					id: "5A7D4FBBCB4F71F2"
+					item: "hk3gtl:quantum_bridge_computer"
+					type: "item"
+				}
+				{
+					id: "5A7D81B150F86835"
+					item: "hk3gtl:qcv_assembly"
+					type: "item"
+				}
+				{
+					id: "5A7D719E168BC691"
+					item: "hk3gtl:quantum_interference_processor"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "From the first processor to the mainframe"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5C4E52F21F4DFC"
+					item: "hk3gtl:honkai_resonance_processor_mainframe"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B599B2FDFA485D3"
+					item: "hk3gtl:quantum_bridge_computer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B53D41D0D7716A5"
+					item: "hk3gtl:qcv_assembly"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5C00D925CF6E80"
+					item: "hk3gtl:quantum_interference_processor"
+					type: "item"
+				}
+			]
+			title: "Circuits · QCV"
+			x: 32.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B520FFA3A70A471"
+				"4B5A4C311E407536"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (QCV)§r: Assembler · QSV Power"
+				"Used for: Spatial Probe, Electric Motor (QEV), World Bubble Coordinate Analysis Center, Quantum Anomaly Observation Array, Electric Piston (QCV) and 3 more."
+				"§bElectric Piston (QCV)§r: Assembler · QSV Power"
+				"Used for: Electric Piston (QEV), World Bubble Coordinate Analysis Center, Quantum Anomaly Observation Array, Robot Arm (QCV)."
+				"§bElectric Pump (QCV)§r: Assembler · QSV Power"
+				"Used for: Spatial Probe, Quadrature Phase Receiver, Electric Pump (QEV), World Bubble Coordinate Analysis Center, Quantum Anomaly Observation Array and 1 more."
+				"§bConveyor Module (QCV)§r: Assembler · QSV Power"
+				"Used for: Conveyor Module (QEV)."
+				"§bRobot Arm (QCV)§r: Assembler · QSV Power"
+				"Used for: Spatial Probe, Robot Arm (QEV), World Bubble Coordinate Analysis Center, Quantum Anomaly Observation Array, Quantum Domain Research Institute."
+				""
+				"§8Needs quests of other chapters: The five parts · QSV (QSV)"
+			]
+			icon: "hk3gtl:robot_arm_qcv"
+			id: "4B50C62B53949BDD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D6262FD2C463F"
+					item: "hk3gtl:electric_motor_qcv"
+					type: "item"
+				}
+				{
+					id: "5A7DF0832124C6E3"
+					item: "hk3gtl:electric_piston_qcv"
+					type: "item"
+				}
+				{
+					id: "5A7D5E6D975F8933"
+					item: "hk3gtl:electric_pump_qcv"
+					type: "item"
+				}
+				{
+					id: "5A7DB487D2A3F8D6"
+					item: "hk3gtl:conveyor_module_qcv"
+					type: "item"
+				}
+				{
+					id: "5A7D455DEFBCF1B1"
+					item: "hk3gtl:robot_arm_qcv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B56FF42AC39B6F7"
+					item: "hk3gtl:electric_motor_qcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B58E8875AA6379C"
+					item: "hk3gtl:electric_piston_qcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5299EC958CDC0C"
+					item: "hk3gtl:electric_pump_qcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5DC7F96F1A9305"
+					item: "hk3gtl:conveyor_module_qcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B59594949AA6B83"
+					item: "hk3gtl:robot_arm_qcv"
+					type: "item"
+				}
+			]
+			title: "The five parts · QCV"
+			x: 34.80d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B520FFA3A70A471"
+				"4B51555675FC5DC0"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (QCV)§r: Assembler · QSV Power"
+				"Used for: Spatial Probe, Quadrature Phase Receiver, Sensor (QEV), World Bubble Coordinate Analysis Center, Quantum Anomaly Observation Array and 2 more."
+				"§bEmitter (QCV)§r: Assembler · QSV Power"
+				"Used for: Spatial Probe, Emitter (QEV), World Bubble Coordinate Analysis Center, Quantum Anomaly Observation Array, Field Generator (QCV) and 1 more."
+				"§bField Generator (QCV)§r: Assembler · QSV Power"
+				"Used for: Spatial Probe, Quadrature Phase Receiver, Field Generator (QEV), World Bubble Coordinate Analysis Center, Quantum Anomaly Observation Array and 1 more."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · QSV (QSV)"
+			]
+			icon: "hk3gtl:field_generator_qcv"
+			id: "4B54A60A7117D269"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DE0AA5BAC3A30"
+					item: "hk3gtl:sensor_qcv"
+					type: "item"
+				}
+				{
+					id: "5A7DE40CB03A9B55"
+					item: "hk3gtl:emitter_qcv"
+					type: "item"
+				}
+				{
+					id: "5A7D76AF288E609C"
+					item: "hk3gtl:field_generator_qcv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5B1C126FE609C9"
+					item: "hk3gtl:sensor_qcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B56175A8B4353A1"
+					item: "hk3gtl:emitter_qcv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B53954CC3037FE1"
+					item: "hk3gtl:field_generator_qcv"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · QCV"
+			x: 34.80d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B599500704705FB"
+				"4B5407261AA82797"
+				"4B5F2FBB98E65C9E"
+				"4B531C5843C8CA9D"
+				"4B5D1CE0C0DE0001"
+			]
+			description: [
+				"§bCryogenic Grid Infiltrant§r: Soulium Precursor Preparation Vessel · QSV Power"
+				"Uses 64 HW/t."
+				"§bPhase Matched Mesh Spacer§r: Soulium Precision Processing Center · QSV Power"
+				"Uses 64 HW/t."
+				""
+				"§8Needs quests of other chapters: Superposed Laminate Matrix · all shapes (QSV), Circuit Packaging and Operating Condition Testing (QSV), Imitation Core Crystallization (QSV), QSV Machine Casing (QSV)"
+			]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B5CA675A5D88771"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "What its first steps use up"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B59592FE1BBC3A1"
+					item: "hk3gtl:phase_matched_mesh_spacer"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:nano_ceramic"
+					id: "4B530938400DA574"
+					tags: ["hk3gtl_quest_qcv_n02"]
+					title: "Complete 1 batch: Cryogenic Microgrid Wetting Fluid"
+					type: "custom"
+				}
+			]
+			title: "Before the new material · QCV"
+			x: 17.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5CA675A5D88771"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bCoherent Interconnect Grid Process Intermediate 1§r: Soulium Precision Processing Center · QSV Power"
+				"Uses 192 HW/t."
+				"§bCoherent Interconnect Grid Process Intermediate 2§r: Honkai-Resistant Coating Array · QSV Power"
+				"Also gives: Unrecoverable Process Effluent, Hydrogen, Spent Honkai Interface Carrier. Uses 192 HW/t."
+				"§bCoherent Interconnect Grid Process Intermediate 3§r: Soulium Precision Processing Center · QSV Power"
+				"Uses 192 HW/t."
+				"§bCoherent Interconnect Grid Billet§r: Soulium Precision Processing Center · QSV Power"
+				"Also gives: Hot Honkai Coolant. Uses 128 HW/t."
+			]
+			icon: "hk3gtl:coherent_interconnect_grid_billet"
+			id: "4B506BABD8501C6F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7D2524C1506CE4"
+					item: "hk3gtl:coherent_interconnect_grid_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5F3C8F6750345C"
+					item: "hk3gtl:coherent_interconnect_grid_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B55DE9BC185E438"
+					item: "hk3gtl:coherent_interconnect_grid_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B55EAF2ADDBDA78"
+					item: "hk3gtl:coherent_interconnect_grid_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5844B6DACA9C6E"
+					item: "hk3gtl:coherent_interconnect_grid_billet"
+					type: "item"
+				}
+			]
+			title: "Coherent Interconnect Grid Billet"
+			x: 20.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B506BABD8501C6F"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bCoherent Interconnect Grid: Plate, Rod, Frame Component, Ring, Foil, Composite Fine Wire§r: Soulium Precision Processing Center · QSV Power"
+				"Stays in the machine: Soulium Microstructure Template. Uses 128 HW/t."
+			]
+			icon: "hk3gtl:coherent_interconnect_grid_fine_wire"
+			id: "4B54610F11B937EC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5D5B6A33B2BF51"
+					item: "hk3gtl:coherent_interconnect_grid_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5A9370475589F5"
+					item: "hk3gtl:coherent_interconnect_grid_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5A07DE878DF16D"
+					item: "hk3gtl:coherent_interconnect_grid_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5A1C4EB8A1376E"
+					item: "hk3gtl:coherent_interconnect_grid_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5497E05B2CE572"
+					item: "hk3gtl:coherent_interconnect_grid_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5230AC85B87518"
+					item: "hk3gtl:coherent_interconnect_grid_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Coherent Interconnect Grid · all shapes"
+			x: 22.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B54610F11B937EC"
+				"4B531C5843C8CA9D"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · QSV Power"
+				"Also gives: Hot Honkai Coolant. Uses 256 HW/t."
+				"Each one is built around 1 casing of the voltage before."
+				"§6Automate it:§r one of each HK3 machine takes about 1,800,000 of them in all. Each QEV Machine Casing also takes 1."
+				""
+				"§8Needs quests of other chapters: QSV Machine Casing (QSV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_qcv"
+			id: "4B5216D08D96321D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "73FB883D5AFA9440"
+					item: "hk3gtl:voltage_machine_casing_qcv"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Install the microgrid structure into the complete QSV casing"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B50B7D17E0F8FE0"
+					item: "hk3gtl:voltage_machine_casing_qcv"
+					type: "item"
+				}
+			]
+			title: "QCV Machine Casing"
+			x: 25.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5216D08D96321D"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 QCV Machine Casing gives back 1 QSV Machine Casing, 16 plates, 2 frame components, 16 rings and 28 Coherent Interconnect Grid Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 64 scrap become 384 Recovered Fraction and 128 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Precision Processing Center, 64 Recovered Fraction and fresh material make 16 Coherent Interconnect Grid Process Intermediate 1. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Fluid Solidifier turns 128 tailings into 16 Ashes."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:coherent_interconnect_grid_classified_scrap"
+			id: "4B55EA59B981CD84"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "70E5EBA067A6930C"
+					item: "hk3gtl:coherent_interconnect_grid_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "QCV Recycling"
+			x: 0.00d
+			y: 9.20d
+		}
+		{
+			dependencies: [
+				"4B5A4C311E407536"
+				"4B51555675FC5DC0"
+				"4B531C5843C8CA9D"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · QSV Power"
+				"Used for: Spatial Calibration Module, Third-Order Honkai Energy Collection Tower, Honkai Phase Transition Generator, Imitation Divine Key Assembly Center and 11 more."
+				""
+				"§8Needs quests of other chapters: The five parts · QSV (QSV), Sensor, Emitter, Field Generator · QSV (QSV), QSV Machine Casing (QSV)"
+			]
+			icon: "hk3gtl:cryogenic_pressure_header"
+			id: "4B5F972343DAAF05"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Separate the hot and cold branches from the phase change pressure difference"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B507F0F0680CB46"
+					item: "hk3gtl:cryogenic_pressure_header"
+					type: "item"
+				}
+			]
+			title: "Cryogenic Pressure Header"
+			x: 0.00d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B50866329B1DB0E"
+				"4B5F972343DAAF05"
+				"4B531C5843C8CA9D"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 1 · QSV Power"
+				"It burns gaseous Honkai Energy and sends the EU to your wireless grid."
+				"The structure needs 27,650 QCV Machine Casings."
+				""
+				"§8Needs quests of other chapters: QSV Machine Casing (QSV)"
+			]
+			icon: "hk3gtl:i23_honkai_phase_transition_generator"
+			id: "4B5E7CF4C392AABC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DD545F3FF4705"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Connect phase change conditions to independent equipment"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5D2FBF76D06864"
+					item: "hk3gtl:i23_honkai_phase_transition_generator"
+					type: "item"
+				}
+			]
+			title: "Honkai Phase Transition Generator"
+			x: 5.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5F972343DAAF05"
+				"4B531C5843C8CA9D"
+				"4B5407261AA82797"
+				"4B5FE5619D5A09F9"
+				"4B5216D08D96321D"
+			]
+			description: [
+				"§b1. The research: Divine Key Component Assembly§r"
+				"RN-DKE · Honkai Sample Spectrum Analysis Array · Programmed Circuit 1 (not consumed)"
+				"Put in: 1 Circuit Encapsulation Part and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Divine Key Assembly Center. Each Divine Key then has its own research."
+				"Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,061,584,302,080 EU/t (QSV), from your wireless grid. Institute: tier 2 or higher."
+				"§b2. The machine§r: Assembler · Programmed Circuit 2 · QSV Power. The structure needs 748,841 QCV Machine Casings."
+				"It makes the Divine Keys and tests many later researches."
+				""
+				"§8Needs quests of other chapters: QSV Machine Casing (QSV), Circuit Packaging and Operating Condition Testing (QSV)"
+			]
+			icon: "hk3gtl:i33_imitation_divine_key_assembly_center"
+			id: "4B5B36362C6BF5DA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D35E222A8D7C1"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Prepare assembly equipment for replica cores and Soulium components"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5FB7BFB5CD343C"
+					item: "hk3gtl:i33_imitation_divine_key_assembly_center"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:divine_key_housing"
+					id: "4B5E1D8FEFFC3D25"
+					tags: ["hk3gtl_quest_rn_dke"]
+					title: "Complete Divine Key component assembly"
+					type: "custom"
+				}
+			]
+			title: "Imitation Divine Key Assembly Center"
+			x: 5.20d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B535AC10CB8CB3B"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 3 · QSV Power"
+				"It observes the Sea of Quanta. The next chapter starts with it."
+				"The structure needs 1,020,782 QCV Machine Casings."
+			]
+			icon: "hk3gtl:i44_imitation_thousand_realms_beacon"
+			id: "4B57D65F2C2B4B06"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D746CEA90DC26"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Set up independent beacons for coordinate synchronization"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B53AFB9425F344D"
+					item: "hk3gtl:i44_imitation_thousand_realms_beacon"
+					type: "item"
+				}
+			]
+			title: "Imitation Thousand Realms Beacon"
+			x: 13.00d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B535AC10CB8CB3B"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 4 · QSV Power"
+				"It makes Hyperion Navigation Modules. You can also get them another way, so this machine can wait."
+				"The structure needs 1,479 QCV Machine Casings."
+			]
+			icon: "hk3gtl:i45_imitation_thousand_realms_train"
+			id: "4B5A3E4A2B3E1509"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DB31BB9D99AA5"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Connect the spatial link and return positioning"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5E59A71D4F54C2"
+					item: "hk3gtl:i45_imitation_thousand_realms_train"
+					type: "item"
+				}
+			]
+			title: "Imitation Thousand Realms Train"
+			x: 13.00d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5D74C9ED85BF0E"
+				"4B5A4C311E407536"
+				"4B51555675FC5DC0"
+				"4B56099C65254689"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · QSV Power"
+				"It is made from the Solid Honkai Detector."
+				"The Third-Order Honkai Energy Collection Tower uses up 2, and one more stays in it."
+				""
+				"§8Needs quests of other chapters: The five parts · QSV (QSV), Sensor, Emitter, Field Generator · QSV (QSV), Solid Honkai Detector (QSV)"
+			]
+			icon: "hk3gtl:gaseous_honkai_detector"
+			id: "4B5814457AA6BFBC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Continue to upgrade sampling capabilities from solid-state detection"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5A1C71083B7E80"
+					item: "hk3gtl:gaseous_honkai_detector"
+					type: "item"
+				}
+			]
+			title: "Gaseous Honkai Detector"
+			x: 2.60d
+			y: -4.00d
+		}
+		{
+			dependencies: [
+				"4B5814457AA6BFBC"
+				"4B5F972343DAAF05"
+				"4B531C5843C8CA9D"
+				"4B5216D08D96321D"
+			]
+			description: [
+				"Made in: Assembler · QSV Power"
+				"The controller uses up 2 Gaseous Honkai Detectors, and one more stays in the tower. The structure needs 2,104 QCV, 670 QSV and 465 HBV Machine Casings."
+				""
+				"§8Needs quests of other chapters: QSV Machine Casing (QSV)"
+			]
+			icon: "hk3gtl:i01_3_honkai_collection_tower"
+			id: "4B5351CD3A7AF772"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D84123F950661"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Establish an independent production line for gaseous collection"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5CE7D47E2F1D62"
+					item: "hk3gtl:i01_3_honkai_collection_tower"
+					type: "item"
+				}
+			]
+			title: "Third-Order Honkai Energy Collection Tower"
+			x: 5.20d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+				"4B5407261AA82797"
+				"4B5D74C9ED85BF0E"
+				"4B5351CD3A7AF772"
+			]
+			description: [
+				"§bImitation Flame Core§r: RN-FCA · Honkai Sample Spectrum Analysis Array · Programmed Circuit 2 (not consumed)"
+				"Put in: 1 Honkai Crystal Seed and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Flame Core, made in the Imitation Core Crystallization Chamber."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+				"§bImitation Thunder Core§r: RN-TCA · Honkai Sample Spectrum Analysis Array · Programmed Circuit 9 (not consumed)"
+				"Put in: 1 Honkai Crystal Seed and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Thunder Core, made in the Imitation Core Crystallization Chamber."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+				"§bImitation Wind Core§r: RN-WCA · Honkai Sample Spectrum Analysis Array · Programmed Circuit #10 (not consumed)"
+				"Put in: 1 Honkai Crystal Seed and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First run one batch in the Third-Order Honkai Energy Collection Tower."
+				"It unlocks the Imitation Wind Core, made in the Imitation Core Crystallization Chamber."
+				"Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,061,584,302,080 EU/t (QSV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Imitation Core Crystallization (QSV), Circuit Packaging and Operating Condition Testing (QSV)"
+			]
+			icon: "hk3gtl:imitation_wind_core"
+			id: "4B55C2FACF1A9B92"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "3 researches of the same family"
+			tasks: [
+				{
+					icon: "hk3gtl:imitation_flame_core"
+					id: "4B559152F70FDE72"
+					tags: ["hk3gtl_quest_rn_fca"]
+					title: "Complete the Imitation Flame Core"
+					type: "custom"
+				}
+				{
+					icon: "hk3gtl:imitation_thunder_core"
+					id: "4B5868B66D7CD30B"
+					tags: ["hk3gtl_quest_rn_tca"]
+					title: "Complete the Imitation Thunder Core"
+					type: "custom"
+				}
+				{
+					icon: "hk3gtl:imitation_wind_core"
+					id: "4B52A21B8C56836C"
+					tags: ["hk3gtl_quest_rn_wca"]
+					title: "Complete the Imitation Wind Core"
+					type: "custom"
+				}
+			]
+			title: "Imitation Cores"
+			x: 2.60d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5D74C9ED85BF0E"
+				"4B50866329B1DB0E"
+			]
+			description: [
+				"Put in: 1 Depleted Gas Filter and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First finish Phase-Change Energy Release Engineering. Then make one batch of Soulium Protective Gas in the Stabilization Medium Regeneration Tower with Programmed Circuit 3: it also gives the Depleted Gas Filter of this test."
+				"It unlocks gas purification in the same tower. It cleans the used filters, so you can use them again."
+				"Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,061,584,302,080 EU/t (QSV), from your wireless grid. Institute: tier 2 or higher."
+			]
+			icon: "hk3gtl:process_gas_filter"
+			id: "4B528AA97B0DF3A7"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-GPR · Honkai Sample Spectrum Analysis Array · Programmed Circuit 30 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:process_gas_filter"
+					id: "4B541EC17E442C80"
+					tags: ["hk3gtl_quest_rn_gpr"]
+					title: "Complete heterogeneous process gas purification"
+					type: "custom"
+				}
+			]
+			title: "Heterogeneous Process Gas Purification"
+			x: 2.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B544DD9CC0A571D"
+				"4B531C5843C8CA9D"
+			]
+			description: [
+				"Put in: 1 Soulium Anchor Component and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"The Soulium Anchor Component is made in an Assembler."
+				"It unlocks the Gaseous Honkai Detector and the Third-Order Honkai Energy Collection Tower."
+				"Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,061,584,302,080 EU/t (QSV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Medium Reactor Engineering (Reactors), QSV Machine Casing (QSV)"
+			]
+			icon: "hk3gtl:gaseous_honkai_detector"
+			id: "4B5D74C9ED85BF0E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-GSC · Honkai Sample Spectrum Analysis Array · Programmed Circuit 2 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:gaseous_honkai_detector"
+					id: "4B5A3D3173B11772"
+					tags: ["hk3gtl_quest_rn_gsc"]
+					title: "Complete gaseous Honkai Energy harvesting"
+					type: "custom"
+				}
+			]
+			title: "Gaseous Honkai Energy Harvesting"
+			x: 0.00d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5D74C9ED85BF0E"
+				"4B5351CD3A7AF772"
+			]
+			description: [
+				"Put in: 1 Process Gas Filter and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First run one batch in the Third-Order Honkai Energy Collection Tower. The Process Gas Filter is made in an Assembler."
+				"It unlocks the Honkai Phase Transition Generator."
+				"Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,061,584,302,080 EU/t (QSV), from your wireless grid. Institute: tier 2 or higher."
+			]
+			icon: "hk3gtl:conducting_composite"
+			id: "4B50866329B1DB0E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-PCE · Honkai Sample Spectrum Analysis Array · Programmed Circuit #29 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:conducting_composite"
+					id: "4B560E4BF3C43852"
+					tags: ["hk3gtl_quest_rn_pce"]
+					title: "Complete phase-change energy release engineering"
+					type: "custom"
+				}
+			]
+			title: "Phase-Change Energy Release Engineering"
+			x: 2.60d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5B96C20B5486BC"
+			]
+			description: [
+				"Put in: 1 Honkai Crystal Seed and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Void Core, made in the Imitation Core Crystallization Chamber. The research Divine Key Component Assembly and the Spatial Probe need it."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+			]
+			icon: "hk3gtl:imitation_void_core"
+			id: "4B5FE5619D5A09F9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-VCA · Honkai Sample Spectrum Analysis Array · Programmed Circuit 5 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:imitation_void_core"
+					id: "4B545B1407712981"
+					tags: ["hk3gtl_quest_rn_vca"]
+					title: "Complete the Imitation Void Core"
+					type: "custom"
+				}
+			]
+			title: "Imitation Void Core"
+			x: 2.60d
+			y: 4.00d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+				"4B5E4351A34E6E51"
+				"4B5FE143B2CE31BD"
+			]
+			description: [
+				"Put in: 1 Soulium Anchor Component and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First let the Honkai Reality Stabilization Anchor run with MAX power: the test stays locked without it."
+				"It unlocks the 75% mode of this anchor. The QAV material needs it too."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Imitation Core Crystallization (QSV), Reality Stabilization Anchor Principle (QSV), Honkai Reality Stabilization Anchor (QSV)"
+			]
+			icon: "hk3gtl:soulium_anchor_component"
+			id: "4B5B96C20B5486BC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-ERA · Honkai Sample Spectrum Analysis Array · Programmed Circuit 1 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:soulium_anchor_component"
+					id: "4B585D43462CF5DB"
+					tags: ["hk3gtl_quest_rn_era"]
+					title: "Complete enhanced reality stabilization"
+					type: "custom"
+				}
+			]
+			title: "Enhanced Reality Stabilization"
+			x: 0.00d
+			y: 3.00d
+		}
+		{
+			dependencies: [
+				"4B5128436BF42BF8"
+			]
+			description: [
+				"Put in: 1 Imitation Void Core and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Thousand Realms Beacon and the Imitation Thousand Realms Train."
+				"Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,061,584,302,080 EU/t (QSV), from your wireless grid. Institute: tier 2 or higher."
+			]
+			icon: "hk3gtl:i45_imitation_thousand_realms_train"
+			id: "4B535AC10CB8CB3B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-CJK · Imitation Divine Key Assembly Center · Programmed Circuit 10 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:i45_imitation_thousand_realms_train"
+					id: "4B5E3A961B2A4F29"
+					tags: ["hk3gtl_quest_rn_cjk"]
+					title: "Complete the Imitation Thousand Realms"
+					type: "custom"
+				}
+			]
+			title: "Imitation Thousand Realms"
+			x: 10.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5B36362C6BF5DA"
+			]
+			description: [
+				"Made in: Imitation Divine Key Assembly Center · circuit in JEI · QSV Power"
+				"Stays in the machine: Cryogenic Pressure Header."
+				"Every Divine Key starts with this part. Make it once: the researches of the Divine Keys need it."
+			]
+			icon: "hk3gtl:divine_key_housing"
+			id: "4B5128436BF42BF8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "First complete the assembly of one real Divine Key component"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5896E90C4A08F8"
+					item: "hk3gtl:divine_key_housing"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_key_housing"]
+					type: "item"
+				}
+			]
+			title: "Divine Key Housing"
+			x: 7.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+				"4B569369C14396CA"
+			]
+			description: [
+				"Put in: 1 Honkai Crystal Seed and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"§6Do this before the new material.§r All the recipes of the QCV material and of the QCV Machine Casing need it, and later the ICV ones."
+				"It also unlocks the Imitation Ice Core, made in the Imitation Core Crystallization Chamber."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Imitation Core Crystallization (QSV), Coolant Heat Exchange Return (HDV)"
+			]
+			icon: "hk3gtl:imitation_ice_core"
+			id: "4B5D1CE0C0DE0001"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-ICA · Honkai Sample Spectrum Analysis Array · Programmed Circuit 3 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:imitation_ice_core"
+					id: "4B5D1CE0C0DE0002"
+					tags: ["hk3gtl_quest_rn_ica"]
+					title: "Complete the Imitation Ice Core"
+					type: "custom"
+				}
+			]
+			title: "Imitation Ice Core"
+			x: 15.20d
+			y: 0.00d
+		}
+	]
+	subtitle: ["Voltage 6 of 16 after MAX"]
+	title: "QCV · Coherence Voltage"
+}

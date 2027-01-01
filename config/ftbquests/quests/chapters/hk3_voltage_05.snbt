@@ -1,0 +1,1721 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_05"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_qsv"
+	id: "4B5B07085C1D7A33"
+	images: [
+		{
+			height: 13.10d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 18.95d
+			x: 6.60d
+			y: -0.20d
+		}
+		{
+			height: 1.61d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 6.60d
+			y: -6.60d
+		}
+		{
+			height: 4.68d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.64d
+			x: 21.50d
+			y: 0.00d
+		}
+		{
+			height: 1.14d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.13d
+			x: 21.50d
+			y: -2.80d
+		}
+		{
+			height: 8.31d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 18.72d
+			x: 36.30d
+			y: -0.15d
+		}
+		{
+			height: 1.61d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 36.30d
+			y: -4.50d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 8.19d
+			x: 2.00d
+			y: 9.20d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 2.00d
+			y: 7.00d
+		}
+	]
+	order_index: 5
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "5A7D15C18D88B4B7"
+			linked_quest: "4B5F95C3A9ADC01B"
+			shape: "gear"
+			size: 2.0d
+			x: 13.20d
+			y: 0.00d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"4B5FD3C3095F875E"
+			]
+			description: [
+				"The new material is made of two layers pressed together: one that conducts and one that insulates. Make each layer apart, then press them."
+				"This chapter also makes a new family of circuits, Quantum Coherence, and the second Research Institute."
+			]
+			icon: "hk3gtl:voltage_machine_casing_hdv"
+			id: "4B5E19060E663CF3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Alternating lamination of conductor and insulating layers"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5F249503B52BB8"
+					item: "hk3gtl:voltage_machine_casing_hdv"
+					type: "item"
+				}
+			]
+			title: "From HDV to QSV"
+			x: 0.00d
+			y: -4.00d
+		}
+		{
+			dependencies: [
+				"4B5783CCFC1B8D2D"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · HRV Power"
+				"Stays in the machine: Circuit Lithography Mask."
+				"Used for: Four Quadrant Servo Drive Module, Hermetic Differential Optical Bus, Resonant Load Feedback Unit, Soulium Lattice Mainframe and 8 more."
+				""
+				"§8Needs quests of other chapters: Ultradense Loadbearing Soulium · all shapes (HDV)"
+			]
+			icon: "hk3gtl:compliant_soulium_contact_array"
+			id: "4B5AE1A786912BB0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D62D607914730"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Let flexible contact fingers absorb thermal expansion differences"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5BDC71D5B60306"
+					item: "hk3gtl:compliant_soulium_contact_array"
+					type: "item"
+				}
+			]
+			title: "Compliant Soulium Contact Array"
+			x: 0.00d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B53882AB0A61FC3"
+				"4B58003BA8443879"
+			]
+			description: [
+				"§bHermetic Differential Optical Bus§r: Soulium Precision Processing Center · HRV Power"
+				"§bVacuum Screened Quantum Socket§r: Precision Assembler · HRV Power"
+				"§bFour Quadrant Servo Drive Module§r: Nanorobot Assembly Array · HRV Power"
+				"§bElectrohydraulic Servo Spool§r: Precision Assembler · HRV Power"
+				""
+				"§8Needs quests of other chapters: The five parts · HRV (HDV)"
+			]
+			icon: "hk3gtl:electrohydraulic_servo_spool"
+			id: "4B5786FC3EEB8ACA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7D9C8A6B781B61"
+					item: "hk3gtl:hermetic_differential_optical_bus"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DC12488BA8C76"
+					item: "hk3gtl:vacuum_screened_quantum_socket"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D74C9B23B63F0"
+					item: "hk3gtl:four_quadrant_servo_drive_module"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DC77F88CD170E"
+					item: "hk3gtl:electrohydraulic_servo_spool"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B51F2FCC5DF9E25"
+					item: "hk3gtl:hermetic_differential_optical_bus"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B53442093E3BDE9"
+					item: "hk3gtl:vacuum_screened_quantum_socket"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B51FD9A3B296642"
+					item: "hk3gtl:four_quadrant_servo_drive_module"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5E1A75057E7618"
+					item: "hk3gtl:electrohydraulic_servo_spool"
+					type: "item"
+				}
+			]
+			title: "Circuit components · QSV (1/2)"
+			x: 29.80d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B58ACB0B3D42869"
+				"4B5AE1A786912BB0"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · HRV Power"
+				"Stays in the machine: HIP Pressure Reference Fixture."
+				"Used for: Laminate Registration Fixture, Electrohydraulic Servo Spool, QSV Machine Casing, Balanced Coherent Readout Tile and 5 more."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · HRV (HDV)"
+			]
+			icon: "hk3gtl:resonant_load_feedback_unit"
+			id: "4B58003BA8443879"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Apply load and save the compensation reading"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B566862334FA594"
+					item: "hk3gtl:resonant_load_feedback_unit"
+					type: "item"
+				}
+			]
+			title: "Resonant Load Feedback Unit"
+			x: 2.60d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5783CCFC1B8D2D"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · HRV Power"
+				"Used for: Laminate Registration Fixture, Superposed Laminate Matrix Frame Component, QSV Machine Casing, Robot Arm (HDV) and 4 more."
+				""
+				"§8Needs quests of other chapters: Ultradense Loadbearing Soulium · all shapes (HDV)"
+			]
+			icon: "hk3gtl:torsion_decoupling_flexure_coupling"
+			id: "4B5073B91DAA0A35"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Transmits torque while allowing a small offset"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B554E2CBAA7EDF5"
+					item: "hk3gtl:torsion_decoupling_flexure_coupling"
+					type: "item"
+				}
+			]
+			title: "Torsion Decoupling Flexure Coupling"
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5786FC3EEB8ACA"
+			]
+			description: [
+				"§bSoulium Lattice Mainframe§r: Soulium Precision Processing Center · HRV Power"
+				"Used for: Second-Order Honkai Energy Collection Tower, Honkai Reality Stabilization Anchor, Medium Honkai Reactor, Robot Arm (HDV), Sensor (HDV) and 10 more."
+				"§bRhythmic Coupling Supercomputer§r: Soulium Precision Processing Center · HRV Power"
+				"Used for: Rhythmic Coupling Processor Mainframe."
+				"§bHonkai Resonance Processor Assembly§r: Soulium Precision Processing Center · HRV Power"
+				"Used for: Honkai Resonance Supercomputer."
+				"§bQuantum Bridge Processor§r: Soulium Precision Processing Center · HRV Power"
+				"Used for: Civilization Quadrisystem Matrix Process Intermediate 1, CIV Machine Casing, Civilization Quadrisystem Matrix Process Intermediate 4, Quantum Bridge Processor Assembly."
+			]
+			icon: "hk3gtl:quantum_bridge_processor"
+			id: "4B5A5BCCF8B2233C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D857FBD1C4F27"
+					item: "hk3gtl:hdv_processor_mainframe"
+					type: "item"
+				}
+				{
+					id: "5A7D24E47CC19A58"
+					item: "hk3gtl:rhythmic_coupling_computer"
+					type: "item"
+				}
+				{
+					id: "5A7D0A1DDAD5A5CB"
+					item: "hk3gtl:honkai_resonance_assembly"
+					type: "item"
+				}
+				{
+					id: "5A7D3EDCD64FB811"
+					item: "hk3gtl:quantum_bridge_processor"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "From the first processor to the mainframe"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B552D6D275217BF"
+					item: "hk3gtl:hdv_processor_mainframe"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5E5B300EA7128D"
+					item: "hk3gtl:rhythmic_coupling_computer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5B9BEFC30E8958"
+					item: "hk3gtl:honkai_resonance_assembly"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5463610BB00745"
+					item: "hk3gtl:quantum_bridge_processor"
+					type: "item"
+				}
+			]
+			title: "Circuits · QSV (1/2)"
+			x: 32.40d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5073B91DAA0A35"
+				"4B5A5BCCF8B2233C"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (HDV)§r: Soulium Precision Processing Center · HDV Power"
+				"Used for: Electric Motor (QSV), Second-Order Honkai Energy Collection Tower, Honkai Reality Stabilization Anchor, Medium Honkai Reactor, Robot Arm (HDV) and 3 more."
+				"§bElectric Piston (HDV)§r: Soulium Precision Processing Center · HDV Power"
+				"Used for: Electric Piston (QSV), Honkai Reality Stabilization Anchor, Medium Honkai Reactor, Robot Arm (HDV)."
+				"§bElectric Pump (HDV)§r: Soulium Precision Processing Center · HDV Power"
+				"Used for: Electric Pump (QSV), Second-Order Honkai Energy Collection Tower, Honkai Reality Stabilization Anchor, Medium Honkai Reactor, Reactor Instrumentation Header and 1 more."
+				"§bConveyor Module (HDV)§r: Soulium Precision Processing Center · HDV Power"
+				"Used for: Conveyor Module (QSV)."
+				"§bRobot Arm (HDV)§r: Nanorobot Assembly Array · HDV Power"
+				"Used for: Robot Arm (QSV), Honkai Reality Stabilization Anchor, Medium Honkai Reactor."
+			]
+			icon: "hk3gtl:robot_arm_hdv"
+			id: "4B5BF2B664146748"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D834E6DB99965"
+					item: "hk3gtl:electric_motor_hdv"
+					type: "item"
+				}
+				{
+					id: "5A7DE7DFBB1880E5"
+					item: "hk3gtl:electric_piston_hdv"
+					type: "item"
+				}
+				{
+					id: "5A7D6DEDFCA648EE"
+					item: "hk3gtl:electric_pump_hdv"
+					type: "item"
+				}
+				{
+					id: "5A7D97F7D99FEA47"
+					item: "hk3gtl:conveyor_module_hdv"
+					type: "item"
+				}
+				{
+					id: "5A7DE65B8B715CC6"
+					item: "hk3gtl:robot_arm_hdv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B50DB2F164CFFE8"
+					item: "hk3gtl:electric_motor_hdv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B52DAB82F3CF023"
+					item: "hk3gtl:electric_piston_hdv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5EBFDF64C8C56C"
+					item: "hk3gtl:electric_pump_hdv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B57A456CB4E8EF7"
+					item: "hk3gtl:conveyor_module_hdv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B579C993E36E207"
+					item: "hk3gtl:robot_arm_hdv"
+					type: "item"
+				}
+			]
+			title: "The five parts · HDV"
+			x: 35.00d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5A5BCCF8B2233C"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (HDV)§r: Nanorobot Assembly Array · HDV Power"
+				"Used for: Sensor (QSV), Second-Order Honkai Energy Collection Tower, Honkai Reality Stabilization Anchor, Medium Honkai Reactor, Field Generator (HDV) and 3 more."
+				"§bEmitter (HDV)§r: Nanorobot Assembly Array · HDV Power"
+				"Used for: Emitter (QSV), Second-Order Honkai Energy Collection Tower, Honkai Reality Stabilization Anchor, Medium Honkai Reactor, Field Generator (HDV) and 2 more."
+				"§bField Generator (HDV)§r: Nanorobot Assembly Array · HDV Power"
+				"Used for: Field Generator (QSV), Second-Order Honkai Energy Collection Tower, Honkai Reality Stabilization Anchor, Medium Honkai Reactor, Reactor Instrumentation Header and 2 more."
+			]
+			icon: "hk3gtl:field_generator_hdv"
+			id: "4B527B01CFCEA646"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D0BA4ED074D85"
+					item: "hk3gtl:sensor_hdv"
+					type: "item"
+				}
+				{
+					id: "5A7DBBF1A2DCEDEB"
+					item: "hk3gtl:emitter_hdv"
+					type: "item"
+				}
+				{
+					id: "5A7D6CFFD5084416"
+					item: "hk3gtl:field_generator_hdv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5F2C3AE52CEE91"
+					item: "hk3gtl:sensor_hdv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5CD2A084FC7F37"
+					item: "hk3gtl:emitter_hdv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5D9C7462FE342C"
+					item: "hk3gtl:field_generator_hdv"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · HDV"
+			x: 35.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B52023452A874DC"
+				"4B598A27F82005CB"
+				"4B5EFEF2E69D12F9"
+				"4B5040611BF12E64"
+				"4B5CBD6067065B87"
+				"4B5DFFE8E43A3568"
+			]
+			description: [
+				"First grow one batch of Honkai Adapted Circuit Substrates in the Nano Self-Organization Programming Chamber with Programmed Circuit 2, and make Soulium Data Substrates."
+				"Put in: 4 Honkai Adapted Circuit Substrate, 4 Etched Circuit Layer and 16 Paper. Also leave 1 Honkai Reference Sample and 1 Circuit Lithography Mask in the machine. Only the Paper is used up."
+				"All the circuits from QSV to QAV and the QSV material need this research."
+				"Research cost: 210 Research Points, or MAX Circuit × 2 and Steel Plate × 48 (a higher-tier institute can ask for more materials)."
+				"Research power: 128,849,018,880 EU/t (HRV), from your wireless grid. Any Research Institute."
+				""
+				"§8Needs quests of other chapters: Adapted Substrate Nano-Growth Research (HRV), Etched Circuit Layer (HCV), Circuit Lithography Mask (HCV), Honkai Reference Sample (HCV), Soulium Data Substrate (HRV), Nanotemplate Directional Growth Substrate (HRV)"
+			]
+			icon: "hk3gtl:etched_circuit_layer"
+			id: "4B50CFC15772EED2"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-MCE · Honkai Sample Spectrum Analysis Array · Programmed Circuit #26 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:etched_circuit_layer"
+					id: "4B510573473D4502"
+					tags: ["hk3gtl_quest_rn_mce"]
+					title: "Complete multilayer circuit etching"
+					type: "custom"
+				}
+			]
+			title: "Multilayer Circuit Etching"
+			x: 0.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B50CFC15772EED2"
+				"4B58ACB0B3D42869"
+				"4B5783CCFC1B8D2D"
+			]
+			description: [
+				"§b1. The research Advanced Materials Research Institute§r"
+				"Carry these in your inventory: 64 Soulium Plates, 64 Fine Soulium Wire, 16 Etched Circuit Layers, 2 Sensors (HRV) and 16 Paper. Then open the Honkai Phenomena Research Institute and start the test there. It needs MAX power."
+				"Take your samples back after it. Only the Paper is used up."
+				"Research cost: 210 Research Points, or MAX Circuit × 2 and Steel Plate × 48 (a higher-tier institute can ask for more materials)."
+				"Research power: 128,849,018,880 EU/t (HRV), from your wireless grid. Any Research Institute."
+				"§b2. The new institute§r: Suprachronal Assembly Line · HDV Power. It is made from the old one. The structure needs 1,046 HDV Machine Casings."
+				"It is tier 2 and does two researches at a time."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · HRV (HDV), Ultradense Loadbearing Soulium · all shapes (HDV)"
+			]
+			icon: "hk3gtl:s02_matter_reconstruction_institute"
+			id: "4B5FDF3E5109ECC9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DB8D3A2972C66"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "The research, then the tier 2 institute"
+			tasks: [
+				{
+					icon: "hk3gtl:abyss_data_core"
+					id: "4B5A17A37D441B35"
+					tags: ["hk3gtl_quest_rn_ale"]
+					title: "Complete the Advanced Materials Research Institute project"
+					type: "custom"
+				}
+				{
+					consume_items: false
+					id: "4B5874C57132F8EC"
+					item: "hk3gtl:s02_matter_reconstruction_institute"
+					type: "item"
+				}
+			]
+			title: "Matter Reconstruction Research Institute"
+			x: 2.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5FDF3E5109ECC9"
+			]
+			description: [
+				"Put in: 8 Soulium Proto Mass, 8 Stabilized Soulium Proto Mass, 8 Soulium Data Substrate and 32 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"The QSV, QAV and IMV materials need this research."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+			]
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B5DA9B39AA3192A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-SSQ · Honkai Sample Spectrum Analysis Array · Programmed Circuit 27 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:soulium_data_substrate"
+					id: "4B57CD5C3173E28B"
+					tags: ["hk3gtl_quest_rn_ssq"]
+					title: "Complete Soulium quality control"
+					type: "custom"
+				}
+			]
+			title: "Soulium Quality Control"
+			x: 5.20d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B50CFC15772EED2"
+				"4B53882AB0A61FC3"
+				"4B58003BA8443879"
+				"4B5073B91DAA0A35"
+			]
+			description: [
+				"§bLow Volatility Lamination Resin§r: Soulium Precursor Preparation Vessel · HRV Power"
+				"Also gives: Spent Honkai Interface Carrier."
+				"§bLamination Busbar Carrier§r: Soulium Precision Processing Center · HRV Power"
+				"§bDielectric Edge Sealing Strip§r: Honkai-Resistant Coating Array · HRV Power"
+				"Also gives: Spent Honkai Interface Carrier."
+				"§bLaminate Registration Fixture§r: Assembler · HRV Power"
+				""
+				"§8Needs quests of other chapters: The five parts · HRV (HDV)"
+			]
+			icon: "hk3gtl:laminate_registration_fixture"
+			id: "4B56640615ADD916"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "What its first steps use up"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5FC8BCEDA5BCE7"
+					item: "hk3gtl:lamination_busbar_carrier"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 128L
+					id: "4B5B8EAB1B9ACEB3"
+					item: "hk3gtl:dielectric_edge_sealing_strip"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:nano_ceramic"
+					id: "4B5A7D7FBA727182"
+					tags: ["hk3gtl_quest_qsv_m03"]
+					title: "Complete one batch: Low-Volatility Laminating Resin"
+					type: "custom"
+				}
+				{
+					consume_items: false
+					id: "4B50BB9BD468659A"
+					item: "hk3gtl:laminate_registration_fixture"
+					type: "item"
+				}
+			]
+			title: "Before the new material · QSV"
+			x: 17.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5DA9B39AA3192A"
+				"4B56640615ADD916"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bSuperposed Laminate Matrix Process Intermediate 1§r: Soulium Precision Processing Center · HDV Power"
+				"Also gives: Spent Honkai Interface Carrier. Stays in the machine: Laminate Registration Fixture. Uses 64 HW/t."
+				"§bSuperposed Laminate Matrix Process Intermediate 2§r: Honkai-Resistant Coating Array · HDV Power"
+				"Also gives: Spent Lamination Resin. Stays in the machine: Laminate Registration Fixture. Uses 64 HW/t."
+				"§bSuperposed Laminate Matrix Process Intermediate 3§r: Soulium Polymerization Die Caster · HDV Power"
+				"Also gives: Stripped Lamination Busbar, Spent Lamination Resin. Stays in the machine: Laminate Registration Fixture. Uses 128 HW/t."
+				"§bSuperposed Laminate Matrix Billet§r: Soulium Precision Processing Center · HDV Power"
+				"Also gives: Spent Lamination Resin, Hot Honkai Coolant. Stays in the machine: Laminate Registration Fixture. Uses 64 HW/t."
+				"§bFaster way:§r with QSV power, the Processing Center does the pressing, the curing and the sizing in one step."
+			]
+			icon: "hk3gtl:superposed_laminate_matrix_billet"
+			id: "4B54A8CE765D81C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7D6B232FD07536"
+					item: "hk3gtl:superposed_laminate_matrix_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "4B58D11EFD0745C2"
+					item: "hk3gtl:superposed_laminate_matrix_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5DDE6144035B85"
+					item: "hk3gtl:superposed_laminate_matrix_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5B49EE76C91E5C"
+					item: "hk3gtl:superposed_laminate_matrix_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B54093A8FA8AFB4"
+					item: "hk3gtl:superposed_laminate_matrix_billet"
+					type: "item"
+				}
+			]
+			title: "Superposed Laminate Matrix Billet"
+			x: 20.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B54A8CE765D81C1"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bSuperposed Laminate Matrix Plate§r: Soulium Polymerization Die Caster · HDV Power"
+				"Also gives: Spent Lamination Resin. Stays in the machine: Laminate Registration Fixture. Uses 16 HW/t."
+				"§bSuperposed Laminate Matrix Rod§r: Soulium Precision Processing Center · HDV Power"
+				"Also gives: Spent Lamination Resin."
+				"§bSuperposed Laminate Matrix Frame Component§r: Assembler · HDV Power"
+				"Also gives: Spent Lamination Resin."
+				"§bSuperposed Laminate Matrix Ring§r: Soulium Precision Processing Center · HDV Power"
+				"§bSuperposed Laminate Matrix Foil§r: Soulium Precision Processing Center · HDV Power"
+				"Also gives: Spent Lamination Resin."
+				"§bSuperposed Laminate Matrix Composite Fine Wire§r: Soulium Precision Processing Center · HDV Power"
+			]
+			icon: "hk3gtl:superposed_laminate_matrix_fine_wire"
+			id: "4B599500704705FB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B593F405D5279AC"
+					item: "hk3gtl:superposed_laminate_matrix_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5B90815C4590F5"
+					item: "hk3gtl:superposed_laminate_matrix_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5B68B16AEF9BB0"
+					item: "hk3gtl:superposed_laminate_matrix_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5089FC82F95A9E"
+					item: "hk3gtl:superposed_laminate_matrix_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5331C2C708178E"
+					item: "hk3gtl:superposed_laminate_matrix_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5EF9361D2CA365"
+					item: "hk3gtl:superposed_laminate_matrix_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Superposed Laminate Matrix · all shapes"
+			x: 22.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5FD3C3095F875E"
+				"4B599500704705FB"
+			]
+			description: [
+				"Made in: Assembler · HDV Power"
+				"Also gives: Spent Lamination Resin, Spent Honkai Interface Carrier."
+				"Each one is built around 1 casing of the voltage before."
+				"§6Automate it:§r one of each HK3 machine takes about 624,000 of them in all. Each QCV Machine Casing also takes 1."
+				""
+				"§8Needs quests of other chapters: HDV Machine Casing (HDV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_qsv"
+			id: "4B531C5843C8CA9D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "763D1EAABDAA3F43"
+					item: "hk3gtl:voltage_machine_casing_qsv"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Wrap the HDV core with a laminate structure"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B591024F0301E44"
+					item: "hk3gtl:voltage_machine_casing_qsv"
+					type: "item"
+				}
+			]
+			title: "QSV Machine Casing"
+			x: 25.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B531C5843C8CA9D"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 QSV Machine Casing gives back 1 HDV Machine Casing, 16 plates, 2 frame components, 16 rings and 28 Superposed Laminate Matrix Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 64 scrap become 384 Recovered Fraction and 128 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Precision Processing Center, 64 Recovered Fraction and fresh material make 8 Superposed Laminate Matrix Process Intermediate 1 and 8 Superposed Laminate Matrix Process Intermediate 2. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Honkai Centrifugal Separation Center turns 128 tailings into 16 Ashes."
+				"§bAlso worth saving.§r The Processing Center repairs 32 Stripped Lamination Busbars into 24 Lamination Busbar Carriers. The Regeneration Tower gives back three quarters of the spent lamination resin."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:superposed_laminate_matrix_classified_scrap"
+			id: "4B5DEE87B3588CA4"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "1B69007E31243571"
+					item: "hk3gtl:superposed_laminate_matrix_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "QSV Recycling"
+			x: 0.00d
+			y: 9.20d
+		}
+		{
+			dependencies: [
+				"4B599500704705FB"
+			]
+			description: [
+				"§bQuantum Coherence Dielectric Film§r: Honkai-Resistant Coating Array · HDV Power"
+				"Uses 16 HW/t."
+				"§bQuantum Coherence Oriented Interconnect Mesh§r: Soulium Precision Processing Center · HDV Power"
+				"Uses 24 HW/t."
+				"§bQuantum Coherence Circuit Substrate§r: Assembler · HDV Power"
+				"Uses 32 HW/t."
+				"§bQuantum Coherence Printed Circuit Board§r: Chemical Bath · HDV Power"
+				"Also gives: Spent Honkai Etchant. Uses 8 HW/t."
+			]
+			icon: "hk3gtl:quantum_coherence_printed_circuit_board"
+			id: "4B58448C233249F4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5A7D21E799E97908"
+					item: "hk3gtl:quantum_coherence_printed_circuit_board"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "From the film to the finished board"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5E6DC38491AFCB"
+					item: "hk3gtl:quantum_coherence_dielectric_film"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B556739F4A60E75"
+					item: "hk3gtl:quantum_coherence_interconnect_mesh"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B54942156D109D0"
+					item: "hk3gtl:quantum_coherence_circuit_substrate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B57340DA8F5FD64"
+					item: "hk3gtl:quantum_coherence_printed_circuit_board"
+					type: "item"
+				}
+			]
+			title: "Quantum Coherence · circuit board"
+			x: 29.80d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5DDF0A75C1462D"
+			]
+			description: [
+				"§bQuantum Coherence Epitaxial Wafer§r: Assembler · HDV Power"
+				"Uses 48 HW/t."
+				"§bQuantum Coherence Logic Wafer§r: Laser Engraver · HDV Power"
+				"Stays in the machine: Circuit Lithography Mask. Uses 16 HW/t."
+				"§bQuantum Coherence RAM Wafer§r: Forming Press · HDV Power"
+				"Stays in the machine: Circuit Lithography Mask. Uses 24 HW/t."
+				"§bQuantum Coherence: Logic Die, RAM Chip§r: Cutter · HDV Power"
+				"Also gives: Hot Honkai Coolant."
+				"§bQuantum Coherence CPU§r: Circuit Assembly Line · HDV Power"
+				"Uses 64 HW/t."
+			]
+			icon: "hk3gtl:quantum_coherence_cpu"
+			id: "4B51D216A73E0342"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5A7DE3C7445428B4"
+					item: "hk3gtl:quantum_coherence_cpu"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Grow the wafer, cut it, then build the CPU"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5504B2C82E8404"
+					item: "hk3gtl:quantum_coherence_epitaxial_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B5E45EA1A574B73"
+					item: "hk3gtl:quantum_coherence_logic_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5976431D765933"
+					item: "hk3gtl:quantum_coherence_logic_die"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B55E125251B37CA"
+					item: "hk3gtl:quantum_coherence_ram_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5473AB8247EC8F"
+					item: "hk3gtl:quantum_coherence_ram_chip"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B533B52E560FA7E"
+					item: "hk3gtl:quantum_coherence_cpu"
+					type: "item"
+				}
+			]
+			title: "Quantum Coherence · chips and CPU"
+			x: 35.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B58448C233249F4"
+			]
+			description: [
+				"§bQuantum Coherence SMD: Capacitor, Diode, Resistor, Transistor, Inductor§r: Assembler · HDV Power"
+				"Uses 16 HW/t."
+				"§bQuantum Coherence SMD Functional Array§r: Circuit Assembly Line · HDV Power"
+				"Uses 24 HW/t."
+			]
+			icon: "hk3gtl:quantum_coherence_smd_array"
+			id: "4B5DDF0A75C1462D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5A7DB324BCD2E656"
+					item: "hk3gtl:quantum_coherence_smd_array"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "The small parts and the array that holds them"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5DB0AEA8A4BD30"
+					item: "hk3gtl:quantum_coherence_smd_capacitor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5CAD2D261EBC8E"
+					item: "hk3gtl:quantum_coherence_smd_diode"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B52A1C3B5D39A03"
+					item: "hk3gtl:quantum_coherence_smd_resistor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B52F25CE484CEC4"
+					item: "hk3gtl:quantum_coherence_smd_transistor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B54909C30EA9CD9"
+					item: "hk3gtl:quantum_coherence_smd_inductor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5A791F542E9C00"
+					item: "hk3gtl:quantum_coherence_smd_array"
+					type: "item"
+				}
+			]
+			title: "Quantum Coherence · SMD parts"
+			x: 32.40d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B58448C233249F4"
+				"4B5786FC3EEB8ACA"
+			]
+			description: [
+				"§bSeparated Phase Manifold§r: Precision Assembler · HDV Power"
+				"Also gives: Hot Honkai Coolant. Uses 16 HW/t."
+				"§bCoherence Isolation Interposer§r: Soulium Precision Processing Center · HDV Power"
+				"Also gives: Hot Honkai Coolant. Stays in the machine: Circuit Lithography Mask. Uses 32 HW/t."
+			]
+			icon: "hk3gtl:separated_phase_manifold"
+			id: "4B545B327CB61E76"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7D032CFEB6B30A"
+					item: "hk3gtl:coherence_isolation_interposer"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D9C10969554C1"
+					item: "hk3gtl:separated_phase_manifold"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5DEF123492E1B2"
+					item: "hk3gtl:coherence_isolation_interposer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B56625AF325540E"
+					item: "hk3gtl:separated_phase_manifold"
+					type: "item"
+				}
+			]
+			title: "Circuit components · QSV (2/2)"
+			x: 32.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B51D216A73E0342"
+				"4B545B327CB61E76"
+				"4B5A5BCCF8B2233C"
+			]
+			description: [
+				"Made in: Circuit Assembly Line · HDV Power"
+				"Uses 48 HW/t."
+				"Used for: Electric Motor (QSV), Electric Pump (QSV), Conveyor Module (QSV), Robot Arm (QSV) and 9 more."
+			]
+			icon: "hk3gtl:balanced_coherent_readout_tile"
+			id: "4B5B3D133C93EF51"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Pack paired sampling and background difference into modules"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "4B523B8E7E6D5363"
+					item: "hk3gtl:balanced_coherent_readout_tile"
+					type: "item"
+				}
+			]
+			title: "Balanced Coherent Readout Tile"
+			x: 37.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5B3D133C93EF51"
+			]
+			description: [
+				"Made in: Precision Assembler · HDV Power"
+				"Uses 32 HW/t."
+				"Used for: Electric Motor (QSV), Electric Piston (QSV), Electric Pump (QSV), Conveyor Module (QSV) and 2 more."
+			]
+			icon: "hk3gtl:active_quiet_bearing_cartridge"
+			id: "4B5A550E2AF96DEE"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Install an independent feedback support on the actuator"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5B6C7FAA65DD5A"
+					item: "hk3gtl:active_quiet_bearing_cartridge"
+					type: "item"
+				}
+			]
+			title: "Active Quiet Bearing Cartridge"
+			x: 40.20d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5B3D133C93EF51"
+			]
+			description: [
+				"§bRhythmic Coupling Processor Mainframe§r: Suprachronal Assembly Line · HDV Power"
+				"Used for: Cryogenic Pressure Header, Gaseous Honkai Detector, Imitation Thousand Realms Train, Imitation Thousand Realms Beacon, Imitation Divine Key Assembly Center and 2 more."
+				"§bHonkai Resonance Supercomputer§r: Circuit Assembly Line · HDV Power"
+				"Used for: Honkai Resonance Mainframe."
+				"§bQuantum Bridge Processor Assembly§r: Circuit Assembly Line · HDV Power"
+				"Used for: Quantum Bridge Supercomputer."
+				"§bQuantum Coherence Processor§r: Circuit Assembly Line · HDV Power"
+				"Used for: Sensor (QSV), Emitter (QSV), Field Generator (QSV), Electric Piston (QSV), Electric Pump (QSV) and 6 more."
+			]
+			icon: "hk3gtl:qsv_processor"
+			id: "4B5FB4B284823B4C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DFE4252C50EAE"
+					item: "hk3gtl:rhythmic_coupling_processor_mainframe"
+					type: "item"
+				}
+				{
+					id: "5A7D4083C77B9E1A"
+					item: "hk3gtl:honkai_resonance_computer"
+					type: "item"
+				}
+				{
+					id: "5A7DCAFCAB7036A7"
+					item: "hk3gtl:quantum_bridge_assembly"
+					type: "item"
+				}
+				{
+					id: "5A7DC1B08D128444"
+					item: "hk3gtl:qsv_processor"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "From the first processor to the mainframe"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B551DB7ACDC3625"
+					item: "hk3gtl:rhythmic_coupling_processor_mainframe"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B59AF5E7B62812B"
+					item: "hk3gtl:honkai_resonance_computer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B50239D6D6B0EC2"
+					item: "hk3gtl:quantum_bridge_assembly"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5CED6ED54A5108"
+					item: "hk3gtl:qsv_processor"
+					type: "item"
+				}
+			]
+			title: "Circuits · QSV (2/2)"
+			x: 40.20d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5A550E2AF96DEE"
+				"4B5FB4B284823B4C"
+				"4B5BF2B664146748"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (QSV)§r: Assembler · HDV Power"
+				"Used for: Electric Piston (QSV), Electric Pump (QSV), Conveyor Module (QSV), Robot Arm (QSV), Imitation Thousand Realms Train and 5 more."
+				"§bElectric Piston (QSV)§r: Assembler · HDV Power"
+				"Used for: Robot Arm (QSV), Imitation Thousand Realms Train, Imitation Thousand Realms Beacon, Imitation Divine Key Assembly Center, Honkai Phase Transition Generator and 1 more."
+				"§bElectric Pump (QSV)§r: Assembler · HDV Power"
+				"Used for: Cryogenic Pressure Header, Gaseous Honkai Detector, Imitation Thousand Realms Train, Imitation Thousand Realms Beacon, Imitation Divine Key Assembly Center and 3 more."
+				"§bConveyor Module (QSV)§r: Assembler · HDV Power"
+				"Used for: Conveyor Module (QCV)."
+				"§bRobot Arm (QSV)§r: Assembler · HDV Power"
+				"Used for: Imitation Thousand Realms Train, Imitation Thousand Realms Beacon, Imitation Divine Key Assembly Center, Honkai Phase Transition Generator, Robot Arm (QCV)."
+			]
+			icon: "hk3gtl:robot_arm_qsv"
+			id: "4B5A4C311E407536"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D7B0C16FA1662"
+					item: "hk3gtl:electric_motor_qsv"
+					type: "item"
+				}
+				{
+					id: "5A7D9365A175572A"
+					item: "hk3gtl:electric_piston_qsv"
+					type: "item"
+				}
+				{
+					id: "5A7D1CADA76122C5"
+					item: "hk3gtl:electric_pump_qsv"
+					type: "item"
+				}
+				{
+					id: "5A7DA19272EA85F3"
+					item: "hk3gtl:conveyor_module_qsv"
+					type: "item"
+				}
+				{
+					id: "5A7D45E262C3F084"
+					item: "hk3gtl:robot_arm_qsv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B55067D65085F4A"
+					item: "hk3gtl:electric_motor_qsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5623AA184042E6"
+					item: "hk3gtl:electric_piston_qsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B54F9EBC60BE62D"
+					item: "hk3gtl:electric_pump_qsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5E0CC4E98E38B8"
+					item: "hk3gtl:conveyor_module_qsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5A905A02CF6665"
+					item: "hk3gtl:robot_arm_qsv"
+					type: "item"
+				}
+			]
+			title: "The five parts · QSV"
+			x: 42.80d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5FB4B284823B4C"
+				"4B527B01CFCEA646"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (QSV)§r: Assembler · HDV Power"
+				"Used for: Field Generator (QSV), Cryogenic Pressure Header, Gaseous Honkai Detector, Imitation Thousand Realms Train, Imitation Thousand Realms Beacon and 4 more."
+				"§bEmitter (QSV)§r: Assembler · HDV Power"
+				"Used for: Field Generator (QSV), Gaseous Honkai Detector, Imitation Thousand Realms Train, Imitation Thousand Realms Beacon, Imitation Divine Key Assembly Center and 3 more."
+				"§bField Generator (QSV)§r: Assembler · HDV Power"
+				"Used for: Cryogenic Pressure Header, Gaseous Honkai Detector, Imitation Thousand Realms Train, Imitation Thousand Realms Beacon, Imitation Divine Key Assembly Center and 3 more."
+			]
+			icon: "hk3gtl:field_generator_qsv"
+			id: "4B51555675FC5DC0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DCA08101B8F74"
+					item: "hk3gtl:sensor_qsv"
+					type: "item"
+				}
+				{
+					id: "5A7DADC111375BB4"
+					item: "hk3gtl:emitter_qsv"
+					type: "item"
+				}
+				{
+					id: "5A7DAE81D9F705E6"
+					item: "hk3gtl:field_generator_qsv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B59D782A29B652E"
+					item: "hk3gtl:sensor_qsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5135CF8D9FFA7A"
+					item: "hk3gtl:emitter_qsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B55A3ADDF2D5B20"
+					item: "hk3gtl:field_generator_qsv"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · QSV"
+			x: 42.80d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5E4351A34E6E51"
+				"4B5FD3C3095F875E"
+				"4B524A7EBD920FBD"
+				"4B531C5843C8CA9D"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 2 · HDV Power"
+				"The structure needs 172,761 QSV Machine Casings. Once it runs, the research Enhanced Reality Stabilization can start."
+				"What it does: the Gaze of the Cocoon of Finality goes from 0 to 1,000. From 200, your researches get slower, down to half speed at 1,000. With MAX power, this machine halves the Gaze for the research machines in the chunks your team claimed, in the same dimension. Later, with an Imitation Oath Of Judah in it, it needs QSV power and removes 75%. A research of the IWV chapter asks you to run it this way. The command /hk3gaze status shows your Gaze."
+				""
+				"§8Needs quests of other chapters: HDV Machine Casing (HDV), Reactor Instrumentation Header (Reactors)"
+			]
+			icon: "hk3gtl:i36_honkai_reality_stability_anchor"
+			id: "4B5FE143B2CE31BD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D22E6820299D8"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Connect multi-point feedback into reality-stabilization equipment"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5C72E430C4E180"
+					item: "hk3gtl:i36_honkai_reality_stability_anchor"
+					type: "item"
+				}
+			]
+			title: "Honkai Reality Stabilization Anchor"
+			x: 2.60d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5BD9A686D81920"
+				"4B5BF2B664146748"
+				"4B527B01CFCEA646"
+				"4B57DC4F6BB9CE55"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · HDV Power"
+				"Upgrade the Liquid Honkai Detector with 4 Honkai Detector Calibration Reports and this chapter's parts, then install it in the matching Collection Tower."
+				""
+				"§8Needs quests of other chapters: Liquid Honkai Detector (HRV)"
+			]
+			icon: "hk3gtl:solid_honkai_detector"
+			id: "4B56099C65254689"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Full upgrade from the previous-tier detector"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B52F4D073CDEEF0"
+					item: "hk3gtl:solid_honkai_detector"
+					type: "item"
+				}
+			]
+			title: "Solid Honkai Detector"
+			x: 7.80d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B5FD3C3095F875E"
+				"4B56099C65254689"
+				"4B524A7EBD920FBD"
+				"4B531C5843C8CA9D"
+			]
+			description: [
+				"Made in: Assembler · HDV Power"
+				"The controller uses up 2 Solid Honkai Detectors, and one more stays in the tower. The structure needs 670 QSV and 465 HBV Machine Casings."
+				""
+				"§8Needs quests of other chapters: HDV Machine Casing (HDV), Reactor Instrumentation Header (Reactors)"
+			]
+			icon: "hk3gtl:i01_2_honkai_collection_tower"
+			id: "4B5407FE468C06F4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D179913C1A5D3"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Build separate lines for solid-state acquisition"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5A5BDA54B47F4E"
+					item: "hk3gtl:i01_2_honkai_collection_tower"
+					type: "item"
+				}
+			]
+			title: "Second-Order Honkai Energy Collection Tower"
+			x: 10.40d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5BD9A686D81920"
+			]
+			description: [
+				"Put in: 1 Honkai Crystal Seed and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Core Crystallization Chamber: Assembler, Programmed Circuit 2. Its structure needs 1,391 QSV Machine Casings."
+				"This chamber makes all the Imitation Cores. Each core also needs its own research."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+			]
+			icon: "hk3gtl:honkai_crystal_seed"
+			id: "4B5F2FBB98E65C9E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-CCE · Honkai Sample Spectrum Analysis Array · Programmed Circuit #1 (not consumed)"
+			tasks: [
+				{
+					id: "4B5A55D0C1A70002"
+					item: "hk3gtl:imitation_core_crystallization_chamber"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:honkai_crystal_seed"
+					id: "4B564984203AB291"
+					tags: ["hk3gtl_quest_rn_cce"]
+					title: "Complete Imitation Core Crystallization"
+					type: "custom"
+				}
+			]
+			title: "Imitation Core Crystallization"
+			x: 7.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5BD9A686D81920"
+			]
+			description: [
+				"Put in: 1 Etched Circuit Layer and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks better recipes for Circuit Encapsulation Parts and for the Imitation Cores. The QCV material needs it too."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+			]
+			icon: "hk3gtl:circuit_encapsulation_part"
+			id: "4B5407261AA82797"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-CPT · Honkai Sample Spectrum Analysis Array · Programmed Circuit #28 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:circuit_encapsulation_part"
+					id: "4B59B4E567513E34"
+					tags: ["hk3gtl_quest_rn_cpt"]
+					title: "Complete circuit packaging and operating condition testing"
+					type: "custom"
+				}
+			]
+			title: "Circuit Packaging and Operating Condition Testing"
+			x: 7.80d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5F2FBB98E65C9E"
+			]
+			description: [
+				"Put in: 1 Honkai Crystal Seed and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Rock Core, made in the Imitation Core Crystallization Chamber."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+			]
+			icon: "hk3gtl:imitation_rock_core"
+			id: "4B54FB191FF02254"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-GCA · Honkai Sample Spectrum Analysis Array · Programmed Circuit #7 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:imitation_rock_core"
+					id: "4B5410C4DC16EC16"
+					tags: ["hk3gtl_quest_rn_gca"]
+					title: "Complete the Imitation Rock Core"
+					type: "custom"
+				}
+			]
+			title: "Imitation Rock Core"
+			x: 10.40d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5BE03D48DB244E"
+				"4B5040611BF12E64"
+			]
+			description: [
+				"Put in: 2 Honkai Reference Samples and 2 Paper. Only the Paper is used up."
+				"It unlocks the Honkai Reality Stabilization Anchor and the Soulium Anchor Component. Make a few of these components in an Assembler: many later tests ask for one."
+				"Research cost: 90 Research Points, or MAX Circuit × 2 and Steel Plate × 32 (a higher-tier institute can ask for more materials)."
+				"Research power: 8,053,063,680 EU/t (HBV), from your wireless grid. Any Research Institute."
+				""
+				"§8Needs quests of other chapters: Liquid Honkai Energy Stabilization (HBV), Honkai Reference Sample (HCV)"
+			]
+			icon: "hk3gtl:soulium_anchor_component"
+			id: "4B5E4351A34E6E51"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-RAT · Honkai Sample Spectrum Analysis Array · Programmed Circuit 11 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:soulium_anchor_component"
+					id: "4B5E873D88DE2073"
+					tags: ["hk3gtl_quest_rn_rat"]
+					title: "Complete the Reality Stabilization Anchor Principle"
+					type: "custom"
+				}
+			]
+			title: "Reality Stabilization Anchor Principle"
+			x: 0.00d
+			y: 4.00d
+		}
+		{
+			dependencies: [
+				"4B5AFD2871AE846D"
+				"4B5FDF3E5109ECC9"
+			]
+			description: [
+				"Put in: 1 Soulium Data Substrate and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Solid Honkai Detector and the Second-Order Honkai Energy Collection Tower. You do not need solid Honkai Energy for this test."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Detector Calibration (HDV)"
+			]
+			icon: "hk3gtl:solid_honkai_detector"
+			id: "4B5BD9A686D81920"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-SSC · Honkai Sample Spectrum Analysis Array · Programmed Circuit #1 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:solid_honkai_detector"
+					id: "4B53CE09282E5F84"
+					tags: ["hk3gtl_quest_rn_ssc"]
+					title: "Complete solid-state Honkai Energy harvesting"
+					type: "custom"
+				}
+			]
+			title: "Solid-State Honkai Energy Harvesting"
+			x: 5.20d
+			y: 1.00d
+		}
+	]
+	subtitle: ["Voltage 5 of 16 after MAX"]
+	title: "QSV · Superposition Voltage"
+}

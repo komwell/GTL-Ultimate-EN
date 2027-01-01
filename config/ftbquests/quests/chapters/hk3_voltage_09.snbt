@@ -1,0 +1,1239 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_09"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_imv"
+	id: "4B5E36C9041AEDD0"
+	images: [
+		{
+			height: 8.42d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 15.91d
+			x: 5.30d
+			y: -0.20d
+		}
+		{
+			height: 1.55d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.40d
+			x: 5.30d
+			y: -4.60d
+		}
+		{
+			height: 4.68d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.64d
+			x: 18.90d
+			y: 0.00d
+		}
+		{
+			height: 1.14d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.13d
+			x: 18.90d
+			y: -2.80d
+		}
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 18.72d
+			x: 33.70d
+			y: 0.00d
+		}
+		{
+			height: 1.61d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 33.70d
+			y: -3.40d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 16.38d
+			x: 5.50d
+			y: 7.20d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 5.50d
+			y: 5.00d
+		}
+	]
+	order_index: 9
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "5A7D0DDDD70E31A8"
+			linked_quest: "4B58B6FC383BF579"
+			shape: "gear"
+			size: 2.0d
+			x: 10.60d
+			y: 0.00d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"4B5792CC8C53B87D"
+			]
+			description: [
+				"The new material is a ceramic. It starts as a paste, then it is heated, cooled and washed."
+				"This chapter also captures whole World Bubbles. Capture one in an empty vessel, then end it in the Real World Bubble Termination Reclaimer: two researches ask for it."
+			]
+			icon: "hk3gtl:voltage_machine_casing_qav"
+			id: "4B5B68B8C11CA404"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Phase-Transfer Ceramics and World Bubble Containment"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B59960B27978125"
+					item: "hk3gtl:voltage_machine_casing_qav"
+					type: "item"
+				}
+			]
+			title: "From QAV to IMV"
+			x: 0.00d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B54804DF6CCFEB5"
+				"4B5E86444626FE39"
+			]
+			description: [
+				"§bImaginary Topology Dielectric Film§r: Honkai-Resistant Coating Array · QAV Power"
+				"Uses 16 HW/t."
+				"§bImaginary Topology Oriented Interconnect Mesh§r: Soulium Precision Processing Center · QAV Power"
+				"Uses 24 HW/t."
+				"§bImaginary Topology Circuit Substrate§r: Assembler · QAV Power"
+				"Uses 32 HW/t."
+				"§bImaginary Topology Printed Circuit Board§r: Chemical Bath · QAV Power"
+				"Also gives: Spent Honkai Etchant. Uses 8 HW/t."
+				""
+				"§8Needs quests of other chapters: World Bubble Coordinate Analysis (QEV)"
+			]
+			icon: "hk3gtl:imaginary_topology_printed_circuit_board"
+			id: "4B51E08379C2635B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5A7D474A3E7E2AF6"
+					item: "hk3gtl:imaginary_topology_printed_circuit_board"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "From the film to the finished board"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B50F1BD2D822F94"
+					item: "hk3gtl:imaginary_topology_dielectric_film"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B504C1EBAB132A3"
+					item: "hk3gtl:imaginary_topology_interconnect_mesh"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B596E767771C7D1"
+					item: "hk3gtl:imaginary_topology_circuit_substrate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5F4991FD2C046D"
+					item: "hk3gtl:imaginary_topology_printed_circuit_board"
+					type: "item"
+				}
+			]
+			title: "Imaginary Topology · circuit board"
+			x: 27.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5AB7BD5FC938EE"
+			]
+			description: [
+				"§bImaginary Topology Epitaxial Wafer§r: Assembler · QAV Power"
+				"Uses 48 HW/t."
+				"§bImaginary Topology Logic Wafer§r: Laser Engraver · QAV Power"
+				"Stays in the machine: Circuit Lithography Mask. Uses 16 HW/t."
+				"§bImaginary Topology RAM Wafer§r: Forming Press · QAV Power"
+				"Stays in the machine: Circuit Lithography Mask. Uses 24 HW/t."
+				"§bImaginary Topology: Logic Die, RAM Chip§r: Cutter · QAV Power"
+				"Also gives: Hot Honkai Coolant."
+				"§bImaginary Topology CPU§r: Circuit Assembly Line · QAV Power"
+				"Uses 64 HW/t."
+			]
+			icon: "hk3gtl:imaginary_topology_cpu"
+			id: "4B588700D5979D78"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5A7DA4A6AA05B03D"
+					item: "hk3gtl:imaginary_topology_cpu"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Grow the wafer, cut it, then build the CPU"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5BFD2809E8F55D"
+					item: "hk3gtl:imaginary_topology_epitaxial_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B58FAB0A9D488B6"
+					item: "hk3gtl:imaginary_topology_logic_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B579B4A6C23B50B"
+					item: "hk3gtl:imaginary_topology_logic_die"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5521115E0ED31A"
+					item: "hk3gtl:imaginary_topology_ram_wafer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5AD842DF808041"
+					item: "hk3gtl:imaginary_topology_ram_chip"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B53330DB67AF695"
+					item: "hk3gtl:imaginary_topology_cpu"
+					type: "item"
+				}
+			]
+			title: "Imaginary Topology · chips and CPU"
+			x: 32.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B51E08379C2635B"
+			]
+			description: [
+				"§bImaginary Topology SMD: Capacitor, Diode, Resistor, Transistor, Inductor§r: Assembler · QAV Power"
+				"Uses 16 HW/t."
+				"§bImaginary Topology SMD Functional Array§r: Circuit Assembly Line · QAV Power"
+				"Uses 24 HW/t."
+			]
+			icon: "hk3gtl:imaginary_topology_smd_array"
+			id: "4B5AB7BD5FC938EE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5A7D7D40E2CEB801"
+					item: "hk3gtl:imaginary_topology_smd_array"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "The small parts and the array that holds them"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5375D23ADB76A5"
+					item: "hk3gtl:imaginary_topology_smd_capacitor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B55440325D26631"
+					item: "hk3gtl:imaginary_topology_smd_diode"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B511EBF4BFEFD87"
+					item: "hk3gtl:imaginary_topology_smd_resistor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B58B96B63E99C84"
+					item: "hk3gtl:imaginary_topology_smd_transistor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5FEC31FDF7E98B"
+					item: "hk3gtl:imaginary_topology_smd_inductor"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B591EC0F3CFFA19"
+					item: "hk3gtl:imaginary_topology_smd_array"
+					type: "item"
+				}
+			]
+			title: "Imaginary Topology · SMD parts"
+			x: 29.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B588700D5979D78"
+				"4B5B6BFD76C82E31"
+			]
+			description: [
+				"§bQuench Recovery Coldblock§r: Precision Assembler · QAV Power"
+				"Also gives: Hot Honkai Coolant. Uses 48 HW/t."
+				"§bImaginary Phase Boundary Die§r: Soulium Precision Processing Center · QAV Power"
+				"Also gives: Hot Honkai Coolant. Stays in the machine: Circuit Lithography Mask. Uses 64 HW/t."
+				"§bPhase Transition Protocol Core§r: Circuit Assembly Line · QAV Power"
+				"Uses 112 HW/t."
+				"§bPhase Isolated Actuator Shell§r: Precision Assembler · QAV Power"
+				"Uses 64 HW/t."
+				""
+				"§8Needs quests of other chapters: Circuits · QAV (QAV)"
+			]
+			icon: "hk3gtl:quench_recovery_coldblock"
+			id: "4B5271D0B2788189"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7D2C704BCB0CFA"
+					item: "hk3gtl:imaginary_phase_boundary_die"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D0BD783B6C567"
+					item: "hk3gtl:phase_transition_protocol_core"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D2984A0019EB0"
+					item: "hk3gtl:phase_isolated_actuator_shell"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D41923825FCF4"
+					item: "hk3gtl:quench_recovery_coldblock"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B53BB465D5F82EE"
+					item: "hk3gtl:imaginary_phase_boundary_die"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B54095E48B25CCE"
+					item: "hk3gtl:phase_transition_protocol_core"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5029EBA7A9D7DD"
+					item: "hk3gtl:phase_isolated_actuator_shell"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5CE2AFAD53CB8E"
+					item: "hk3gtl:quench_recovery_coldblock"
+					type: "item"
+				}
+			]
+			title: "Circuit components · IMV"
+			x: 35.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5271D0B2788189"
+			]
+			description: [
+				"§bQuantum Interference Processor Mainframe§r: Suprachronal Assembly Line · QAV Power"
+				"Uses 320 HW/t."
+				"§bEntanglement Anchor Supercomputer§r: Circuit Assembly Line · QAV Power"
+				"Uses 224 HW/t."
+				"§bImaginary Anchoring Processor Assembly§r: Circuit Assembly Line · QAV Power"
+				"Uses 160 HW/t."
+				"§bImaginary Reconstruction Processor§r: Circuit Assembly Line · QAV Power"
+				"Uses 128 HW/t."
+			]
+			icon: "hk3gtl:imv_processor"
+			id: "4B56A2A62D5DD2F1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D71B1533F68D4"
+					item: "hk3gtl:quantum_interference_processor_mainframe"
+					type: "item"
+				}
+				{
+					id: "5A7D47463479E2F4"
+					item: "hk3gtl:entanglement_anchor_computer"
+					type: "item"
+				}
+				{
+					id: "5A7D9CFD11AA4404"
+					item: "hk3gtl:imaginary_anchoring_assembly"
+					type: "item"
+				}
+				{
+					id: "5A7D4AFEA519F151"
+					item: "hk3gtl:imv_processor"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "From the first processor to the mainframe"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B524854D008581B"
+					item: "hk3gtl:quantum_interference_processor_mainframe"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B573492C44912E9"
+					item: "hk3gtl:entanglement_anchor_computer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5C95114BBD672E"
+					item: "hk3gtl:imaginary_anchoring_assembly"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5836B4CBCF50FB"
+					item: "hk3gtl:imv_processor"
+					type: "item"
+				}
+			]
+			title: "Circuits · IMV"
+			x: 37.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B56A2A62D5DD2F1"
+				"4B563E5F7F702155"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (IMV)§r: Assembler · QAV Power"
+				"Used for: World Matter Seed, Electric Motor (ICV), Simulated World Bubble Stability Controller, Simulated World Bubble Termination and Recovery Machine, Simulated World Bubble Constructor and 5 more."
+				"§bElectric Piston (IMV)§r: Assembler · QAV Power"
+				"Used for: Electric Piston (ICV), Simulated World Bubble Stability Controller, Simulated World Bubble Termination and Recovery Machine, Simulated World Bubble Constructor, Unmanned Cross-World Route Relay Station and 1 more."
+				"§bElectric Pump (IMV)§r: Assembler · QAV Power"
+				"Used for: World Matter Seed, Seeded World Lattice Cartridge, Electric Pump (ICV), Simulated World Bubble Stability Controller, Simulated World Bubble Termination and Recovery Machine and 2 more."
+				"§bConveyor Module (IMV)§r: Assembler · QAV Power"
+				"Used for: Conveyor Module (ICV)."
+				"§bRobot Arm (IMV)§r: Assembler · QAV Power"
+				"Used for: World Matter Seed, Robot Arm (ICV), Simulated World Bubble Stability Controller, Simulated World Bubble Termination and Recovery Machine, Simulated World Bubble Constructor and 1 more."
+				""
+				"§8Needs quests of other chapters: The five parts · QAV (QAV)"
+			]
+			icon: "hk3gtl:robot_arm_imv"
+			id: "4B5A9A6838F5C653"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D8530818DC137"
+					item: "hk3gtl:electric_motor_imv"
+					type: "item"
+				}
+				{
+					id: "5A7DF5241451CFE0"
+					item: "hk3gtl:electric_piston_imv"
+					type: "item"
+				}
+				{
+					id: "5A7DB99ABF8F8C35"
+					item: "hk3gtl:electric_pump_imv"
+					type: "item"
+				}
+				{
+					id: "5A7D8BD7E3263DF7"
+					item: "hk3gtl:conveyor_module_imv"
+					type: "item"
+				}
+				{
+					id: "5A7DEB0DE6A3014A"
+					item: "hk3gtl:robot_arm_imv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5F5ED00125EAC4"
+					item: "hk3gtl:electric_motor_imv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5AD46058F68E8A"
+					item: "hk3gtl:electric_piston_imv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B555113F909AE70"
+					item: "hk3gtl:electric_pump_imv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5E0EAF633338A7"
+					item: "hk3gtl:conveyor_module_imv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B591A04EC376C7B"
+					item: "hk3gtl:robot_arm_imv"
+					type: "item"
+				}
+			]
+			title: "The five parts · IMV"
+			x: 40.20d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B56A2A62D5DD2F1"
+				"4B524A0412C3A425"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (IMV)§r: Assembler · QAV Power"
+				"Used for: World Matter Seed, Seeded World Lattice Cartridge, Sensor (ICV), Simulated World Bubble Stability Controller, Simulated World Bubble Termination and Recovery Machine and 3 more."
+				"§bEmitter (IMV)§r: Assembler · QAV Power"
+				"Used for: World Matter Seed, Emitter (ICV), Simulated World Bubble Stability Controller, Simulated World Bubble Termination and Recovery Machine, Simulated World Bubble Constructor and 2 more."
+				"§bField Generator (IMV)§r: Assembler · QAV Power"
+				"Used for: World Matter Seed, Seeded World Lattice Cartridge, Field Generator (ICV), Simulated World Bubble Stability Controller, Simulated World Bubble Termination and Recovery Machine and 2 more."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · QAV (QAV)"
+			]
+			icon: "hk3gtl:field_generator_imv"
+			id: "4B5B509C3E1D5776"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D68A343968142"
+					item: "hk3gtl:sensor_imv"
+					type: "item"
+				}
+				{
+					id: "5A7D942CE2B3EA36"
+					item: "hk3gtl:emitter_imv"
+					type: "item"
+				}
+				{
+					id: "5A7DA450B7856DD6"
+					item: "hk3gtl:field_generator_imv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B50662F6BD7D2BF"
+					item: "hk3gtl:sensor_imv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5410A7438A547F"
+					item: "hk3gtl:emitter_imv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B58CA2E11B19CC4"
+					item: "hk3gtl:field_generator_imv"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · IMV"
+			x: 40.20d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5DE9FBF4314D00"
+			]
+			description: [
+				"§bPhase Transfer Ceramic Sol§r: Soulium Precursor Preparation Vessel · QAV Power"
+				"Uses 64 HW/t."
+				"§bPhase Boundary Ceramic Nucleant§r: Soulium Precision Processing Center · QAV Power"
+				"Uses 64 HW/t."
+				""
+				"§8Needs quests of other chapters: Anchored Superlattice Structure · all shapes (QAV)"
+			]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B58995F28EDFECA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "What its first steps use up"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5BBD7A77DD0D72"
+					item: "hk3gtl:phase_boundary_ceramic_nucleant"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:nano_ceramic"
+					id: "4B57F404242595FF"
+					tags: ["hk3gtl_quest_imv_n02"]
+					title: "Complete 1 batch: Phase Transfer Ceramic Sol"
+					type: "custom"
+				}
+			]
+			title: "Before the new material · IMV"
+			x: 15.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B58995F28EDFECA"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bImaginary Phase Transfer Ceramic Process Intermediate 1§r: Soulium Precursor Preparation Vessel · QAV Power"
+				"Also gives: Spent Soulium Solvent. Uses 320 HW/t."
+				"§bImaginary Phase Transfer Ceramic Process Intermediate 2§r: Supercritical Crafting Unit · QAV Power"
+				"Uses 384 HW/t."
+				"§bImaginary Phase Transfer Ceramic Process Intermediate 3§r: Large Chemical Reactor · QAV Power"
+				"Also gives: Hot Honkai Coolant, Unrecoverable Process Effluent. Uses 320 HW/t."
+				"§bImaginary Phase Transfer Ceramic Billet§r: Honkai-Resistant Coating Array · QAV Power"
+				"Also gives: Spent Honkai Interface Carrier. Uses 256 HW/t."
+			]
+			icon: "hk3gtl:imaginary_phase_transfer_ceramic_billet"
+			id: "4B52A27A5FFE5740"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7D61E8B00B9667"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B55C15E04903FDC"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B57914D81F76BA8"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5DCA7BFE4540B5"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5409CD289CE6E7"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_billet"
+					type: "item"
+				}
+			]
+			title: "Imaginary Phase Transfer Ceramic Billet"
+			x: 17.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B52A27A5FFE5740"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bImaginary Phase Transfer Ceramic: Plate, Rod, Frame Component, Ring, Foil, Composite Fine Wire§r: Soulium Precision Processing Center · QAV Power"
+				"Stays in the machine: Soulium Microstructure Template. Uses 224 HW/t."
+			]
+			icon: "hk3gtl:imaginary_phase_transfer_ceramic_fine_wire"
+			id: "4B5E86444626FE39"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B50EC9E77FA2EA1"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5E7FC954A24BD4"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B52D4A5D6348BDE"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5102FDDC78A940"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B50A4A97643A15E"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B585BF6AD907B44"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Imaginary Phase Transfer Ceramic · all shapes"
+			x: 20.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5E86444626FE39"
+				"4B5792CC8C53B87D"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · QAV Power"
+				"Also gives: Hot Honkai Coolant. Uses 448 HW/t."
+				"Each one is built around 1 casing of the voltage before."
+				"§6Automate it:§r one of each HK3 machine takes about 1,560,000 of them in all. Each ICV Machine Casing also takes 1."
+				""
+				"§8Needs quests of other chapters: QAV Machine Casing (QAV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_imv"
+			id: "4B5B197DD2CD1C96"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "5A49A6A1A85DB08A"
+					item: "hk3gtl:voltage_machine_casing_imv"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Install the ceramic working layer into the IMV casing"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B55472AA8782F13"
+					item: "hk3gtl:voltage_machine_casing_imv"
+					type: "item"
+				}
+			]
+			title: "IMV Machine Casing"
+			x: 22.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5B197DD2CD1C96"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 IMV Machine Casing gives back 1 QAV Machine Casing, 16 plates, 2 frame components, 16 rings and 28 Imaginary Phase Transfer Ceramic Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 64 scrap become 384 Recovered Fraction and 128 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Precision Processing Center, 64 Recovered Fraction and fresh material make 16 Imaginary Phase Transfer Ceramic Process Intermediate 1. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Fluid Solidifier turns 128 tailings into 16 Ashes."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:imaginary_phase_transfer_ceramic_classified_scrap"
+			id: "4B532C29B77787DE"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "55E81AE933528E85"
+					item: "hk3gtl:imaginary_phase_transfer_ceramic_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "IMV Recycling"
+			x: 0.00d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B53AFBD8F5499DB"
+				"4B563E5F7F702155"
+				"4B524A0412C3A425"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · QAV Power"
+				"The empty vessels, the capture machine and the Large Honkai Reactor need it."
+				""
+				"§8Needs quests of other chapters: The five parts · QAV (QAV), Sensor, Emitter, Field Generator · QAV (QAV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:differential_containment_liner"
+			id: "4B589702DC029F9A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Attach independent pressure monitoring to containment lining"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B53FE64FCC43820"
+					item: "hk3gtl:differential_containment_liner"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_imv_f01"]
+					type: "item"
+				}
+			]
+			title: "Differential Containment Liner"
+			x: 2.20d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B5BC0B208AF6B1C"
+				"4B563E5F7F702155"
+				"4B524A0412C3A425"
+				"4B5792CC8C53B87D"
+				"4B589702DC029F9A"
+				"4B5B197DD2CD1C96"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 2 · QAV Power"
+				"It closes a World Bubble in an empty vessel."
+				"The structure needs 596,727 IMV Machine Casings."
+				""
+				"§8Needs quests of other chapters: The five parts · QAV (QAV), Sensor, Emitter, Field Generator · QAV (QAV), QAV Machine Casing (QAV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:i27_world_bubble_capture_array"
+			id: "4B527B4505AD67DB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Connect the container, containment field, and leak isolation"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B52D945A28A8DBC"
+					item: "hk3gtl:i27_world_bubble_capture_array"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_imv_k27"]
+					type: "item"
+				}
+			]
+			title: "World Bubble Capture Array"
+			x: 4.40d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B5278C607A98950"
+				"4B589702DC029F9A"
+				"4B5B197DD2CD1C96"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 3 · QAV Power"
+				"It ends a captured World Bubble and gives back materials."
+				"The structure needs 725,292 IMV Machine Casings."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:i28_world_bubble_termination_reclaimer"
+			id: "4B5AE7672501970C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Leave an independent outlet for real World Bubble recovery"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B50C961B28A76E4"
+					item: "hk3gtl:i28_world_bubble_termination_reclaimer"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_imv_k28"]
+					type: "item"
+				}
+			]
+			title: "Real World Bubble Termination Reclaimer"
+			x: 6.60d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B53AFBD8F5499DB"
+				"4B563E5F7F702155"
+				"4B524A0412C3A425"
+				"4B589702DC029F9A"
+			]
+			description: [
+				"Made in: Imitation Divine Key Assembly Center · QAV Power"
+				"Combine Differential Containment Liners and Imitation Binding Cores in the Imitation Divine Key Assembly Center. Once ready, pass the empty vessel to the real World Bubble capture pipeline."
+				""
+				"§8Needs quests of other chapters: The five parts · QAV (QAV), Sensor, Emitter, Field Generator · QAV (QAV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:empty_bubble_containment_vessel"
+			id: "4B50F95FD0FE0059"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Build the empty container first, then prepare for capture"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5B68CD5220E7C6"
+					item: "hk3gtl:empty_bubble_containment_vessel"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_imv_g04"]
+					type: "item"
+				}
+			]
+			title: "Empty Bubble Containment Vessel"
+			x: 8.80d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B5278C607A98950"
+				"4B589702DC029F9A"
+			]
+			description: [
+				"Made in: Imitation Divine Key Assembly Center · QAV Power"
+				"Ending a World Bubble uses up one, for real and simulated bubbles."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:bubble_termination_charge"
+			id: "4B5D57814FE4D3C3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Provide independent manufacturing source for termination devices"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B535716C01E7C80"
+					item: "hk3gtl:bubble_termination_charge"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_imv_g06"]
+					type: "item"
+				}
+			]
+			title: "Bubble Termination Charge"
+			x: 11.00d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B5B96C20B5486BC"
+			]
+			description: [
+				"Put in: 1 Honkai Crystal Seed and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Binding Core, made in the Imitation Core Crystallization Chamber."
+				"Research cost: 580 research points, or HDV Circuit × 4, Tungstensteel Plate × 56 (a higher-tier institute can ask for more materials)."
+				"Research power: 515,396,075,520 EU/t (HDV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Enhanced Reality Stabilization (QCV)"
+			]
+			icon: "hk3gtl:imitation_binding_core"
+			id: "4B5FE4E54508ABEF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-BCA · Honkai Sample Spectrum Analysis Array · Programmed Circuit 8 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:imitation_binding_core"
+					id: "4B592C34BDB52288"
+					tags: ["hk3gtl_quest_rn_bca"]
+					title: "Complete the Imitation Binding Core"
+					type: "custom"
+				}
+			]
+			title: "Imitation Binding Core"
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5FE4E54508ABEF"
+				"4B5128436BF42BF8"
+			]
+			description: [
+				"Put in: 1 Imitation Binding Core and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Oath Of Judah. Make one later: the research World Maintenance Experiment needs it."
+				"Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,061,584,302,080 EU/t (QSV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Divine Key Housing (QCV)"
+			]
+			icon: "hk3gtl:imitation_oath_of_judah"
+			id: "4B5A928D87B43C2A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-JOK · Imitation Divine Key Assembly Center · Programmed Circuit #12 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:imitation_oath_of_judah"
+					id: "4B5254FFD16D98DD"
+					tags: ["hk3gtl_quest_rn_jok"]
+					title: "Complete the Imitation Oath of Judah"
+					type: "custom"
+				}
+			]
+			title: "Imitation Oath Of Judah (research)"
+			x: 2.60d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5A928D87B43C2A"
+				"4B54804DF6CCFEB5"
+			]
+			description: [
+				"Put in: 1 Failed Containment Shell and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First make a Failed Containment Shell in the Soulium Precision Processing Center with Programmed Circuit 5."
+				"It unlocks the Differential Containment Liner in the same machine, then the Empty Bubble Containment Vessel in the Imitation Divine Key Assembly Center."
+				"Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (a higher-tier institute can ask for more materials)."
+				"Research power: 131,941,395,333,120 EU/t (QAV), from your wireless grid. Institute: tier 3 or higher."
+				""
+				"§8Needs quests of other chapters: World Bubble Coordinate Analysis (QEV)"
+			]
+			icon: "hk3gtl:empty_bubble_containment_vessel"
+			id: "4B53AFBD8F5499DB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-BCC · Imitation Divine Key Assembly Center · Programmed Circuit 9 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:empty_bubble_containment_vessel"
+					id: "4B5661ABCCE3B38A"
+					tags: ["hk3gtl_quest_rn_bcc"]
+					title: "Complete the World Bubble Constraint Vessel"
+					type: "custom"
+				}
+			]
+			title: "World Bubble Constraint Vessel"
+			x: 5.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B53AFBD8F5499DB"
+				"4B59A732020238B2"
+				"4B50F95FD0FE0059"
+			]
+			description: [
+				"Put in: 1 Empty Bubble Containment Vessel and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the World Bubble Capture Array, which puts a whole World Bubble in a vessel."
+				"Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (a higher-tier institute can ask for more materials)."
+				"Research power: 131,941,395,333,120 EU/t (QAV), from your wireless grid. Institute: tier 3 or higher."
+				""
+				"§8Needs quests of other chapters: Unmanned World Bubble Mining (QAV)"
+			]
+			icon: "hk3gtl:sealed_real_world_bubble"
+			id: "4B5BC0B208AF6B1C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-WBC · Imitation Divine Key Assembly Center · Programmed Circuit 15 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:sealed_real_world_bubble"
+					id: "4B5093BC8C71942A"
+					tags: ["hk3gtl_quest_rn_wbc"]
+					title: "Complete Full Capture of Real World Bubble"
+					type: "custom"
+				}
+			]
+			title: "Full Capture of Real World Bubble (research)"
+			x: 7.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B527B4505AD67DB"
+			]
+			description: [
+				"Put an Empty Bubble Containment Vessel, 8 Soulium Anchor Components, 2 Process Gas Filters, a located World Bubble and Bubble Confinement Medium in the World Bubble Capture Array."
+				"Keep the Sealed Real World Bubble: the next machine ends it. The next research needs this capture once."
+			]
+			icon: "hk3gtl:sealed_real_world_bubble"
+			id: "4B5E2B16BECEA3F2"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "World Bubble Capture Array · Programmed Circuit 1 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:sealed_real_world_bubble"
+					id: "4B509E3A5AB5D77F"
+					tags: ["hk3gtl_quest_existing_world_bubble_capture"]
+					title: "Complete 1 batch: Full Real World Bubble Capture"
+					type: "custom"
+				}
+			]
+			title: "Full Capture of Real World Bubble"
+			x: 0.00d
+			y: 2.00d
+		}
+		{
+			dependencies: [
+				"4B5E2B16BECEA3F2"
+			]
+			description: [
+				"Put in: 1 Spatial Calibration Module and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Real World Bubble Termination Reclaimer and the Bubble Termination Charge."
+				"Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (a higher-tier institute can ask for more materials)."
+				"Research power: 131,941,395,333,120 EU/t (QAV), from your wireless grid. Institute: tier 3 or higher."
+			]
+			icon: "hk3gtl:world_matter_seed"
+			id: "4B5278C607A98950"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-WTR · Imitation Divine Key Assembly Center · Programmed Circuit 16 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:world_matter_seed"
+					id: "4B55923277BE872A"
+					tags: ["hk3gtl_quest_rn_wtr"]
+					title: "Complete Real World Bubble Termination & Recycling"
+					type: "custom"
+				}
+			]
+			title: "Real World Bubble Termination & Recycling (research)"
+			x: 2.60d
+			y: 1.00d
+		}
+	]
+	subtitle: ["Voltage 9 of 16 after MAX"]
+	title: "IMV · Imaginary Voltage"
+}

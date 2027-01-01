@@ -1,0 +1,1330 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_08"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_qav"
+	id: "4B54B990B6155A8C"
+	images: [
+		{
+			height: 10.30d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 27.85d
+			x: 10.40d
+			y: 0.00d
+		}
+		{
+			height: 1.61d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 10.40d
+			y: -5.20d
+		}
+		{
+			height: 4.68d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.64d
+			x: 29.10d
+			y: 0.00d
+		}
+		{
+			height: 1.14d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.13d
+			x: 29.10d
+			y: -2.80d
+		}
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.59d
+			x: 40.00d
+			y: 0.00d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 40.00d
+			y: -3.40d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 26.68d
+			x: 9.90d
+			y: 8.20d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 9.90d
+			y: 6.00d
+		}
+	]
+	order_index: 8
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4B533F2846778D65"
+			]
+			description: [
+				"Made in: Imitation Divine Key Assembly Center · QSV Power"
+				"Stays in the machine: Cryogenic Pressure Header."
+				"It is one of the Divine Keys, made from the Divine Key Housing and the Imitation Rock Core."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:imitation_star_of_eden"
+			id: "4B5E53F8300CA9AF"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Complete final packaging for the Imitation Rock Core"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5FD1840FDFBA4F"
+					item: "hk3gtl:imitation_star_of_eden"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_imitation_star_of_eden"]
+					type: "item"
+				}
+			]
+			title: "Imitation Star Of Eden"
+			x: 0.00d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B5E49064FACFD59"
+			]
+			description: [
+				"Use the existing Imitation Hyperion Blueprint as the master copy, feeding in substrate, paper, and analytical reagent. The master and the Prospecting Payload Cartridge are not consumed, while spent reagent is collected separately. The quest requires two blueprints."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:imitation_hyperion_blueprint"
+			id: "4B5BF1D51D97F209"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Place both the original blueprint and the copy in your inventory"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "4B57A94BBCE313AD"
+					item: "hk3gtl:imitation_hyperion_blueprint"
+					only_from_crafting: false
+					type: "item"
+				}
+			]
+			title: "Copy the Imitation Hyperion Blueprint"
+			x: 2.20d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B55C2FACF1A9B92"
+				"4B5B36362C6BF5DA"
+			]
+			description: [
+				"Process the Soulium data substrate with the Imitation Thunder Core in the assembly center to produce polarized electromagnetic material. The research Roaring Thunder Superconducting Electromagnetic Pivot needs this batch to be done once."
+				""
+				"§8Needs quests of other chapters: Imitation Cores (QCV), Imitation Divine Key Assembly Center (QCV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:polarized_electromagnetic_material"
+			id: "4B5BD6FAD33255FB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Obtain polarized materials from the Imitation Thunder Core"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5827533612C0C8"
+					item: "hk3gtl:polarized_electromagnetic_material"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_electromagnetic_worktest"]
+					type: "item"
+				}
+			]
+			title: "Electromagnetic response working conditions"
+			x: 4.40d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B5B36362C6BF5DA"
+				"4B5D1CE0C0DE0001"
+			]
+			description: [
+				"Process the Soulium data substrate with the Imitation Ice Core to obtain deep-cryogenic condensed material. The research Permafrost Ultra-Low Temperature Condensation needs this batch to be done once."
+				""
+				"§8Needs quests of other chapters: Imitation Ice Core (QCV), Imitation Divine Key Assembly Center (QCV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:cryogenic_condensed_material"
+			id: "4B538067A289069C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Preparation of cryogenic samples and temperature control recording"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5D41D5CE9B9482"
+					item: "hk3gtl:cryogenic_condensed_material"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_cryogenic_worktest"]
+					type: "item"
+				}
+			]
+			title: "Cryogenic condensation working conditions"
+			x: 6.60d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B55C2FACF1A9B92"
+				"4B5B36362C6BF5DA"
+			]
+			description: [
+				"Treat a Soulium Data Substrate with the Imitation Flame Core to obtain extreme-casting material. The researches Calamity Flame Stellar Forging and Ultimate Reactor Engineering need it."
+				""
+				"§8Needs quests of other chapters: Imitation Cores (QCV), Imitation Divine Key Assembly Center (QCV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:extreme_casting_material"
+			id: "4B537DFEF740AACB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Preparation of precursor materials required for extremely hot processing"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B543E8C83FD9E54"
+					item: "hk3gtl:extreme_casting_material"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_flame_worktest"]
+					type: "item"
+				}
+			]
+			title: "Extreme casting conditions"
+			x: 8.80d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B533F2846778D65"
+			]
+			description: [
+				"Use the Imitation Rock Core as tooling to record compression and release responses for Fallen Star research. The Soulium data substrate is returned intact."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B574F1B6BD2B7AE"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Imitation Divine Key Assembly Center · Programmed Circuit #6 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:soulium_data_substrate"
+					id: "4B5B8A1181104688"
+					tags: ["hk3gtl_quest_existing_compression_worktest"]
+					title: "Complete one batch: Gravitational Compression Regime"
+					type: "custom"
+				}
+			]
+			title: "Gravitational compression conditions"
+			x: 11.00d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B55C2FACF1A9B92"
+				"4B5B36362C6BF5DA"
+			]
+			description: [
+				"Use the Imitation Wind Core as tooling to collect hot coolant. The substrate is returned intact; the transport and heat-exchange records are needed for the research Longwind Ideal Fluid Circulation."
+				""
+				"§8Needs quests of other chapters: Imitation Cores (QCV), Imitation Divine Key Assembly Center (QCV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:soulium_data_substrate"
+			id: "4B582C794236C289"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Imitation Divine Key Assembly Center · Programmed Circuit #18 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:soulium_data_substrate"
+					id: "4B5EF3912EC2F10A"
+					tags: ["hk3gtl_quest_existing_flow_worktest"]
+					title: "Complete one batch: Fluid Transport Operating Condition"
+					type: "custom"
+				}
+			]
+			title: "Fluid transport conditions"
+			x: 13.20d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B54804DF6CCFEB5"
+				"4B5A3E4A2B3E1509"
+			]
+			description: [
+				"Send the spatial calibration module, data substrate, and packages into the Imitation Thousand Realms Train and connect a stable transport medium. Keep the Cryogenic Pressure Header as tooling to craft the Hyperion Navigation Module."
+				""
+				"§8Needs quests of other chapters: World Bubble Coordinate Analysis (QEV), Imitation Thousand Realms Train (QCV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:hyperion_navigation_module"
+			id: "4B5A997BBB8B2A33"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Fabricate a Hyperion Navigation Module in the Imitation Thousand Realms Train"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5A324A4A928572"
+					item: "hk3gtl:hyperion_navigation_module"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_train_navigation_module"]
+					type: "item"
+				}
+			]
+			title: "Train Navigation Module Working Conditions"
+			x: 15.40d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B58834EE21DFE00"
+				"4B58488BA5061858"
+			]
+			description: [
+				"In the World Bubble Coordinate Analysis Center, put in 1 Spatial Probe and 4 Soulium Data Substrates. The World Model Carrier and the Quadrature Phase Receiver stay in the machine."
+				"It finds a World Bubble to mine. The research Unmanned World Bubble Mining needs this batch once."
+				""
+				"§8Needs quests of other chapters: Spatial Probe (QEV), World Bubble Coordinate Analysis Center (QEV)"
+			]
+			icon: "hk3gtl:spatial_calibration_module"
+			id: "4B5B4A3512E04E63"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Connect probe observations to available target coordinates"
+			tasks: [
+				{
+					icon: "hk3gtl:spatial_calibration_module"
+					id: "4B51E5C75C89902C"
+					tags: ["hk3gtl_quest_existing_coordinate_solution" "hk3_batch_industrial_coordinate_solution"]
+					title: "Complete one batch: Formal World Bubble Coordinate Solving"
+					type: "custom"
+				}
+			]
+			title: "Formal World Bubble Coordinate Solving"
+			x: 0.00d
+			y: -3.00d
+		}
+		{
+			dependencies: [
+				"4B575076D5F34203"
+			]
+			description: [
+				"The new material is held by small cables pulled in three directions: make the cables first."
+				"This chapter also starts the mining of World Bubbles. A World Bubble can be mined only once, so find a new one for each mission."
+			]
+			icon: "hk3gtl:voltage_machine_casing_qev"
+			id: "4B5062E5553D873F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Three-Axis Anchoring and Unmanned Mining"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5AE2157B821EDE"
+					item: "hk3gtl:voltage_machine_casing_qev"
+					type: "item"
+				}
+			]
+			title: "From QEV to QAV"
+			x: 0.00d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5DE9FBF4314D00"
+				"4B56A3DE443E58AA"
+			]
+			description: [
+				"§bTriaxial Anchor Interposer§r: Soulium Precision Processing Center · QEV Power"
+				"Also gives: Hot Honkai Coolant. Stays in the machine: Circuit Lithography Mask. Uses 56 HW/t."
+				"§bAnchored Hermetic Feedthrough§r: Precision Assembler · QEV Power"
+				"Also gives: Hot Honkai Coolant. Uses 40 HW/t."
+				"§bReference Frame Anchor Decoder§r: Circuit Assembly Line · QEV Power"
+				"Uses 96 HW/t."
+				"§bAnchor Gap Positioner§r: Precision Assembler · QEV Power"
+				"Uses 56 HW/t."
+				""
+				"§8Needs quests of other chapters: Circuits · QEV (QEV)"
+			]
+			icon: "hk3gtl:anchored_hermetic_feedthrough"
+			id: "4B5CD42AFC17A634"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7D1DEFBF7E9762"
+					item: "hk3gtl:triaxial_anchor_interposer"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DB0AF352C1EAC"
+					item: "hk3gtl:reference_frame_anchor_decoder"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D510039F506B2"
+					item: "hk3gtl:anchor_gap_positioner"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DD232981BD3F4"
+					item: "hk3gtl:anchored_hermetic_feedthrough"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B59BFBEF1588A80"
+					item: "hk3gtl:triaxial_anchor_interposer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B5A34289BF60F4A"
+					item: "hk3gtl:reference_frame_anchor_decoder"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B53ACACDCC89F13"
+					item: "hk3gtl:anchor_gap_positioner"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B5184B5CA348C3C"
+					item: "hk3gtl:anchored_hermetic_feedthrough"
+					type: "item"
+				}
+			]
+			title: "Circuit components · QAV"
+			x: 37.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5CD42AFC17A634"
+			]
+			description: [
+				"§bQuantum Coherence Mainframe§r: Suprachronal Assembly Line · QEV Power"
+				"Used for: Bubble Termination Charge, Empty Bubble Containment Vessel, Imaginary Reconstruction Processor, Phase Transition Protocol Core, Large Honkai Reactor and 11 more."
+				"§bQuantum Interference Supercomputer§r: Circuit Assembly Line · QEV Power"
+				"Used for: Quantum Interference Processor Mainframe."
+				"§bEntanglement Anchor Processor Assembly§r: Circuit Assembly Line · QEV Power"
+				"Used for: Entanglement Anchor Supercomputer."
+				"§bImaginary Anchoring Processor§r: Circuit Assembly Line · QEV Power"
+				"Used for: Imaginary Anchoring Processor Assembly."
+			]
+			icon: "hk3gtl:imaginary_anchoring_processor"
+			id: "4B5B6BFD76C82E31"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DEBA5621412E0"
+					item: "hk3gtl:qav_processor_mainframe"
+					type: "item"
+				}
+				{
+					id: "5A7DDAFABDE049CA"
+					item: "hk3gtl:quantum_interference_computer"
+					type: "item"
+				}
+				{
+					id: "5A7D57ACB37A1D05"
+					item: "hk3gtl:entanglement_anchor_assembly"
+					type: "item"
+				}
+				{
+					id: "5A7DB7792C3DCF8D"
+					item: "hk3gtl:imaginary_anchoring_processor"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "From the first processor to the mainframe"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B577660E366234F"
+					item: "hk3gtl:qav_processor_mainframe"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B50C86974F9FAB6"
+					item: "hk3gtl:quantum_interference_computer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5DDEBCC9CA5B8B"
+					item: "hk3gtl:entanglement_anchor_assembly"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B566E99F43FA103"
+					item: "hk3gtl:imaginary_anchoring_processor"
+					type: "item"
+				}
+			]
+			title: "Circuits · QAV"
+			x: 40.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5B6BFD76C82E31"
+				"4B5953B3CED349F0"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (QAV)§r: Assembler · QEV Power"
+				"Used for: Bubble Termination Charge, Empty Bubble Containment Vessel, Large Honkai Reactor, Real World Bubble Termination Reclaimer, World Bubble Capture Array and 5 more."
+				"§bElectric Piston (QAV)§r: Assembler · QEV Power"
+				"Used for: Large Honkai Reactor, Real World Bubble Termination Reclaimer, World Bubble Capture Array, Robot Arm (QAV), Electric Piston (IMV)."
+				"§bElectric Pump (QAV)§r: Assembler · QEV Power"
+				"Used for: Bubble Termination Charge, Empty Bubble Containment Vessel, Large Honkai Reactor, Real World Bubble Termination Reclaimer, World Bubble Capture Array and 2 more."
+				"§bConveyor Module (QAV)§r: Assembler · QEV Power"
+				"Used for: Conveyor Module (IMV)."
+				"§bRobot Arm (QAV)§r: Assembler · QEV Power"
+				"Used for: Bubble Termination Charge, Empty Bubble Containment Vessel, Large Honkai Reactor, Real World Bubble Termination Reclaimer, World Bubble Capture Array and 1 more."
+				""
+				"§8Needs quests of other chapters: The five parts · QEV (QEV)"
+			]
+			icon: "hk3gtl:robot_arm_qav"
+			id: "4B563E5F7F702155"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D8FB94D34E21B"
+					item: "hk3gtl:electric_motor_qav"
+					type: "item"
+				}
+				{
+					id: "5A7D05AE37F41BAB"
+					item: "hk3gtl:electric_piston_qav"
+					type: "item"
+				}
+				{
+					id: "5A7DF042CCEE11AD"
+					item: "hk3gtl:electric_pump_qav"
+					type: "item"
+				}
+				{
+					id: "5A7DF7CEBB6B237A"
+					item: "hk3gtl:conveyor_module_qav"
+					type: "item"
+				}
+				{
+					id: "5A7D94E1FBBE1BCE"
+					item: "hk3gtl:robot_arm_qav"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B548ED6F37B46D1"
+					item: "hk3gtl:electric_motor_qav"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B50D68A7741F404"
+					item: "hk3gtl:electric_piston_qav"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B50E64A0F68598B"
+					item: "hk3gtl:electric_pump_qav"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B57635B600737C5"
+					item: "hk3gtl:conveyor_module_qav"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5660402E12DB5B"
+					item: "hk3gtl:robot_arm_qav"
+					type: "item"
+				}
+			]
+			title: "The five parts · QAV"
+			x: 42.60d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5B6BFD76C82E31"
+				"4B5B09F891F81B91"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (QAV)§r: Assembler · QEV Power"
+				"Used for: Bubble Termination Charge, Empty Bubble Containment Vessel, Large Honkai Reactor, Real World Bubble Termination Reclaimer, World Bubble Capture Array and 3 more."
+				"§bEmitter (QAV)§r: Assembler · QEV Power"
+				"Used for: Bubble Termination Charge, Empty Bubble Containment Vessel, Large Honkai Reactor, Real World Bubble Termination Reclaimer, World Bubble Capture Array and 2 more."
+				"§bField Generator (QAV)§r: Assembler · QEV Power"
+				"Used for: Bubble Termination Charge, Empty Bubble Containment Vessel, Large Honkai Reactor, Real World Bubble Termination Reclaimer, World Bubble Capture Array and 2 more."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · QEV (QEV)"
+			]
+			icon: "hk3gtl:field_generator_qav"
+			id: "4B524A0412C3A425"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D3D2500B51C48"
+					item: "hk3gtl:sensor_qav"
+					type: "item"
+				}
+				{
+					id: "5A7DC5CC54896A4B"
+					item: "hk3gtl:emitter_qav"
+					type: "item"
+				}
+				{
+					id: "5A7D15338586F9B0"
+					item: "hk3gtl:field_generator_qav"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5609D485AB466C"
+					item: "hk3gtl:sensor_qav"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B56B0C321FC2618"
+					item: "hk3gtl:emitter_qav"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5B4943DFDE0FFB"
+					item: "hk3gtl:field_generator_qav"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · QAV"
+			x: 42.60d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5B5E09A6EE0493"
+				"4B575076D5F34203"
+			]
+			description: [
+				"§bAnchor Stress Transfer Grout§r: Soulium Precursor Preparation Vessel · QEV Power"
+				"Uses 64 HW/t."
+				"§bTriaxial Anchor Tendon§r: Soulium Precision Processing Center · QEV Power"
+				"Uses 64 HW/t."
+				""
+				"§8Needs quests of other chapters: Paired Entangled Lattice · all shapes (QEV), QEV Machine Casing (QEV)"
+			]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B5113D26D467BBB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "What its first steps use up"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B56DA1A67C5544E"
+					item: "hk3gtl:triaxial_anchor_tendon"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:nano_ceramic"
+					id: "4B54AA41B4E909BD"
+					tags: ["hk3gtl_quest_qav_n02"]
+					title: "Complete one batch: Anchor-Cable Stress-Transfer Grouting"
+					type: "custom"
+				}
+			]
+			title: "Before the new material · QAV"
+			x: 25.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5113D26D467BBB"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bAnchored Superlattice Structure Process Intermediate 1§r: Honkai-Resistant Coating Array · QEV Power"
+				"Also gives: Spent Honkai Interface Carrier. Uses 256 HW/t."
+				"§bAnchored Superlattice Structure Process Intermediate 2§r: Soulium Polymerization Die Caster · QEV Power"
+				"Uses 320 HW/t."
+				"§bAnchored Superlattice Structure Process Intermediate 3§r: Supercritical Crafting Unit · QEV Power"
+				"Uses 320 HW/t."
+				"§bAnchored Superlattice Structure Billet§r: Soulium Precision Processing Center · QEV Power"
+				"Also gives: Hot Honkai Coolant. Uses 192 HW/t."
+			]
+			icon: "hk3gtl:anchored_superlattice_structure_billet"
+			id: "4B55F2097B59F62F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7D399B895B7923"
+					item: "hk3gtl:anchored_superlattice_structure_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B59EDA760F3F9FB"
+					item: "hk3gtl:anchored_superlattice_structure_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B59C066A2270512"
+					item: "hk3gtl:anchored_superlattice_structure_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B572FC46BC594E2"
+					item: "hk3gtl:anchored_superlattice_structure_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B518F9D350AD360"
+					item: "hk3gtl:anchored_superlattice_structure_billet"
+					type: "item"
+				}
+			]
+			title: "Anchored Superlattice Structure Billet"
+			x: 27.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B55F2097B59F62F"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bAnchored Superlattice Structure: Plate, Rod, Frame Component, Ring, Foil, Composite Fine Wire§r: Soulium Precision Processing Center · QEV Power"
+				"Stays in the machine: Soulium Microstructure Template. Uses 192 HW/t."
+			]
+			icon: "hk3gtl:anchored_superlattice_structure_fine_wire"
+			id: "4B5DE9FBF4314D00"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B59460D13A3AD8F"
+					item: "hk3gtl:anchored_superlattice_structure_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5CED751D0DB2E2"
+					item: "hk3gtl:anchored_superlattice_structure_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5D07C270975AF9"
+					item: "hk3gtl:anchored_superlattice_structure_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5EB5C508606A86"
+					item: "hk3gtl:anchored_superlattice_structure_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B54BA20B3C28518"
+					item: "hk3gtl:anchored_superlattice_structure_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B5E9981E66405A8"
+					item: "hk3gtl:anchored_superlattice_structure_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Anchored Superlattice Structure · all shapes"
+			x: 30.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5DE9FBF4314D00"
+				"4B575076D5F34203"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · QEV Power"
+				"Also gives: Hot Honkai Coolant. Uses 384 HW/t."
+				"Each one is built around 1 casing of the voltage before."
+				"§6Automate it:§r one of each HK3 machine takes about 1,070,000 of them in all. Each IMV Machine Casing also takes 1."
+				""
+				"§8Needs quests of other chapters: QEV Machine Casing (QEV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_qav"
+			id: "4B5792CC8C53B87D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "7764D3F9B908BFD4"
+					item: "hk3gtl:voltage_machine_casing_qav"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Install the triaxial load-bearing structure into the complete QEV casing"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5E90920AEE95EA"
+					item: "hk3gtl:voltage_machine_casing_qav"
+					type: "item"
+				}
+			]
+			title: "QAV Machine Casing"
+			x: 33.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5792CC8C53B87D"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 QAV Machine Casing gives back 1 QEV Machine Casing, 16 plates, 2 frame components, 16 rings and 28 Anchored Superlattice Structure Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 64 scrap become 384 Recovered Fraction and 128 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Precision Processing Center, 64 Recovered Fraction and fresh material make 16 Anchored Superlattice Structure Process Intermediate 1. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Fluid Solidifier turns 128 tailings into 16 Ashes."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:anchored_superlattice_structure_classified_scrap"
+			id: "4B519447EE37117D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "7EFBCD59B2004D29"
+					item: "hk3gtl:anchored_superlattice_structure_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "QAV Recycling"
+			x: 17.60d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B5953B3CED349F0"
+				"4B5B09F891F81B91"
+				"4B54804DF6CCFEB5"
+			]
+			description: [
+				"§b1. The research: Unmanned Operating Unit Assembly§r"
+				"RN-UAA · Honkai Sample Spectrum Analysis Array · Programmed Circuit #2 (not consumed)"
+				"Put in: 1 Unprogrammed Nanobot and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Prospecting Payload Cartridge, the Unmanned Resource Probe and the Industrial Work Drone."
+				"Research cost: 1790 research points, or QEV Circuit × 6 and Naquadah Alloy Plate × 80 (a higher-tier institute can ask for more materials)."
+				"Research power: 32,985,348,833,280 EU/t (QEV), from your wireless grid. Institute: tier 3 or higher."
+				"§b2. The cartridge§r: Nanorobot Assembly Array · QEV Power. The probes, the drones and the mining machine use it."
+				""
+				"§8Needs quests of other chapters: The five parts · QEV (QEV), Sensor, Emitter, Field Generator · QEV (QEV), World Bubble Coordinate Analysis (QEV)"
+			]
+			icon: "hk3gtl:prospecting_payload_cartridge"
+			id: "4B520DD98472FB32"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Pack sampling, operation, and return storage together"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B549D2518BDAACB"
+					item: "hk3gtl:prospecting_payload_cartridge"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:industrial_work_drone"
+					id: "4B560E7AFD01E071"
+					tags: ["hk3gtl_quest_rn_uaa"]
+					title: "Complete unmanned operating unit assembly"
+					type: "custom"
+				}
+			]
+			title: "Prospecting Payload Cartridge"
+			x: 0.00d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B59A732020238B2"
+				"4B575076D5F34203"
+				"4B5792CC8C53B87D"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 1 · QEV Power"
+				"The structure needs 292,636 QAV Machine Casings, and between 3,500 and 5,300 of each casing from HBV to QEV. The mining missions need QAV power."
+				""
+				"§8Needs quests of other chapters: QEV Machine Casing (QEV)"
+			]
+			icon: "hk3gtl:i26_world_bubble_unmanned_mining_dispatch"
+			id: "4B50A56F1F891F7F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7DF11EF809FD2F"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Manage access and payload for unmanned missions"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B515E981393FBA2"
+					item: "hk3gtl:i26_world_bubble_unmanned_mining_dispatch"
+					type: "item"
+				}
+			]
+			title: "World Bubble Unmanned Mining Dispatch"
+			x: 7.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5CB334EBC7110A"
+			]
+			description: [
+				"§b1. The research: Legacy Technology Analysis§r"
+				"RN-LTA · Honkai Sample Spectrum Analysis Array · Programmed Circuit #31 (not consumed)"
+				"Put in: 1 World Mining Legacy Record and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"Each mining mission brings back 1 World Mining Legacy Record. Use the first one here."
+				"It unlocks the Legacy Technology Reverse Engineering Laboratory."
+				"Research cost: 1790 research points, or QEV Circuit × 6 and Naquadah Alloy Plate × 80 (a higher-tier institute can ask for more materials)."
+				"Research power: 32,985,348,833,280 EU/t (QEV), from your wireless grid. Institute: tier 3 or higher."
+				"§b2. The machine§r: Assembler · Programmed Circuit 2 · QEV Power. The structure needs 776,283 QAV Machine Casings."
+			]
+			icon: "hk3gtl:i32_relic_technology_reverse_laboratory"
+			id: "4B5CA50A7DDB3C98"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D2F564C768237"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Prepare disassembly and inspection equipment for the legacy components brought back"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B56A45B166597CD"
+					item: "hk3gtl:i32_relic_technology_reverse_laboratory"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:reverse_engineering_specimen"
+					id: "4B503D52DC07630C"
+					tags: ["hk3gtl_quest_rn_lta"]
+					title: "Complete legacy technology analysis"
+					type: "custom"
+				}
+			]
+			title: "Legacy Technology Reverse Engineering Laboratory"
+			x: 13.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B520DD98472FB32"
+				"4B58834EE21DFE00"
+			]
+			description: [
+				"Made in: Nanorobot Assembly Array · Programmed Circuit 2 · QEV Power"
+				"Each mining mission uses one, and gives back a worn one."
+				"The research Unmanned World Bubble Mining needs one to be built first."
+				""
+				"§8Needs quests of other chapters: Spatial Probe (QEV)"
+			]
+			icon: "hk3gtl:unmanned_resource_probe"
+			id: "4B5DF7A3DE7C0765"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Add sampling and return storage to the spatial probe"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B585900D48A925A"
+					item: "hk3gtl:unmanned_resource_probe"
+					type: "item"
+				}
+			]
+			title: "Unmanned Resource Probe"
+			x: 2.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5DF7A3DE7C0765"
+			]
+			description: [
+				"Made in: Nanorobot Assembly Array · Programmed Circuit 3 · QEV Power"
+				"It is made from the Unmanned Resource Probe. The research Unmanned Unit Refurbishment needs one, and the research of the Wonder W11 too."
+			]
+			icon: "hk3gtl:industrial_work_drone"
+			id: "4B583CD45E971C47"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Install actual actuators on the detection platform"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5F60206F090C85"
+					item: "hk3gtl:industrial_work_drone"
+					type: "item"
+				}
+			]
+			title: "Industrial Work Drone"
+			x: 5.20d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B5CA50A7DDB3C98"
+			]
+			description: ["Put the World Mining Legacy Records of your missions in the Legacy Technology Reverse Engineering Laboratory to make this specimen. Keep an output for the spent reagent."]
+			hide_dependency_lines: true
+			icon: "hk3gtl:reverse_engineering_specimen"
+			id: "4B587E7100C837E4"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Turn real mining legacy data into research samples"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5269111434FFF2"
+					item: "hk3gtl:reverse_engineering_specimen"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_reverse_engineering_specimen"]
+					type: "item"
+				}
+			]
+			title: "Reverse Engineering Specimen"
+			x: 19.80d
+			y: 8.20d
+		}
+		{
+			dependencies: [
+				"4B50A56F1F891F7F"
+			]
+			description: [
+				"Put a located World Bubble, an Unmanned Resource Probe and a Spatial Probe in the World Bubble Unmanned Mining Dispatch. It needs QAV Power."
+				"Each mission uses up the World Bubble and gives a large pack of resources and 1 World Mining Legacy Record."
+				"§6Keep mining:§r each mission has only 1 chance in 20 to bring back a Ship Engineering Archive, and the Hyperion needs one. Several World Bubbles can be mined at the same time."
+			]
+			icon: "hk3gtl:worn_resource_probe"
+			id: "4B5CB334EBC7110A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Each mining run consumes one located World Bubble"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B594FB4E932FD43"
+					item: "hk3gtl:worn_resource_probe"
+					only_from_crafting: false
+					tags: ["hk3gtl_quest_existing_unmanned_mining_dispatch"]
+					type: "item"
+				}
+			]
+			title: "Unmanned Real World Bubble Mining"
+			x: 10.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5CA50A7DDB3C98"
+			]
+			description: [
+				"You need a §bShip Engineering Archive§r. For now only the mining missions give it, with 1 chance in 20 each time, so mine many World Bubbles."
+				"Put in: 1 Ship Engineering Archive, 2 Soulium Data Substrates, 4 Paper and 250 mB of Honkai Analysis Reagent. They are used up."
+				"You get the Imitation Hyperion Blueprint. The next researches lead to the ship."
+				"Research cost: 1790 research points, or QEV Circuit × 6 and Naquadah Alloy Plate × 80 (a higher-tier institute can ask for more materials)."
+				"Research power: 32,985,348,833,280 EU/t (QEV), from your wireless grid. Institute: tier 3 or higher."
+			]
+			icon: "hk3gtl:imitation_hyperion_blueprint"
+			id: "4B5E49064FACFD59"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-HBD · Legacy Technology Reverse Engineering Laboratory · Programmed Circuit 18 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:imitation_hyperion_blueprint"
+					id: "4B5E990386559768"
+					tags: ["hk3gtl_quest_rn_hbd"]
+					title: "Complete Imitation Hyperion blueprint analysis"
+					type: "custom"
+				}
+			]
+			title: "Imitation Hyperion Blueprint Analysis"
+			x: 15.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5E49064FACFD59"
+			]
+			description: [
+				"Put in: 1 Soulium Data Substrate and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the hull parts of the Hyperion, in the Soulium Precision Processing Center with Programmed Circuit 4."
+				"Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (a higher-tier institute can ask for more materials)."
+				"Research power: 131,941,395,333,120 EU/t (QAV), from your wireless grid. Institute: tier 3 or higher."
+			]
+			icon: "hk3gtl:hyperion_keel_segment"
+			id: "4B581DA378E5DC04"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-HCC · Honkai Sample Spectrum Analysis Array · Programmed Circuit 3 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:hyperion_keel_segment"
+					id: "4B5E9260570B61F6"
+					tags: ["hk3gtl_quest_rn_hcc"]
+					title: "Complete Imitation Ship Hull Components"
+					type: "custom"
+				}
+			]
+			title: "Imitation Ship Hull Components"
+			x: 18.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B581DA378E5DC04"
+			]
+			description: [
+				"Put in: 1 Hyperion Navigation Module and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"First make one batch of hull parts in the Soulium Precision Processing Center with Programmed Circuit 4. It also gives the Hyperion Navigation Module of this test."
+				"You can build the full ship later. It has its own quest in The fifteen Wonders, and the end of HK3 needs it."
+				"Research cost: 2160 Research Points, or QAV Circuit × 6 and Naquadah Alloy Plate × 88 (a higher-tier institute can ask for more materials)."
+				"Research power: 131,941,395,333,120 EU/t (QAV), from your wireless grid. Institute: tier 3 or higher."
+			]
+			icon: "hk3gtl:hyperion_navigation_module"
+			id: "4B50C826B7C24906"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-HVI · Imitation Divine Key Assembly Center · Programmed Circuit 11 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:hyperion_navigation_module"
+					id: "4B5A8CF9B4FC6FD6"
+					tags: ["hk3gtl_quest_rn_hvi"]
+					title: "Complete Imitation Ship System Integration"
+					type: "custom"
+				}
+			]
+			title: "Imitation Ship System Integration"
+			x: 20.80d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B54FB191FF02254"
+				"4B5128436BF42BF8"
+			]
+			description: [
+				"Put in: 1 Imitation Rock Core and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the Imitation Star Of Eden."
+				"Research cost: 760 Research Points, or QSV Circuit × 4 and Tungstensteel Plate × 64 (a higher-tier institute can ask for more materials)."
+				"Research power: 2,061,584,302,080 EU/t (QSV), from your wireless grid. Institute: tier 2 or higher."
+				""
+				"§8Needs quests of other chapters: Imitation Rock Core (QSV), Divine Key Housing (QCV)"
+			]
+			icon: "hk3gtl:imitation_star_of_eden"
+			id: "4B533F2846778D65"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-SEK · Imitation Divine Key Assembly Center · Programmed Circuit 13 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:imitation_star_of_eden"
+					id: "4B57FE9050FFF2DE"
+					tags: ["hk3gtl_quest_rn_sek"]
+					title: "Complete the Imitation Star of Eden"
+					type: "custom"
+				}
+			]
+			title: "Imitation Star Of Eden (research)"
+			x: 0.00d
+			y: 3.00d
+		}
+		{
+			dependencies: [
+				"4B5B4A3512E04E63"
+				"4B5DF7A3DE7C0765"
+			]
+			description: [
+				"Put in: 1 Spatial Probe and 2 Paper. Also leave 1 Honkai Reference Sample in the machine. Only the Paper is used up."
+				"It unlocks the World Bubble Unmanned Mining Dispatch. Each located World Bubble can be mined only once."
+				"Research cost: 1790 research points, or QEV Circuit × 6 and Naquadah Alloy Plate × 80 (a higher-tier institute can ask for more materials)."
+				"Research power: 32,985,348,833,280 EU/t (QEV), from your wireless grid. Institute: tier 3 or higher."
+			]
+			icon: "hk3gtl:unmanned_resource_probe"
+			id: "4B59A732020238B2"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "RN-UED · Nanorobot Assembly Array · Programmed Circuit #4 (not consumed)"
+			tasks: [
+				{
+					icon: "hk3gtl:unmanned_resource_probe"
+					id: "4B5C2015930B181B"
+					tags: ["hk3gtl_quest_rn_ued"]
+					title: "Complete unmanned World Bubble mining"
+					type: "custom"
+				}
+			]
+			title: "Unmanned World Bubble Mining"
+			x: 5.20d
+			y: -1.00d
+		}
+	]
+	subtitle: ["Voltage 8 of 16 after MAX"]
+	title: "QAV · Anchoring Voltage"
+}

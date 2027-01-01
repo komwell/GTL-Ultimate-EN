@@ -1,0 +1,915 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "hk3_voltage_14"
+	group: "5A7D000000000001"
+	icon: "hk3gtl:voltage_machine_casing_wsv"
+	id: "4B5F2B889F6CCDEA"
+	images: [
+		{
+			height: 8.42d
+			image: "gtl_ultimate:textures/quests/zone_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.87d
+			x: 4.00d
+			y: -0.20d
+		}
+		{
+			height: 1.17d
+			image: "gtl_ultimate:textures/quests/title_machines.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.36d
+			x: 4.00d
+			y: -4.60d
+		}
+		{
+			height: 4.68d
+			image: "gtl_ultimate:textures/quests/zone_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 12.64d
+			x: 16.30d
+			y: 0.00d
+		}
+		{
+			height: 1.14d
+			image: "gtl_ultimate:textures/quests/title_material.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.13d
+			x: 16.30d
+			y: -2.80d
+		}
+		{
+			height: 6.08d
+			image: "gtl_ultimate:textures/quests/zone_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 9.59d
+			x: 27.20d
+			y: 0.00d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_circuits.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 27.20d
+			y: -3.40d
+		}
+		{
+			height: 3.28d
+			image: "gtl_ultimate:textures/quests/zone_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 16.38d
+			x: 5.50d
+			y: 7.20d
+		}
+		{
+			height: 0.88d
+			image: "gtl_ultimate:textures/quests/title_side.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: true
+			rotation: 0.0d
+			width: 7.02d
+			x: 5.50d
+			y: 5.00d
+		}
+	]
+	order_index: 14
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{
+			id: "5A7D196F67B46407"
+			linked_quest: "4B55100945DBD11C"
+			shape: "gear"
+			size: 2.0d
+			x: 5.40d
+			y: 0.00d
+		}
+		{
+			id: "5A7D3A83330A586F"
+			linked_quest: "4B5F14AA951C38A6"
+			shape: "gear"
+			size: 2.0d
+			x: 8.00d
+			y: 0.00d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"4B52E449306ED7FC"
+				"4B5137DC6ACD7AAC"
+			]
+			description: [
+				"Check the result of Finite-Step Calculation in the Civilization Engineering Acceptance Center with Programmed Circuit 11: put in an Analyzed Honkai Sample, Soulium Data Substrates and Paper."
+				""
+				"§8Needs quests of other chapters: Finite-Step Calculation (ICV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:honkai_reference_sample"
+			id: "4B591448503FE870"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Independently verify calculation results and halt status"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_reference_sample"
+					id: "4B596BDD2C7F5AC9"
+					tags: ["hk3gtl_quest_existing_bounded_result_verification" "hk3_batch_industrial_bounded_result_verification"]
+					title: "Complete one batch: Finite-Step Result Verification"
+					type: "custom"
+				}
+			]
+			title: "Finite-Step Result Verification"
+			x: 0.00d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B55EF1E9B3DACDA"
+				"4B5ACDE76D49906A"
+			]
+			description: [
+				"Process a Honkai Reference Sample in the Legacy Technology Reverse Engineering Laboratory with Programmed Circuit 9. The two calculations of this batch disagree: the next quest checks them again."
+				""
+				"§8Needs quests of other chapters: Civilization Cognition Dome Project (Wonders), W03 · Imaginary Anchor (Wonders)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:analyzed_honkai_sample"
+			id: "4B5132710E761772"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Read the same sample in two ways"
+			tasks: [
+				{
+					icon: "hk3gtl:analyzed_honkai_sample"
+					id: "4B521F4F7FD7240B"
+					tags: ["hk3gtl_quest_existing_contradictory_source_sampling" "hk3_batch_industrial_contradictory_source_sampling"]
+					title: "Complete one batch: Discrepancy Source Sampling"
+					type: "custom"
+				}
+			]
+			title: "Discrepancy Source Sampling"
+			x: 2.20d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B5132710E761772"
+			]
+			description: [
+				"In the Legacy Technology Reverse Engineering Laboratory, process the Analyzed Honkai Sample of the last quest with Programmed Circuit 11. The CIV chapter then compares both results."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:honkai_reference_sample"
+			id: "4B5446D7FAF60899"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Calculate the same sample once more"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_reference_sample"
+					id: "4B5C8F0E53DD06F0"
+					tags: ["hk3gtl_quest_existing_contradiction_sample_retest" "hk3_batch_industrial_contradiction_sample_retest"]
+					title: "Complete one batch: Independent Retest of Conflicting Sample"
+					type: "custom"
+				}
+			]
+			title: "Independent Retest of Conflicting Sample"
+			x: 4.40d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B54661355BC87B1"
+				"4B55EF1E9B3DACDA"
+			]
+			description: [
+				"Keep the Civilization Energy Dispatch Hub formed and chunk-loaded. Once the first machine outputs, the second consumes that material and completes its output. Then run the check in the Civilization Engineering Acceptance Center with Programmed Circuit 12."
+				"For example, first run a three-domain comparison in the Legacy Technology Reverse Engineering Laboratory, then feed the resulting Analyzed Honkai Sample into the Nano Self-Organization Programming Chamber (Programmed Circuit 2)."
+				""
+				"§8Needs quests of other chapters: W02 · Autonomous Fabrication (Wonders), Civilization Cognition Dome Project (Wonders)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:honkai_reference_sample"
+			id: "4B5FED87D8CDDF57"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Two HK3 multiblocks on the same team must run in sequence"
+			tasks: [
+				{
+					icon: "hk3gtl:honkai_reference_sample"
+					id: "4B5AE31A870EB127"
+					tags: ["hk3gtl_quest_existing_cross_machine_order_verification" "hk3_batch_industrial_cross_machine_order_verification"]
+					title: "Complete one batch: Cross-Machine Scheduling Order Verification"
+					type: "custom"
+				}
+			]
+			title: "Cross-Machine Scheduling Order Verification"
+			x: 6.60d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B580FDD510DA71E"
+			]
+			description: [
+				"The new material is a shell in many layers that stops cracks."
+				"This chapter also builds the Civilization Engineering Acceptance Center. It runs the test of every Wonder."
+			]
+			icon: "hk3gtl:voltage_machine_casing_wfv"
+			id: "4B5E768E561F880E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Confinement shell material and wonder acceptance"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5CA503172B9F16"
+					item: "hk3gtl:voltage_machine_casing_wfv"
+					type: "item"
+				}
+			]
+			title: "From WFV to WSV"
+			x: 0.00d
+			y: -2.00d
+		}
+		{
+			dependencies: [
+				"4B588F9018481E6F"
+				"4B51716ACB713DCE"
+			]
+			description: [
+				"§bConfinement Boundary Bus§r: Soulium Precision Processing Center · WFV Power"
+				"Also gives: Hot Honkai Coolant. Stays in the machine: Circuit Lithography Mask. Uses 104 HW/t."
+				"§bIsolated Service Loop Block§r: Precision Assembler · WFV Power"
+				"Also gives: Hot Honkai Coolant. Uses 88 HW/t."
+				"§bFault Containment Voter§r: Circuit Assembly Line · WFV Power"
+				"Uses 192 HW/t."
+				"§bRedundant Boundary Servo§r: Precision Assembler · WFV Power"
+				"Uses 104 HW/t."
+				""
+				"§8Needs quests of other chapters: Circuits · WFV (WFV)"
+			]
+			icon: "hk3gtl:isolated_service_loop_block"
+			id: "4B5EAB5D0766FEF5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5A7DD74DE889F3A7"
+					item: "hk3gtl:confinement_boundary_bus"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7DAFD06989F46E"
+					item: "hk3gtl:fault_containment_voter"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D444E2DA91951"
+					item: "hk3gtl:redundant_boundary_servo"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A7D5260E0AA2B19"
+					item: "hk3gtl:isolated_service_loop_block"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "They go into every circuit of this chapter"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B597EA185E474B5"
+					item: "hk3gtl:confinement_boundary_bus"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B57CDAA5746F100"
+					item: "hk3gtl:fault_containment_voter"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B51003511F2C08E"
+					item: "hk3gtl:redundant_boundary_servo"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4B53E11FD76BB7B6"
+					item: "hk3gtl:isolated_service_loop_block"
+					type: "item"
+				}
+			]
+			title: "Circuit components · WSV"
+			x: 24.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5EAB5D0766FEF5"
+			]
+			description: [
+				"§bWorld Weaving Mainframe§r: Suprachronal Assembly Line · WFV Power"
+				"Used for: W10 · Gravitational Singularity, W08 · Stellar Forging, W12 · Global Energy Constraint, Independent Failover Manifold, W07 · Matter Regeneration and 2 more."
+				"§bTerminal Computation Supercomputer§r: Circuit Assembly Line · WFV Power"
+				"Used for: Terminal Computation Processor Mainframe."
+				"§bCivilization Endurance Processor Assembly§r: Circuit Assembly Line · WFV Power"
+				"Used for: Sensor (WSV), Electric Motor (WSV), Electric Piston (WSV), Field Generator (WSV), Emitter (WSV) and 5 more."
+			]
+			icon: "hk3gtl:wsv_assembly"
+			id: "4B5949A42E56A093"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D061A30931C10"
+					item: "hk3gtl:world_weaving_processor_mainframe"
+					type: "item"
+				}
+				{
+					id: "5A7D0C37EF645D02"
+					item: "hk3gtl:terminal_computation_computer"
+					type: "item"
+				}
+				{
+					id: "5A7D2CD36FE8D05A"
+					item: "hk3gtl:wsv_assembly"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "From the first processor to the mainframe"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B586F32D26AAA16"
+					item: "hk3gtl:world_weaving_processor_mainframe"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B58F9F51177D765"
+					item: "hk3gtl:terminal_computation_computer"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5D2EE0F667B4DB"
+					item: "hk3gtl:wsv_assembly"
+					type: "item"
+				}
+			]
+			title: "Circuits · WSV"
+			x: 27.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5E853D08F25D97"
+				"4B5949A42E56A093"
+			]
+			description: [
+				"Each part starts from the same part of the voltage before, plus the new circuits and materials."
+				"Every later machine needs them, so make a few of each."
+				"§bElectric Motor (WSV)§r: Assembler · WFV Power"
+				"Used for: Electric Pump (CIV), Electric Piston (WSV), Conveyor Module (WSV), Robot Arm (WSV), Electric Pump (WSV) and 9 more."
+				"§bElectric Piston (WSV)§r: Assembler · WFV Power"
+				"Used for: Robot Arm (WSV), Electric Piston (CIV), Robot Arm (CIV)."
+				"§bElectric Pump (WSV)§r: Assembler · WFV Power"
+				"Used for: Electric Pump (CIV), W10 · Gravitational Singularity, W08 · Stellar Forging, W12 · Global Energy Constraint, Independent Failover Manifold and 3 more."
+				"§bConveyor Module (WSV)§r: Assembler · WFV Power"
+				"Used for: Conveyor Module (CIV)."
+				"§bRobot Arm (WSV)§r: Assembler · WFV Power"
+				"Used for: W10 · Gravitational Singularity, W08 · Stellar Forging, Robot Arm (CIV), W12 · Global Energy Constraint, W07 · Matter Regeneration and 2 more."
+				""
+				"§8Needs quests of other chapters: The five parts · WFV (WFV)"
+			]
+			icon: "hk3gtl:robot_arm_wsv"
+			id: "4B5FC954E717BFB4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7D4655C4ABB927"
+					item: "hk3gtl:electric_motor_wsv"
+					type: "item"
+				}
+				{
+					id: "5A7D4707B639ED12"
+					item: "hk3gtl:electric_piston_wsv"
+					type: "item"
+				}
+				{
+					id: "5A7D937194BEBB7B"
+					item: "hk3gtl:electric_pump_wsv"
+					type: "item"
+				}
+				{
+					id: "5A7D325BCF323964"
+					item: "hk3gtl:conveyor_module_wsv"
+					type: "item"
+				}
+				{
+					id: "5A7DAB40EBF940D6"
+					item: "hk3gtl:robot_arm_wsv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "Motor, piston, pump, conveyor and robot arm"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B57636843D21FDF"
+					item: "hk3gtl:electric_motor_wsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B58F3E6EFE27EE3"
+					item: "hk3gtl:electric_piston_wsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5A3B11FF4D7900"
+					item: "hk3gtl:electric_pump_wsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B530120BCACB776"
+					item: "hk3gtl:conveyor_module_wsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5A1703F087B431"
+					item: "hk3gtl:robot_arm_wsv"
+					type: "item"
+				}
+			]
+			title: "The five parts · WSV"
+			x: 29.80d
+			y: -1.00d
+		}
+		{
+			dependencies: [
+				"4B5189A9A37FFDAE"
+				"4B5949A42E56A093"
+			]
+			description: [
+				"The field generator needs the sensor and the emitter, so make those two first."
+				"§bSensor (WSV)§r: Assembler · WFV Power"
+				"Used for: Field Generator (WSV), W10 · Gravitational Singularity, W08 · Stellar Forging, W12 · Global Energy Constraint, Sensor (CIV) and 4 more."
+				"§bEmitter (WSV)§r: Assembler · WFV Power"
+				"Used for: Field Generator (WSV), W10 · Gravitational Singularity, W08 · Stellar Forging, W12 · Global Energy Constraint, Emitter (CIV) and 3 more."
+				"§bField Generator (WSV)§r: Assembler · WFV Power"
+				"Used for: Field Generator (CIV), W10 · Gravitational Singularity, W08 · Stellar Forging, W12 · Global Energy Constraint, Independent Failover Manifold and 3 more."
+				""
+				"§8Needs quests of other chapters: Sensor, Emitter, Field Generator · WFV (WFV)"
+			]
+			icon: "hk3gtl:field_generator_wsv"
+			id: "4B5DD049049F9406"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A7DD265C00B43D5"
+					item: "hk3gtl:sensor_wsv"
+					type: "item"
+				}
+				{
+					id: "5A7D55F6FE1F662C"
+					item: "hk3gtl:emitter_wsv"
+					type: "item"
+				}
+				{
+					id: "5A7DD1D87D79F695"
+					item: "hk3gtl:field_generator_wsv"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			subtitle: "The three detection parts"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5F2538F1464153"
+					item: "hk3gtl:sensor_wsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B5FE7064D5FDCAD"
+					item: "hk3gtl:emitter_wsv"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B55B2F3C5ACF903"
+					item: "hk3gtl:field_generator_wsv"
+					type: "item"
+				}
+			]
+			title: "Sensor, Emitter, Field Generator · WSV"
+			x: 29.80d
+			y: 1.00d
+		}
+		{
+			dependencies: [
+				"4B583DDDF7D38C97"
+			]
+			description: [
+				"§bFatigue Isolation Encapsulant§r: Soulium Precursor Preparation Vessel · WFV Power"
+				"Uses 64 HW/t."
+				"§bCrack Arrest Isolation Interleaf§r: Soulium Precision Processing Center · WFV Power"
+				"Uses 64 HW/t."
+				""
+				"§8Needs quests of other chapters: Worldforming Gradient Fiber · all shapes (WFV)"
+			]
+			icon: "hk3gtl:nano_ceramic"
+			id: "4B543CAC364A7E4B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "What its first steps use up"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B57589EECF24D33"
+					item: "hk3gtl:crack_arrest_isolation_interleaf"
+					type: "item"
+				}
+				{
+					icon: "hk3gtl:nano_ceramic"
+					id: "4B57708D4B975FCB"
+					tags: ["hk3gtl_quest_wsv_n02"]
+					title: "Complete one batch: Fatigue Isolation Encapsulant"
+					type: "custom"
+				}
+			]
+			title: "Before the new material · WSV"
+			x: 12.40d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B543CAC364A7E4B"
+			]
+			description: [
+				"The new material of this voltage. Follow the steps in this order:"
+				"§bWorldstabilizing Confinement Shell Process Intermediate 1§r: Honkai-Resistant Coating Array · WFV Power"
+				"Also gives: Spent Honkai Interface Carrier. Uses 512 HW/t."
+				"§bWorldstabilizing Confinement Shell Process Intermediate 2§r: Soulium Polymerization Die Caster · WFV Power"
+				"Uses 576 HW/t."
+				"§bWorldstabilizing Confinement Shell Process Intermediate 3§r: Soulium Reconstruction Annealing Furnace · WFV Power"
+				"Also gives: Hot Honkai Coolant, Spent Stress Relief Conditioning Bath. Uses 576 HW/t."
+				"§bWorldstabilizing Confinement Shell Billet§r: Honkai-Resistant Coating Array · WFV Power"
+				"Uses 448 HW/t."
+			]
+			icon: "hk3gtl:worldstabilizing_confinement_shell_billet"
+			id: "4B5A94746622AD6F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "5A7D0C0C3C1AA701"
+					item: "hk3gtl:worldstabilizing_confinement_shell_billet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "One step after the other, up to the billet"
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4B51618F357940FD"
+					item: "hk3gtl:worldstabilizing_confinement_shell_stage_1"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5CA71A4BE3910A"
+					item: "hk3gtl:worldstabilizing_confinement_shell_stage_2"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B528208CCB5DD8C"
+					item: "hk3gtl:worldstabilizing_confinement_shell_stage_3"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5C1532EB15E458"
+					item: "hk3gtl:worldstabilizing_confinement_shell_billet"
+					type: "item"
+				}
+			]
+			title: "Worldstabilizing Confinement Shell Billet"
+			x: 15.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5A94746622AD6F"
+			]
+			description: [
+				"Cut the billet into plates and rods first. The other shapes come from these two."
+				"The casing needs plates, frame components and rings. The circuits need foils and wires."
+				"§bWorldstabilizing Confinement Shell: Plate, Rod, Frame Component, Ring, Foil, Composite Fine Wire§r: Soulium Precision Processing Center · WFV Power"
+				"Stays in the machine: Soulium Microstructure Template. Uses 384 HW/t."
+			]
+			icon: "hk3gtl:worldstabilizing_confinement_shell_fine_wire"
+			id: "4B588F9018481E6F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Plate, rod, frame, ring, foil and fine wire"
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4B5701950BBD8F55"
+					item: "hk3gtl:worldstabilizing_confinement_shell_plate"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B54060BC085C314"
+					item: "hk3gtl:worldstabilizing_confinement_shell_rod"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4B58E2650A7A3478"
+					item: "hk3gtl:worldstabilizing_confinement_shell_frame"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4B59062DCDF8BCA8"
+					item: "hk3gtl:worldstabilizing_confinement_shell_ring"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "4B5183850909EFCE"
+					item: "hk3gtl:worldstabilizing_confinement_shell_foil"
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "4B50C7E0F38AA0D8"
+					item: "hk3gtl:worldstabilizing_confinement_shell_fine_wire"
+					type: "item"
+				}
+			]
+			title: "Worldstabilizing Confinement Shell · all shapes"
+			x: 17.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B580FDD510DA71E"
+				"4B588F9018481E6F"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · WFV Power"
+				"Also gives: Hot Honkai Coolant. Uses 768 HW/t."
+				"Each one is built around 1 casing of the voltage before."
+				"§6Automate it:§r one of each HK3 machine takes about 4,600,000 of them in all. Each CIV Machine Casing also takes 1."
+				""
+				"§8Needs quests of other chapters: WFV Machine Casing (WFV)"
+			]
+			icon: "hk3gtl:voltage_machine_casing_wsv"
+			id: "4B586D17875499F0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "537182227BFECAC0"
+					item: "hk3gtl:voltage_machine_casing_wsv"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.4d
+			subtitle: "Install the crack-arrest containment structure into the new casing"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5E52897D4179DA"
+					item: "hk3gtl:voltage_machine_casing_wsv"
+					type: "item"
+				}
+			]
+			title: "WSV Machine Casing"
+			x: 20.20d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B586D17875499F0"
+			]
+			description: [
+				"§b1. Take a casing apart.§r In the Soulium Precision Processing Center, 1 WSV Machine Casing gives back 1 WFV Machine Casing, 16 plates, 2 frame components, 16 rings and 28 Worldstabilizing Confinement Shell Classified Scrap."
+				"§b2. Sort the scrap.§r In the Honkai Centrifugal Separation Center, 64 scrap become 384 Recovered Fraction and 128 Unrecoverable Tailings."
+				"§b3. Use the fraction again.§r In the Soulium Precision Processing Center, 64 Recovered Fraction and fresh material make 16 Worldstabilizing Confinement Shell Process Intermediate 1. They then follow the normal steps of this chapter."
+				"§b4. Get rid of the tailings.§r The Fluid Solidifier turns 128 tailings into 16 Ashes."
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:worldstabilizing_confinement_shell_classified_scrap"
+			id: "4B542CCF25B0473F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Get parts back from old casings and leftovers"
+			tasks: [
+				{
+					id: "7C25609569EF8B5C"
+					item: "hk3gtl:worldstabilizing_confinement_shell_classified_scrap"
+					type: "item"
+				}
+			]
+			title: "WSV Recycling"
+			x: 8.80d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B5E853D08F25D97"
+				"4B5189A9A37FFDAE"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · WFV Power"
+				"Used for: Ultimate Honkai Reactor, Civilization Engineering Acceptance Center, W01 · Civilization Cooperation Archive, Honkai Reference Sample and 1 more."
+				""
+				"§8Needs quests of other chapters: The five parts · WFV (WFV), Sensor, Emitter, Field Generator · WFV (WFV)"
+			]
+			icon: "hk3gtl:segmented_thermal_barrier"
+			id: "4B53CEEEDE2C55DA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Transfer thermal expansion, pressure differential, and electrical isolation loads separately"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B540C14923DF310"
+					item: "hk3gtl:segmented_thermal_barrier"
+					type: "item"
+				}
+			]
+			title: "Segmented Thermal Barrier"
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5D42853DBE1968"
+				"4B580FDD510DA71E"
+				"4B53CEEEDE2C55DA"
+				"4B586D17875499F0"
+			]
+			description: [
+				"Made in: Assembler · Programmed Circuit 2 · WFV Power"
+				"It runs the research test of every Wonder."
+				"The structure needs 4,308,428 WSV Machine Casings."
+				""
+				"§8Needs quests of other chapters: Civilization Engineering Acceptance Methodology (WFV), WFV Machine Casing (WFV)"
+			]
+			icon: "hk3gtl:i43_civilization_engineering_acceptance_center"
+			id: "4B5137DC6ACD7AAC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					icon: "dishanhai:star_spark"
+					id: "5A7D4E429BC5EF1C"
+					tags: ["sparks_1000000000"]
+					title: "1,000,000,000 Sparks"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 1.7d
+			subtitle: "Sample materials, energy flows, and engineering records separately"
+			tasks: [
+				{
+					consume_items: false
+					id: "4B5EF7CD78B52502"
+					item: "hk3gtl:i43_civilization_engineering_acceptance_center"
+					type: "item"
+				}
+			]
+			title: "Civilization Engineering Acceptance Center"
+			x: 2.60d
+			y: 0.00d
+		}
+		{
+			dependencies: [
+				"4B5F14AA951C38A6"
+				"4B5BBAC5EA88F163"
+			]
+			description: [
+				"First finish one research in the World Maintenance Research Institute. Then process a Honkai Reference Sample, Soulium Data Substrates and Paper in the Civilization Engineering Acceptance Center with Programmed Circuit 9. This opens the Civilization Cognition Dome Project."
+				""
+				"§8Needs quests of other chapters: W01 · Civilization Cooperation Archive (Wonders), Three-Domain Source Comparison (IRV)"
+			]
+			hide_dependency_lines: true
+			icon: "hk3gtl:analyzed_honkai_sample"
+			id: "4B5511DDFAFAE31B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.2d
+			subtitle: "Cross-check research operations against the three-domain data"
+			tasks: [
+				{
+					icon: "hk3gtl:analyzed_honkai_sample"
+					id: "4B59BCB21665FF23"
+					tags: ["hk3gtl_quest_existing_lab_four_interface_analysis" "hk3_batch_industrial_lab_four_interface_analysis"]
+					title: "Complete one batch: Tier-4 Research Institute Interface Integration Test"
+					type: "custom"
+				}
+			]
+			title: "Tier-4 Research Institute Interface Integration Test"
+			x: 11.00d
+			y: 7.20d
+		}
+		{
+			dependencies: [
+				"4B5FC954E717BFB4"
+				"4B5DD049049F9406"
+			]
+			description: [
+				"Made in: Soulium Precision Processing Center · WSV Power"
+				"The Civilization Cognition Dome and the W03, W07, W08, W10 and W12 controllers need it."
+			]
+			icon: "hk3gtl:independent_failover_manifold"
+			id: "4B59DD5C06C14D59"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			size: 1.2d
+			subtitle: "Leave separate disconnect interfaces for energy, constraint, and control branches"
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "4B50129BC5E04C0C"
+					item: "hk3gtl:independent_failover_manifold"
+					type: "item"
+				}
+			]
+			title: "Independent Failover Manifold"
+			x: 0.00d
+			y: 2.00d
+		}
+	]
+	subtitle: ["Voltage 14 of 16 after MAX"]
+	title: "WSV · World-Stabilizing Voltage"
+}
