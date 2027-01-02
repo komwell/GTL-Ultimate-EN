@@ -1,4 +1,4 @@
-# GTL-Ultimate-EN v5.8 : à lire
+# GTL-Ultimate-EN v5.9 : à lire
 
 Il faut Java 21 : un Prism récent le choisit ou le télécharge tout seul. Commencez un nouveau monde : un ancien monde perd les blocs et objets des addons retirés.
 
@@ -291,6 +291,9 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 - Spark Exchange (v5.8) : la vente sans limite prend des Vacuum Tubes au lieu des ULV Universal Circuits, au même prix. Avec un Matter Module, un circuit de haut tier se changeait en milliards de circuits ULV, et les revendre donnait des Sparks sans fin. La vente limitée par minute ne change pas.
 - Circuits de Shanhai (v5.8) : un tag réunit les 15 Worldline Boards, de ULV à MAX, gtceu:shanhai_circuits. Un filtre par tag peut ainsi les envoyer au Packer, qui en fait des Universal Circuits de leur tier. Le Worldline Eternal Judgment Board n'est plus compté comme un circuit : aucune recette ne s'en servait comme tel, et un filtre sur tous les circuits le coinçait dans le Packer.
 - Livre de quêtes (v5.8) : la quête du Cosmic Clean Gravity Maintenance Hatch est rangée en UHV dans le chapitre Shanhai, au tier de son craft. Celle du Primordial Divergence Generator, en HV, remonte avec les autres : elle était sous les questions cachées du Hatch Quiz.
+- Peaceful (v5.9) : un nouveau monde démarre en Peaceful. La difficulté se change toujours à la création du monde ou dans les options. Un monde déjà créé garde la sienne. Sur un serveur, elle se règle dans server.properties, ligne difficulty=peaceful.
+- Slime Ball (v5.9) : une Sticky Resin et une Clay Ball en donnent une dans un Mixer LV. Sans slimes, elle arrivait beaucoup trop tard pour le ME Packing Tape et le Pattern Tape.
+- Alloy Blast Smelter et Mega Alloy Blast Smelter (v5.9) : nouvelle structure pour les deux, un creuset rond, petit et grand. Recettes, vitesse et parallèles ne changent pas. Les hatches et les bus se posent à la place des High Temperature Smelting Casings ou des Tungstensteel Firebox Casings. Un Alloy Blast Smelter déjà construit est à refaire.
 - Shanhai Wallet (v5.1) : la quête « Off we go », au tout début, en donne un. S'il est perdu, il se refait avec 4 planches et 1 lingot de cuivre.
 - Quêtes LV (v5.1) : Ender Pearl n'attend plus la quête du LV Lightning Processor, et Annealed Copper n'attend plus celle de l'Arc Furnace. Le texte d'Annealed Copper dit qu'il y a d'autres méthodes dans JEI.
 - Le ME Hatch Disk Array, gratuit dans la Free Zone du shop, contient aussi une Infinity Cell de ME Output Hatch (v5.1). On peut le prendre 2 fois au lieu d'une, pour ceux qui ont déjà l'ancien.
@@ -310,6 +313,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 - Les coordonnées du bloc regardé ne sont plus affichées en haut de l'écran (v4.2). Pour les remettre : Jade, Plugin Settings, Coordinates.
 - Les infobulles trop larges restent dans l'écran (v4.1) : avant, elles pouvaient sortir à gauche.
 - Un bouton en bas à gauche des pages de recettes coupe ou remet le fond animé. Il est allumé par défaut et le choix est gardé.
+- Pages de recettes de Shanhai (v5.9) : un deuxième bouton, juste en dessous, leur donne le même affichage gris que les autres machines, ou leur rend leur style. Le style Shanhai reste affiché par défaut et le choix est gardé. En gris, les recettes de Stellar Power Generation gardent la quantité, le CWU, le total et ce qu'elles demandent.
 - La page « Unmanned World Bubble Mining Dispatch Console » est maintenant à la fin de JEI : placée en premier, elle figeait le jeu quelques instants.
 - Haut gauche de l'écran (v5.0) : trois affichages se superposaient. Il ne reste que le panneau d'infos de Shanhai, qui montre déjà les FPS et les coordonnées. F6 permet de le régler. L'affichage technique de RenderPulse s'allumait avec F8, comme le panneau Shanhai : ses touches F6 et F8 sont retirées.
 - Textures manquantes ajoutées : Active Neutron Machine Casing et Da Ming Technology.
@@ -345,7 +349,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 
 ---
 
-# GTL-Ultimate-EN v5.8: read me
+# GTL-Ultimate-EN v5.9: read me
 
 Java 21 is required: a recent Prism picks or downloads it by itself. Start a new world: an old world loses the blocks and items of the removed addons.
 
@@ -638,6 +642,9 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
 - Spark Exchange (v5.8): the sale without a limit takes Vacuum Tubes instead of ULV Universal Circuits, at the same price. With a Matter Module, one circuit of a high tier turned into billions of ULV circuits, and selling them gave endless Sparks. The sale with a limit per minute did not change.
 - Shanhai circuits (v5.8): one tag holds the 15 Worldline Boards, from ULV to MAX, gtceu:shanhai_circuits. A tag filter can send them to the Packer, which turns them into the Universal Circuits of their tier. The Worldline Eternal Judgment Board no longer counts as a circuit: no recipe used it as one, and a filter on every circuit left it stuck in the Packer.
 - Quest book (v5.8): the quest of the Cosmic Clean Gravity Maintenance Hatch is in UHV in the Shanhai chapter, the tier of its craft. The one of the Primordial Divergence Generator, in HV, moves up with the others: it was below the hidden questions of the Hatch Quiz.
+- Peaceful (v5.9): a new world starts in Peaceful. The difficulty can still be changed when creating the world or in the options. A world that already exists keeps its own. On a server, it is set in server.properties, line difficulty=peaceful.
+- Slime Ball (v5.9): one Sticky Resin and one Clay Ball make one in an LV Mixer. Without slimes, it came far too late for the ME Packing Tape and the Pattern Tape.
+- Alloy Blast Smelter and Mega Alloy Blast Smelter (v5.9): new structure for both, a round crucible, small and big. Recipes, speed and parallels do not change. Hatches and buses take the place of High Temperature Smelting Casings or Tungstensteel Firebox Casings. An Alloy Blast Smelter that is already built has to be rebuilt.
 - Shanhai Wallet (v5.1): the quest "Off we go", at the very start, gives one. If it is lost, craft another one with 4 planks and 1 copper ingot.
 - LV quests (v5.1): Ender Pearl no longer waits for the LV Lightning Processor quest, and Annealed Copper no longer waits for the Arc Furnace quest. The text of Annealed Copper says that JEI has other methods.
 - The ME Hatch Disk Array, free in the Free Zone of the shop, also has an Infinity Cell of ME Output Hatches (v5.1). It can be taken twice instead of once, for players who already have the old one.
@@ -657,6 +664,7 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
 - The coordinates of the block you look at are no longer shown at the top of the screen (v4.2). To show them again: Jade, Plugin Settings, Coordinates.
 - Tooltips that are too wide stay inside the screen (v4.1): they could leave it on the left before.
 - A button at the bottom left of the recipe pages turns the animated background on or off. It is on by default and the choice is kept.
+- Shanhai recipe pages (v5.9): a second button, just below, gives them the same grey look as the other machines, or gives them their own style back. The Shanhai style stays the default and the choice is kept. In grey, the Stellar Power Generation recipes keep the amount, the CWU, the total and what they require.
 - The "Unmanned World Bubble Mining Dispatch Console" page is now at the end of JEI: in first place, it froze the game for a moment.
 - Top left of the screen (v5.0): three displays were drawn over each other. Only the Shanhai info panel is left, which already shows the FPS and the coordinates. F6 sets it up. The technical display of RenderPulse opened with F8, like the Shanhai panel: its F6 and F8 keys are removed.
 - Missing textures added: Active Neutron Machine Casing and Da Ming Technology.

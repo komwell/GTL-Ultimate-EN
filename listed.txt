@@ -283,6 +283,7 @@ kubejs/server_scripts/zz_ultimate_aetherophase.js
 kubejs/server_scripts/zz_ultimate_asteria.js
 kubejs/server_scripts/zz_ultimate_circuits.js
 kubejs/server_scripts/zz_ultimate_hk3_quests.js
+kubejs/server_scripts/zz_ultimate_peaceful.js
 kubejs/server_scripts/zz_ultimate_platform.js
 kubejs/server_scripts/zz_ultimate_playtime.js
 kubejs/server_scripts/zz_ultimate_sky.js

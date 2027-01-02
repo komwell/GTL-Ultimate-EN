@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "NOTE.md"
-hash = "e6020bc1b3ff259a6f6350e8d06ad4f22098d49df0efc16ee25463febb387f7a"
+hash = "81fd7c61d4ce98a0e4f481d71a3b8fb1b460c76abe5b6476bed07ecac01ffc17"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/06D08E7D80EB667F.snbt"
@@ -74,7 +74,7 @@ hash = "ef2f1cc471b95d0f5386f502c773aa4f7b9f298ed0b29ebe4e773afc6c7c0072"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/788FB2D4EABACF18.snbt"
-hash = "7ea108549967e48debaa0f304c0fb6b60416d8c40f1ea1fd16edfba2c9567887"
+hash = "c830ae8e7d370f0932466df13a7420493f8f277e2580ec920df7f717d1104e0f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dishanhai_ftb.snbt"
@@ -1014,7 +1014,7 @@ hash = "eebc0e868e74703383748f77fe75858f75e1c150f9d79571976aeb425bd09475"
 
 [[files]]
 file = "kubejs/config/controller_heights.json"
-hash = "f3a05f367b41ccc3a5fae6bc48506e766c992d161e63d34a15f9e3f2f06d502d"
+hash = "56f55242e63c78c61553bdc30784751099db30f33b2f2b8d113d3d3695d3cf6f"
 
 [[files]]
 file = "kubejs/config/english_texts.json"
@@ -1026,7 +1026,7 @@ hash = "35e8a579ac91ff56097133b38ec340213ccd6269fd9431a912acc41712a76fa6"
 
 [[files]]
 file = "kubejs/config/pack_version.json"
-hash = "446f0858da31759d16b7b3057ea10960f8fb68e3c6dbadd673231081649b468d"
+hash = "39709b3821179d4e7a3bdc9d8e8ca7209fafabb15ac296d893298421473cb307"
 
 [[files]]
 file = "kubejs/data/gtceu/tags/items/shanhai_circuits.json"
@@ -1141,6 +1141,10 @@ file = "kubejs/server_scripts/zz_ultimate_hk3_quests.js"
 hash = "6b7781f04f0758c283eeec56067ba8b615fb75ae63897113aa969b6ebb84a002"
 
 [[files]]
+file = "kubejs/server_scripts/zz_ultimate_peaceful.js"
+hash = "a0dd908f2ff82cefbebe2f4d22814a407b89216a7c19ab19b2b5bc0810a64117"
+
+[[files]]
 file = "kubejs/server_scripts/zz_ultimate_platform.js"
 hash = "cad66069a62d4af512bce8ec7f5f3d7a014b90ff7bf7ac96404c2a96a232615e"
 
@@ -1186,7 +1190,7 @@ hash = "7dd5e0c99cff88d614fd7aee27d43f1f05f5452fe2785bd6e7db959aae07e7e5"
 
 [[files]]
 file = "mods/gtl-ultimate-fixes-1.3.0.jar"
-hash = "18c21a35f0a4fe7f13b9982bc06847852c2374a757e3b81e70c52e4b18202dd0"
+hash = "642586f6fde64419e6c75c0c157b0d54e001055b77113ae9570df815d8366c7e"
 
 [[files]]
 file = "mods/observable-4.4.2.jar"
