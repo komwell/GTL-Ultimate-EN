@@ -1587,7 +1587,7 @@
 		{
 			dependencies: ["0060A9650DFD592B"]
 			description: [
-				"With a Matter Deduction Module, an Assembler turns 1 circuit into 16 Universal Circuit Boards of the tier below, up to LuV boards. The module is not consumed."
+				"With a Matter Deduction Module, an Assembler turns 1 circuit into 4 Universal Circuit Boards of the tier below (2 for LV, 1 for ULV), up to LuV boards. The module is not consumed."
 			]
 			id: "246BA51024D7D6FE"
 			quest_enhance_disable_scroll_paging: false
@@ -2354,7 +2354,7 @@
 		}
 		{
 			dependencies: ["246BA51024D7D6FE"]
-			description: ["The Packer is slow for this. With a Matter Deduction Module, an Assembler turns 1 circuit into 16 Universal Circuit Boards of the tier below, up to LuV. For ZPM, use a Matter Recombination Module. The module is not consumed."]
+			description: ["The Packer is slow for this. With a Matter Deduction Module, an Assembler turns 1 circuit into 4 Universal Circuit Boards of the tier below (2 for LV, 1 for ULV), up to LuV. For ZPM, use a Matter Recombination Module. The module is not consumed."]
 			id: "0DAD09990BF7B2B8"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "The Assembler replaces the Packer"
@@ -5077,7 +5077,7 @@
 				"&l&aThe supreme workshop that transcends spacetime, a legendary creation of the Great Being"
 				"Use a Data Module to bind the host and the module"
 				"&eIn this pack the modules use their normal EU. The Eye of Harmony module also needs the start-up EU, hydrogen and helium of the real Eye of Harmony"
-				"§fThe Workshop grows with §bGraviton Shards§f. It earns them as it works, from four milestones: power, recipes, fuel and structure."
+				"§fThe Workshop grows with §bGraviton Shards§f. It earns them as it works, from four milestones: power, recipes, fuel and structure. Each milestone level also makes its modules cheaper and faster."
 				"§fThey buy the upgrades by themselves. In its §bUpgrades§f tab, you only choose a §bbranch§f: Parallel, Power or Speed. Changing it is free."
 			]
 			id: "261CDE9558812BE0"
@@ -7102,10 +7102,7 @@
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"31E5A4B1E10F4A1A"
-				"6CE6CDCBD7E3A6D8"
-			]
+			dependencies: ["6CE6CDCBD7E3A6D8"]
 			description: [
 				"This hatch does it all: automatic maintenance, every cleanroom type, zero gravity and high gravity."
 				"It is a §4UHV§r craft in this pack. The shop also sells it, for Sparks and UHV parts."
@@ -7124,8 +7121,8 @@
 				item: "gt_shanhai:cosmic_clean_gravity_maintenance_hatch"
 				type: "item"
 			}]
-			x: -8.5d
-			y: 7.0d
+			x: 30.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["31E5A4B1E10F4A1A"]
@@ -7151,7 +7148,7 @@
 				}
 			]
 			x: -8.5d
-			y: 8.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["7693869D7A33CBBE"]
@@ -7217,7 +7214,7 @@
 				type: "item"
 			}]
 			x: -8.5d
-			y: 9.0d
+			y: 8.0d
 		}
 		{
 			description: [

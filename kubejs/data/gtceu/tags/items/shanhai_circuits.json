@@ -1,0 +1,19 @@
+{
+  "values": [
+    "dishanhai:wl_board_ulv",
+    "dishanhai:wl_board_lv",
+    "dishanhai:wl_board_mv",
+    "dishanhai:wl_board_hv",
+    "dishanhai:wl_board_ev",
+    "dishanhai:wl_board_iv",
+    "dishanhai:wl_board_luv",
+    "dishanhai:wl_board_zpm",
+    "dishanhai:wl_board_uv",
+    "dishanhai:wl_board_uhv",
+    "dishanhai:wl_board_uev",
+    "dishanhai:wl_board_uiv",
+    "dishanhai:wl_board_uxv",
+    "dishanhai:wl_board_opv",
+    "dishanhai:wl_board_max"
+  ]
+}

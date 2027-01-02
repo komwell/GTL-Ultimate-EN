@@ -255,6 +255,7 @@ kubejs/config/controller_heights.json
 kubejs/config/english_texts.json
 kubejs/config/infinity_cells_shop.json
 kubejs/config/pack_version.json
+kubejs/data/gtceu/tags/items/shanhai_circuits.json
 kubejs/data/gtceu/tags/items/universal_circuits.json
 kubejs/data/gtl_ultimate/recipes/advanced_pattern_box.json
 kubejs/data/gtl_ultimate/recipes/aetherophasic_conduit.json
@@ -280,11 +281,13 @@ kubejs/server_scripts/z_shanhai_3_custom_content.js
 kubejs/server_scripts/z_shanhai_4_recipe_library.js
 kubejs/server_scripts/zz_ultimate_aetherophase.js
 kubejs/server_scripts/zz_ultimate_asteria.js
+kubejs/server_scripts/zz_ultimate_circuits.js
 kubejs/server_scripts/zz_ultimate_hk3_quests.js
 kubejs/server_scripts/zz_ultimate_platform.js
 kubejs/server_scripts/zz_ultimate_playtime.js
 kubejs/server_scripts/zz_ultimate_sky.js
 kubejs/server_scripts/zz_ultimate_storm.js
+kubejs/server_scripts/zz_ultimate_tags.js
 kubejs/server_scripts/zz_ultimate_twins.js
 kubejs/server_scripts/zz_ultimate_v4.js
 kubejs/server_scripts/zz_ultimate_version.js

@@ -160,8 +160,8 @@
 				item: "gt_shanhai:primordial_divergence_generator"
 				type: "item"
 			}]
-			x: -0.0703d
-			y: 9.4810d
+			x: -5.5226d
+			y: 1.0825d
 		}
 		{
 			dependencies: [

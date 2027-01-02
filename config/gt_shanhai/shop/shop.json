@@ -33881,7 +33881,7 @@
       "stableId": "fa95c5a4-f671-4acf-8aa1-151c87d9f782"
     },
     {
-      "goods": "kubejs:ulv_universal_circuit",
+      "goods": "gtceu:vacuum_tube",
       "count": 1000,
       "category": "Spark Exchange",
       "description": "No limit, but a lower price",
@@ -33890,7 +33890,7 @@
         "coins": {},
         "items": []
       },
-      "displayName": "ULV circuits to Spark, no limit",
+      "displayName": "Vacuum Tubes to Spark, no limit",
       "tradeMode": "SELL_ONLY",
       "stableId": "1c9e6724-18ef-4d4f-94e9-baf2a77c05ab"
     }

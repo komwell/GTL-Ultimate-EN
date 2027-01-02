@@ -1,4 +1,4 @@
-# GTL-Ultimate-EN v5.7 : à lire
+# GTL-Ultimate-EN v5.8 : à lire
 
 Il faut Java 21 : un Prism récent le choisit ou le télécharge tout seul. Commencez un nouveau monde : un ancien monde perd les blocs et objets des addons retirés.
 
@@ -285,6 +285,12 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 - Multiblocks (v5.7) : l'infobulle d'un contrôleur dit à quelle couche il se place, en partant du bas. Les hauteurs sont calculées une fois pour le pack, dans kubejs/config/controller_heights.json : à refaire si un mod change une structure.
 - ASTERIA (v5.7) : sur la page de recherche, chaque case affichait le coût de la recherche sélectionnée. Elle affiche maintenant le sien.
 - Mods (v5.7) : GTLCore 1.2.3.4-fix1 et fix2, et GTLAdditions 3.6.12, ne sont pas installés. GTL-Enhancedcore 6.9.5, Shanhai 5.0.0 et hk3gtl 1.4.10 s'accrochent à du code que ces versions ont changé. La perte de contenu des cellules infinies, corrigée par fix2, l'est déjà ici par GTL-Enhancedcore.
+- Eternal GregTech Workshop (v5.8) : le Module level ne monte plus à 64 avec un bouton gratuit, qui donnait EU ×0,04 et temps ×0,001. Il se gagne : 1 au départ, puis 1 par niveau de jalon, 25 au maximum. Chaque niveau garde son effet, EU ×0,95 et temps ×0,90, donc EU ×0,28 et temps ×0,07 au maximum. Le Host level ne fait qu'afficher plus d'anneaux : il s'appelle « Rings shown » et s'arrête à 8.
+- Circuits avec un Matter Module (v5.8) : un circuit donnait de 16 à 96 Universal Circuits du tier en dessous. Il en donne 4, et 8 pour les circuits UEV à MAX. Un circuit se fabrique avec 2 circuits du tier en dessous, et en rend 2 au démontage. Tout en bas, MV vers LV en donne 2 et LV vers ULV 1 : les circuits LV et MV se fabriquent avec n'importe quel circuit du tier en dessous, et davantage aurait fait une boucle sans fin.
+- Worldline Boards (v5.8) : avec l'Universe Circuit Reassembly Unit, une recette donne 8 boards au lieu de 16. Le Packer change chaque board en Universal Circuit : 4 circuits en redonnaient 16, ils en redonnent 8.
+- Spark Exchange (v5.8) : la vente sans limite prend des Vacuum Tubes au lieu des ULV Universal Circuits, au même prix. Avec un Matter Module, un circuit de haut tier se changeait en milliards de circuits ULV, et les revendre donnait des Sparks sans fin. La vente limitée par minute ne change pas.
+- Circuits de Shanhai (v5.8) : un tag réunit les 15 Worldline Boards, de ULV à MAX, gtceu:shanhai_circuits. Un filtre par tag peut ainsi les envoyer au Packer, qui en fait des Universal Circuits de leur tier. Le Worldline Eternal Judgment Board n'est plus compté comme un circuit : aucune recette ne s'en servait comme tel, et un filtre sur tous les circuits le coinçait dans le Packer.
+- Livre de quêtes (v5.8) : la quête du Cosmic Clean Gravity Maintenance Hatch est rangée en UHV dans le chapitre Shanhai, au tier de son craft. Celle du Primordial Divergence Generator, en HV, remonte avec les autres : elle était sous les questions cachées du Hatch Quiz.
 - Shanhai Wallet (v5.1) : la quête « Off we go », au tout début, en donne un. S'il est perdu, il se refait avec 4 planches et 1 lingot de cuivre.
 - Quêtes LV (v5.1) : Ender Pearl n'attend plus la quête du LV Lightning Processor, et Annealed Copper n'attend plus celle de l'Arc Furnace. Le texte d'Annealed Copper dit qu'il y a d'autres méthodes dans JEI.
 - Le ME Hatch Disk Array, gratuit dans la Free Zone du shop, contient aussi une Infinity Cell de ME Output Hatch (v5.1). On peut le prendre 2 fois au lieu d'une, pour ceux qui ont déjà l'ancien.
@@ -339,7 +345,7 @@ Ces corrections viennent du petit mod « GTL Ultimate Fixes » (`gtl-ultimate-fi
 
 ---
 
-# GTL-Ultimate-EN v5.7: read me
+# GTL-Ultimate-EN v5.8: read me
 
 Java 21 is required: a recent Prism picks or downloads it by itself. Start a new world: an old world loses the blocks and items of the removed addons.
 
@@ -626,6 +632,12 @@ These fixes come from the small "GTL Ultimate Fixes" mod (`gtl-ultimate-fixes-1.
 - Multiblocks (v5.7): the tooltip of a controller says on which layer it goes, counted from the bottom. The heights were worked out once for the pack, in kubejs/config/controller_heights.json: to be done again if a mod changes a structure.
 - ASTERIA (v5.7): on the research page, each box showed the cost of the selected research. It now shows its own.
 - Mods (v5.7): GTLCore 1.2.3.4-fix1 and fix2, and GTLAdditions 3.6.12, are not installed. GTL-Enhancedcore 6.9.5, Shanhai 5.0.0 and hk3gtl 1.4.10 hook into code these versions changed. The loss of content of infinite cells, fixed by fix2, is already fixed here by GTL-Enhancedcore.
+- Eternal GregTech Workshop (v5.8): the Module level no longer goes up to 64 with a free button, which gave EU ×0.04 and time ×0.001. It is earned: 1 at first, then 1 per milestone level, 25 at most. Each level keeps its effect, EU ×0.95 and time ×0.90, so EU ×0.28 and time ×0.07 at most. The Host level only shows more rings: it is called "Rings shown" and stops at 8.
+- Circuits with a Matter Module (v5.8): one circuit gave from 16 to 96 Universal Circuits of the tier below. It gives 4, and 8 for UEV to MAX circuits. A circuit is made of 2 circuits of the tier below, and gives 2 back when it is taken apart. At the very bottom, MV to LV gives 2 and LV to ULV 1: LV and MV circuits are made of any circuit of the tier below, and more would have been an endless loop.
+- Worldline Boards (v5.8): with the Universe Circuit Reassembly Unit, a recipe gives 8 boards instead of 16. The Packer turns every board into a Universal Circuit: 4 circuits came back as 16, they now come back as 8.
+- Spark Exchange (v5.8): the sale without a limit takes Vacuum Tubes instead of ULV Universal Circuits, at the same price. With a Matter Module, one circuit of a high tier turned into billions of ULV circuits, and selling them gave endless Sparks. The sale with a limit per minute did not change.
+- Shanhai circuits (v5.8): one tag holds the 15 Worldline Boards, from ULV to MAX, gtceu:shanhai_circuits. A tag filter can send them to the Packer, which turns them into the Universal Circuits of their tier. The Worldline Eternal Judgment Board no longer counts as a circuit: no recipe used it as one, and a filter on every circuit left it stuck in the Packer.
+- Quest book (v5.8): the quest of the Cosmic Clean Gravity Maintenance Hatch is in UHV in the Shanhai chapter, the tier of its craft. The one of the Primordial Divergence Generator, in HV, moves up with the others: it was below the hidden questions of the Hatch Quiz.
 - Shanhai Wallet (v5.1): the quest "Off we go", at the very start, gives one. If it is lost, craft another one with 4 planks and 1 copper ingot.
 - LV quests (v5.1): Ender Pearl no longer waits for the LV Lightning Processor quest, and Annealed Copper no longer waits for the Arc Furnace quest. The text of Annealed Copper says that JEI has other methods.
 - The ME Hatch Disk Array, free in the Free Zone of the shop, also has an Infinity Cell of ME Output Hatches (v5.1). It can be taken twice instead of once, for players who already have the old one.
